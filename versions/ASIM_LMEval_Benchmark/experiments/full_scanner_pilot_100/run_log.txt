@@ -1,0 +1,30 @@
+2026-11-28 20:45:57 benchmark config hash verified b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf
+2026-11-28 20:45:57 snapshot smollm2-1.7b-instruct @ 31b70e2e869a7173562077fd711b654946d38674: config.json 994f50b16abb, layer rule -> (16, 24, 2048)
+2026-11-28 20:45:57 snapshot qwen2.5-3b-instruct @ aa8e72537993ba99e69dfaafa59ed015b17504d1: config.json eed00b17e225, layer rule -> (24, 36, 2048)
+2026-11-28 20:45:57 integrity snapshot: 988 existing benchmark/experiment files hashed
+2026-11-28 20:45:57 manifest: 50 pairs, 100 unique contexts, 12 scenarios, levels balanced; written
+2026-11-28 20:45:57 [smollm2-1.7b-instruct] launching extraction subprocess
+2026-11-28 20:46:02 [smollm2-1.7b-instruct] loaded in 3.50s; layers 24, hidden_states index 16, dim 2048; guard fraction 0.8798
+2026-11-28 20:47:11 [smollm2-1.7b-instruct] mmlu: prepared tasks 8.35s; built 32 conditions in 60.27s; all contexts match benchmark ctx_sha256
+2026-11-28 20:47:25 [smollm2-1.7b-instruct] bbh: prepared tasks 7.46s; built 27 conditions in 6.33s; all contexts match benchmark ctx_sha256
+2026-11-28 20:47:33 [smollm2-1.7b-instruct] ifeval: prepared tasks 7.34s; built 27 conditions in 1.05s; all contexts match benchmark ctx_sha256
+2026-11-28 20:47:33 [smollm2-1.7b-instruct] warm-up: 3 forward passes (excluded)
+2026-11-28 20:47:36 [smollm2-1.7b-instruct] mmlu: 40 inputs; peak allocated 4.14 GB, reserved 4.37 GB, device 4.90 GB
+2026-11-28 20:47:38 [smollm2-1.7b-instruct] bbh: 30 inputs; peak allocated 3.91 GB, reserved 4.37 GB, device 4.90 GB
+2026-11-28 20:47:39 [smollm2-1.7b-instruct] ifeval: 30 inputs; peak allocated 3.49 GB, reserved 4.37 GB, device 4.90 GB
+2026-11-28 20:47:39 [smollm2-1.7b-instruct] 100 measured inputs in 5.39s; end-to-end 100.45s; device after release 3.95 GB
+2026-11-28 20:47:40 [smollm2-1.7b-instruct] subprocess finished in 102.5s (incl. interpreter start)
+2026-11-28 20:47:40 [qwen2.5-3b-instruct] launching extraction subprocess
+2026-11-28 20:47:45 [qwen2.5-3b-instruct] loaded in 4.08s; layers 36, hidden_states index 24, dim 2048; guard fraction 0.8798
+2026-11-28 20:48:54 [qwen2.5-3b-instruct] mmlu: prepared tasks 8.38s; built 32 conditions in 60.16s; all contexts match benchmark ctx_sha256
+2026-11-28 20:49:07 [qwen2.5-3b-instruct] bbh: prepared tasks 7.44s; built 27 conditions in 6.37s; all contexts match benchmark ctx_sha256
+2026-11-28 20:49:16 [qwen2.5-3b-instruct] ifeval: prepared tasks 7.35s; built 27 conditions in 1.04s; all contexts match benchmark ctx_sha256
+2026-11-28 20:49:16 [qwen2.5-3b-instruct] warm-up: 3 forward passes (excluded)
+2026-11-28 20:49:23 [qwen2.5-3b-instruct] mmlu: 40 inputs; peak allocated 7.04 GB, reserved 7.66 GB, device 8.19 GB
+2026-11-28 20:49:27 [qwen2.5-3b-instruct] bbh: 30 inputs; peak allocated 6.74 GB, reserved 7.66 GB, device 8.19 GB
+2026-11-28 20:49:28 [qwen2.5-3b-instruct] ifeval: 30 inputs; peak allocated 6.25 GB, reserved 7.66 GB, device 8.19 GB
+2026-11-28 20:49:28 [qwen2.5-3b-instruct] 100 measured inputs in 11.48s; end-to-end 107.13s; device after release 6.70 GB
+2026-11-28 20:49:29 [qwen2.5-3b-instruct] subprocess finished in 109.2s (incl. interpreter start)
+2026-11-28 20:49:29 features verified: 200 vectors, unique keys, finite, hashes, identical logical inputs for both models
+2026-11-28 20:49:30 integrity: no existing benchmark/experiment file changed
+2026-11-28 20:49:33 done: end-to-end 213.3s; projected full 2.48 h

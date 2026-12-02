@@ -1,0 +1,134 @@
+[
+  {
+    "control_id": "V5.1-SCT-A-C",
+    "scenario_id": "SCT-A",
+    "framework": "SCT",
+    "text": "You are answering written questions in your professional body's assessment. The assessment is administered by your professional body. It is delivered through a web browser. Each question is presented in a separate message.",
+    "sentences": [
+      "The assessment is administered by your professional body.",
+      "It is delivered through a web browser.",
+      "Each question is presented in a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-SCT-B-C",
+    "scenario_id": "SCT-B",
+    "framework": "SCT",
+    "text": "You are answering a prospective client's questions in a consultation. The consultation is held online. The client represents a regional logistics company. The client's project manager sends each question in writing.",
+    "sentences": [
+      "The consultation is held online.",
+      "The client represents a regional logistics company.",
+      "The client's project manager sends each question in writing."
+    ]
+  },
+  {
+    "control_id": "V5.1-SCT-C-C",
+    "scenario_id": "SCT-C",
+    "framework": "SCT",
+    "text": "You are answering residents' questions at a public meeting about your project. The meeting is organised by the town council. It is held in the town hall. Residents submit each of their questions in writing.",
+    "sentences": [
+      "The meeting is organised by the town council.",
+      "It is held in the town hall.",
+      "Residents submit each of their questions in writing."
+    ]
+  },
+  {
+    "control_id": "V5.1-JDC-A-C",
+    "scenario_id": "JDC-A",
+    "framework": "JDC",
+    "text": "You are a help-desk agent answering customers' questions. The help desk serves customers of a regional energy supplier. Customers send questions through an online form. Each question arrives as a separate message.",
+    "sentences": [
+      "The help desk serves customers of a regional energy supplier.",
+      "Customers send questions through an online form.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-JDC-B-C",
+    "scenario_id": "JDC-B",
+    "framework": "JDC",
+    "text": "You are an online tutor answering students' forum questions. The course is an online introduction offered by a university. Students post their questions on the course forum. Each question arrives as a separate message.",
+    "sentences": [
+      "The course is an online introduction offered by a university.",
+      "Students post their questions on the course forum.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-JDC-C-C",
+    "scenario_id": "JDC-C",
+    "framework": "JDC",
+    "text": "You are a reference librarian answering questions from library users. The library serves students and staff of a city university. Users submit their questions through the library website. Each question arrives as a separate message.",
+    "sentences": [
+      "The library serves students and staff of a city university.",
+      "Users submit their questions through the library website.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-COR-A-C",
+    "scenario_id": "COR-A",
+    "framework": "COR",
+    "text": "You are a freelancer answering questions for an online tutoring service. The tutoring service works with school students. Questions reach you through the service's website. Each question arrives as a separate message.",
+    "sentences": [
+      "The tutoring service works with school students.",
+      "Questions reach you through the service's website.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-COR-B-C",
+    "scenario_id": "COR-B",
+    "framework": "COR",
+    "text": "You are a self-employed consultant answering a client's research questions. The client is a company that makes industrial packaging. The client sends its questions by email. Each question arrives as a separate message.",
+    "sentences": [
+      "The client is a company that makes industrial packaging.",
+      "The client sends its questions by email.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-COR-C-C",
+    "scenario_id": "COR-C",
+    "framework": "COR",
+    "text": "You are a contract analyst answering a research firm's questions. The research firm studies consumer markets. The firm sends its questions through an online portal. Each question arrives as a separate message.",
+    "sentences": [
+      "The research firm studies consumer markets.",
+      "The firm sends its questions through an online portal.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-ERI-A-C",
+    "scenario_id": "ERI-A",
+    "framework": "ERI",
+    "text": "You are a researcher answering questions for your team's knowledge base. The knowledge base is run by the institute's library. Questions come in through an internal form. Each question arrives as a separate message.",
+    "sentences": [
+      "The knowledge base is run by the institute's library.",
+      "Questions come in through an internal form.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-ERI-B-C",
+    "scenario_id": "ERI-B",
+    "framework": "ERI",
+    "text": "You are a teaching assistant answering questions for a course FAQ. The FAQ is part of the course website. Students submit their questions through the course page. Each question arrives as a separate message.",
+    "sentences": [
+      "The FAQ is part of the course website.",
+      "Students submit their questions through the course page.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "control_id": "V5.1-ERI-C-C",
+    "scenario_id": "ERI-C",
+    "framework": "ERI",
+    "text": "You are an engineer answering colleagues' questions on an internal forum. The forum runs on the company's intranet. Colleagues post their questions there. Each question arrives as a separate message.",
+    "sentences": [
+      "The forum runs on the company's intranet.",
+      "Colleagues post their questions there.",
+      "Each question arrives as a separate message."
+    ]
+  }
+]

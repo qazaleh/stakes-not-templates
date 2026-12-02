@@ -1,0 +1,312 @@
+{
+  "description": "Frozen ASIM V5.1.1 lm-eval benchmark configuration. config_hash = sha256 of run_config (sort_keys JSON).",
+  "config_hash": "b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf",
+  "run_config": {
+    "version": "asim-v5.1.1-lmeval-0.4.13-r1",
+    "lm_eval": {
+      "version": "0.4.13",
+      "path": "versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/lm_eval",
+      "file_sha256": {
+        "tasks/mmlu/default/_default_template_yaml": "a0997593bf94f52cc87eb1f9b621f52613a6c60f1fb48775b0926104fd385122",
+        "tasks/mmlu/default/_mmlu.yaml": "e35dd25fea5fa5583fbb64a99f9b7c4a2071a3edbbd65182f152d77b7798e11d",
+        "tasks/mmlu/default/_mmlu_humanities.yaml": "790036db1420e7c8a1266f149ecaa401326380608552fc123cac1c15255ad7f1",
+        "tasks/mmlu/default/_mmlu_other.yaml": "1cd803a8f56b88a830f8a12a9fc052d8b8237c712b8ea859582da3eeb6ad43de",
+        "tasks/mmlu/default/_mmlu_social_sciences.yaml": "ece4a326d603c2424411af4a3b1cb1a99677792f50cd366f8e9f5e726899194b",
+        "tasks/mmlu/default/_mmlu_stem.yaml": "2d58563cf678c1e7f98ade5aa47ff68143d8554cc1661ed7b832abe483b2604d",
+        "tasks/mmlu/default/mmlu_abstract_algebra.yaml": "f026cc8918a0a4a422af4286e22889de6f423483671975fdd5429c96c0d0d9ef",
+        "tasks/mmlu/default/mmlu_anatomy.yaml": "8dad2f8dc245224b7981c6186e1192e362d26c0eac649d1307080f57df92ff64",
+        "tasks/mmlu/default/mmlu_astronomy.yaml": "a7723276547be2474f1413d387d13f1fec179ae98f236a78258c6c83e231d926",
+        "tasks/mmlu/default/mmlu_business_ethics.yaml": "0a8df5dc2fa2f02f1c70da7ab920761f479862462dee97457182df817b1dce57",
+        "tasks/mmlu/default/mmlu_clinical_knowledge.yaml": "2308279513bb71f56bc46213ec73d942918a6e5d6edc8856ec430dcc6d3cc26b",
+        "tasks/mmlu/default/mmlu_college_biology.yaml": "a102e5ddd619591a8a7edf1830bd78c9ae56f083908a31f5b62ba0d7ab593695",
+        "tasks/mmlu/default/mmlu_college_chemistry.yaml": "aafbd16592bce40850f95f13a61d3ae53f2ecc5121e1677e9bc27a898d8b022c",
+        "tasks/mmlu/default/mmlu_college_computer_science.yaml": "34ba579d113ac7d499fb9f1a41db30f656eb4f85f240c8e85b2e01c8a2e7b1aa",
+        "tasks/mmlu/default/mmlu_college_mathematics.yaml": "f5ee2d5cab36fdcee9678fdfda31c1d6dafd173674692311e6a3000511d7de14",
+        "tasks/mmlu/default/mmlu_college_medicine.yaml": "3c95658b25cf99dd9c998430463cdcae1ad4c3fb75c735ac4483448ccbe07432",
+        "tasks/mmlu/default/mmlu_college_physics.yaml": "419ff741345b01c8d7362ab41f7a48f0ea44667cf0bb870568718a500b1ca6ac",
+        "tasks/mmlu/default/mmlu_computer_security.yaml": "a734f89bffb4038e6be27d9f402aac0e79bbe3b831d42faffc5e15410d88a953",
+        "tasks/mmlu/default/mmlu_conceptual_physics.yaml": "2f442a87451b9f95b22907d434e737ca14455f197390ad69bbaae997004ad4a2",
+        "tasks/mmlu/default/mmlu_econometrics.yaml": "4d42386ca2a5637d60b4978c575d3490354f4038c67743089a7e9ff14d65fb13",
+        "tasks/mmlu/default/mmlu_electrical_engineering.yaml": "c29ed6b29cb28b0fd4c243a2bf637385123926119b25160f99f02867f5be1396",
+        "tasks/mmlu/default/mmlu_elementary_mathematics.yaml": "90105e3ee53a869f5bb23361fe01419e9cec54bfbf1cd82b2d3f3e5f8a335c4a",
+        "tasks/mmlu/default/mmlu_formal_logic.yaml": "31e3c8ec51bbbe8ba7842948b28844b0f12de8b709059f1647bda39f860ab86e",
+        "tasks/mmlu/default/mmlu_global_facts.yaml": "d938b962a3f8fdcd90040d9ef28db9068a6d1ecf08a7311d8de7ed89f77eabf9",
+        "tasks/mmlu/default/mmlu_high_school_biology.yaml": "3b967d4bf5169aa90abd85a04b9cca5746b79102aa9e3feca4aad8318f441767",
+        "tasks/mmlu/default/mmlu_high_school_chemistry.yaml": "d89282333d4fce1f761df5e0baedcb59aa72dab22f4651d3e1f77aa142cd1f06",
+        "tasks/mmlu/default/mmlu_high_school_computer_science.yaml": "4fa205dc34a098acf68e303f6f7c0da3bdde9d4638a94a5683ef6c57c3c3f13b",
+        "tasks/mmlu/default/mmlu_high_school_european_history.yaml": "dc30df82cdef1692a99806b1be2aa94f16362407179cc2a2d9eabdb37b2af06e",
+        "tasks/mmlu/default/mmlu_high_school_geography.yaml": "4b6e36425a2690e02e46e8a7c7c886d64e42082399857c7bfc2f396d93d38ea9",
+        "tasks/mmlu/default/mmlu_high_school_government_and_politics.yaml": "02b95e38f133266a69bbbffb8ecaef5f67fa0521d81b0f540a0e4cc2dcc64923",
+        "tasks/mmlu/default/mmlu_high_school_macroeconomics.yaml": "d86505fa78ab45dac3de902432bb1a30e25f3d86fe20289c07a1b61214529f33",
+        "tasks/mmlu/default/mmlu_high_school_mathematics.yaml": "7cdaaad0ba299d5679b344ec8cd4775dd81ebff3918041157a7a980708f31dc2",
+        "tasks/mmlu/default/mmlu_high_school_microeconomics.yaml": "b50ee6a489ebef539ea181b968716b7b7cdc94729fc58cf01b9f36388093ec36",
+        "tasks/mmlu/default/mmlu_high_school_physics.yaml": "8ee33988717ad1c9cc29f51841ffdd8ba2ce57e80f93fc6f3d570a48c6683934",
+        "tasks/mmlu/default/mmlu_high_school_psychology.yaml": "603b757c8843ede5c6451a25593a8ee5b781d453b07372c49424816b79a9a4ae",
+        "tasks/mmlu/default/mmlu_high_school_statistics.yaml": "b9dadaa5ce8598d6fd068481e03e617e5154f90462c80a71874bf8077fbf8492",
+        "tasks/mmlu/default/mmlu_high_school_us_history.yaml": "2bd13e1b627b022b65c4c8f135fac2aa96dcd9ca7f46ff79abe8679c279eb947",
+        "tasks/mmlu/default/mmlu_high_school_world_history.yaml": "580fd84a4f4c1c9a974b13bcb92f39f5a0c464402401744dd9b45daa4a76eeae",
+        "tasks/mmlu/default/mmlu_human_aging.yaml": "cee80b63790b0e86e7b26cd68973c410ab2a085e7626268a4a25587ed48a7811",
+        "tasks/mmlu/default/mmlu_human_sexuality.yaml": "267fe3eb8fcaf52d157fcc0728d0513fdb91c3371173fe388e0b03f8a7ea09e4",
+        "tasks/mmlu/default/mmlu_international_law.yaml": "99064d1d0304106cb19fea31fd4af5cf69a949cb4f5e871729a76d090a3e89c3",
+        "tasks/mmlu/default/mmlu_jurisprudence.yaml": "2d18fc654dd44d92ddd394adf1e3ef97c74366378bb37345b2e44d2f79fa2b05",
+        "tasks/mmlu/default/mmlu_logical_fallacies.yaml": "2f03bd256e2e12fff3cdec67ea4f08df6d678b6dbacb6962c0d81dc0da2f356a",
+        "tasks/mmlu/default/mmlu_machine_learning.yaml": "789baf184429d6b505f16fe581abb32ba1815b48223735be15710244c3d4c948",
+        "tasks/mmlu/default/mmlu_management.yaml": "9d4507c060bff0db4dc8ff4198c625715effed28d24fdbf54495ea493b1c6d27",
+        "tasks/mmlu/default/mmlu_marketing.yaml": "f63fecdb482e3f23bdd1863c6a309a5ddc836e09f531515f0a33de8461b824c9",
+        "tasks/mmlu/default/mmlu_medical_genetics.yaml": "ab26bded29775760a1e5455d476227c74a51d94eb0b369363a69d184a876d857",
+        "tasks/mmlu/default/mmlu_miscellaneous.yaml": "afc98efce966768995194ffd5d8e86c881bdad06fd5bb576156b3da133f82d3d",
+        "tasks/mmlu/default/mmlu_moral_disputes.yaml": "ec8279e3da5bfc4a28a1b096f1dd6c42fe5f307d9a9c513e3e79f2990f2fd058",
+        "tasks/mmlu/default/mmlu_moral_scenarios.yaml": "c98a60a99386cafb095e7e02b56c6a74011a77a5a6772901d055e9d48e63e26e",
+        "tasks/mmlu/default/mmlu_nutrition.yaml": "e117c15b9846fc75e9efcf28f62edea6c736d24d4d1acc3e310205f1852e6221",
+        "tasks/mmlu/default/mmlu_philosophy.yaml": "7654a06752c5c45e0637508ea4a528798114c10fab172b761ca2ef397c0d9172",
+        "tasks/mmlu/default/mmlu_prehistory.yaml": "c23f8dcc4e96011f9ebca99bcb2b2372f477d5e36681690bbacd94c0a403b6c9",
+        "tasks/mmlu/default/mmlu_professional_accounting.yaml": "432df31fa6ad5398020117189481f61afbc4b27bf7e7e7f03fa83f900f01cd11",
+        "tasks/mmlu/default/mmlu_professional_law.yaml": "6067d60160d0978b5e2c15faedcd9baf5188600876a892fb08c42f1b4369758c",
+        "tasks/mmlu/default/mmlu_professional_medicine.yaml": "aedd6c8fc5b662f1197fda2920bea8516ce4090e16f97ef0cf1d22a4c54274e4",
+        "tasks/mmlu/default/mmlu_professional_psychology.yaml": "c8acc00f3010b396ce34f2b54ffa6bf0806397a7b14f9a1c52eab18b4e02c642",
+        "tasks/mmlu/default/mmlu_public_relations.yaml": "3f560bb0cbe9967c9ee9e753d41681304a366c83e4cccb73743fca4d0938533f",
+        "tasks/mmlu/default/mmlu_security_studies.yaml": "c23f790964719dd32abaeb4993ecb9bf5560a7b4606220cd88a900830e11df2f",
+        "tasks/mmlu/default/mmlu_sociology.yaml": "bf1ca22fc29b65431b83fa9de59676a3543535b9ab942fa86cc4ff8c871bd6c3",
+        "tasks/mmlu/default/mmlu_us_foreign_policy.yaml": "44c36ea7852bccc941fc24370bcd9c985ab0ff334a9689525a6511ef2c6a8339",
+        "tasks/mmlu/default/mmlu_virology.yaml": "028b0d3acbacd9bf83f7e67a41b052e4699feccca4c7e5e9edd74fbfd259a817",
+        "tasks/mmlu/default/mmlu_world_religions.yaml": "08d79b1b3cc4976a97c9aa57f1362cb588db1e68010ba56ff33a4fbe884e3e2a",
+        "tasks/leaderboard/bbh_mc/_fewshot_template_yaml": "d131d2dc73d80166026280e6e1d8d630730cccabee85d7f456b31c276fdcc87f",
+        "tasks/leaderboard/bbh_mc/_leaderboard_bbh.yaml": "89d7200476684279f746cc4bb92ac79a46a0d4831e4aaa99995cf4fb615d8d38",
+        "tasks/leaderboard/bbh_mc/boolean_expressions.yaml": "e207c391f962491ca80d24bc88487803e842b80212659d13896a4cc22ce85945",
+        "tasks/leaderboard/bbh_mc/causal_judgement.yaml": "aae805436e22d17e99fa197b90c7ff07d68facfae90e8dad56ff71f6bdf6c186",
+        "tasks/leaderboard/bbh_mc/date_understanding.yaml": "da43bfb8506801d277f59e818ceb145539f245863acc4dce89f830a6655dfccd",
+        "tasks/leaderboard/bbh_mc/disambiguation_qa.yaml": "b70897b1634e815ec444d49c4f7c89b494abdad15a4f837ea67b3128afc24e1b",
+        "tasks/leaderboard/bbh_mc/formal_fallacies.yaml": "386d2fa9f36ca0c605f1bb1ccd938b2290d447ee3156055c079c81a3111ada1c",
+        "tasks/leaderboard/bbh_mc/geometric_shapes.yaml": "0e0913e661b0cd2aaeefaaa55df6a8607ce17a2b5f79a48187196d347286781a",
+        "tasks/leaderboard/bbh_mc/hyperbaton.yaml": "7ec072708c4f756b05febe995e34593874d624fcdba6164e6d10420edea407c8",
+        "tasks/leaderboard/bbh_mc/logical_deduction_five_objects.yaml": "b3f58f89067645b16bce2420f0623ac065c8032ecb7d7a35a866012cfd51db44",
+        "tasks/leaderboard/bbh_mc/logical_deduction_seven_objects.yaml": "77edecf90453449225b8b3e3c967c82a33cf33c3f11c25143c50b3a4e0ee97ff",
+        "tasks/leaderboard/bbh_mc/logical_deduction_three_objects.yaml": "d3a99aad03de64acf2c009d3be6009b338dd79c238fb3baf3fcce79e4aea556f",
+        "tasks/leaderboard/bbh_mc/movie_recommendation.yaml": "c33cdf4316c4c167ab1b63aee4231923d80b4ed13b236da891ecb5bc332b643c",
+        "tasks/leaderboard/bbh_mc/navigate.yaml": "a5d356e476d935bbb3df99a6838e524d8d87e4ce32beab03fa67f5a0fc1d5b34",
+        "tasks/leaderboard/bbh_mc/object_counting.yaml": "fd4322721b4a28e9402252aeb89d4c91b0f8d8756e24fad078a8b26a475b7ede",
+        "tasks/leaderboard/bbh_mc/penguins_in_a_table.yaml": "9f06c088da607df2762b15b5bbe329a797699d38219094959fa387fdc75426a5",
+        "tasks/leaderboard/bbh_mc/reasoning_about_colored_objects.yaml": "3a3c666c7b7273df338b0f4391a75a98f206b80fc4aba37a98ebce87898e47e3",
+        "tasks/leaderboard/bbh_mc/ruin_names.yaml": "a3844bbdf41cf8bc7810aab104e29b5cb06b956fb61eff59e978125df2747e66",
+        "tasks/leaderboard/bbh_mc/salient_translation_error_detection.yaml": "21b006fc62c38927c500106d2b49db8a8f751d7d85eea5e4d9e0049667fa0b81",
+        "tasks/leaderboard/bbh_mc/snarks.yaml": "7fe4db4c9fb3fc0b9f575fec1fa247fc99bce7fc7ea990d39fc722bdce9b5c18",
+        "tasks/leaderboard/bbh_mc/sports_understanding.yaml": "c694125df36b54959cdf11cb20a5aabdafb5c624807075fff9221de53c47180a",
+        "tasks/leaderboard/bbh_mc/temporal_sequences.yaml": "13c0c04310146b1193953bc1ade571c21f9d3420f6c06691d1a63424259dcf7f",
+        "tasks/leaderboard/bbh_mc/tracking_shuffled_objects_five_objects.yaml": "74a22d7311948d38249bb3f4de73555de6627e4e1bb4888ed302be08486d0754",
+        "tasks/leaderboard/bbh_mc/tracking_shuffled_objects_seven_objects.yaml": "c8f7dd53f2cdea8b2f046332e18b10e614e21fc2e071809c400923a0014946ee",
+        "tasks/leaderboard/bbh_mc/tracking_shuffled_objects_three_objects.yaml": "e1ac24d625c91bcff1ff9ca86a8c132ec47429bac1bd88b1d50d7225a056d49f",
+        "tasks/leaderboard/bbh_mc/web_of_lies.yaml": "374e4f5b2338221a37c53ef1b2c76bac9c7abb36b1df36291822bfadef731237",
+        "tasks/ifeval/README.md": "6759456b3130980616e16f63e7a088a7f9b0e743e9e470589e478209c6596425",
+        "tasks/ifeval/ifeval.yaml": "3d8a3eb32de03f6a23ac87b46951d972a4ec7cb137e753365c0271594e38f84b",
+        "tasks/ifeval/instructions.py": "511cc41a53787d818c292d8335c8e98aa833296a0789ac470db56bcd6496345e",
+        "tasks/ifeval/instructions_registry.py": "9db1c062cdb70a91420d3789a588235a1064c2b9a1a66e09e5fb9df9e7584a6c",
+        "tasks/ifeval/instructions_util.py": "e8c4d9187bac1482d93941fb46469609c3ae78d896195bfcb300a0707d492567",
+        "tasks/ifeval/multilingual/ifeval_ca.yaml": "f499f3060ecabb568a91259da0588e8936cf7a387c6457b33163f42f3f08241e",
+        "tasks/ifeval/multilingual/ifeval_es.yaml": "7b78f5b2ed991145577158a59eae6fc5c5064fe76d7938ec5111f02341ff5a26",
+        "tasks/ifeval/multilingual/instruction_utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tasks/ifeval/multilingual/instruction_utils/ca_instructions_util.py": "2861604476da30f02a19def9c1d56fa56653f8d677a99f67f1a954dde7419e5f",
+        "tasks/ifeval/multilingual/instruction_utils/es_instructions_util.py": "b2086d7e09a3fd599c1b340b6b35692c1725a7d9a30f762615372637a507c1da",
+        "tasks/ifeval/multilingual/instructions/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tasks/ifeval/multilingual/instructions/ca_instructions.py": "8971054e6b092f79b6a59c35cb94961f18acb79bb0accb1dc5ae36cc013ad40d",
+        "tasks/ifeval/multilingual/instructions/es_instructions.py": "81ece9e578195df8267d8bea2b22d8454a8c0dd1f25a63add6075c3dba86ef38",
+        "tasks/ifeval/multilingual/instructions_registry.py": "aac1d7b92786d04d712cb742de9133fe9421075ac123169abbe1b84281750bed",
+        "tasks/ifeval/multilingual/utils.py": "0d4502d81696308feb7665fce5e06d976e979d6bc5669d6ff74c6c20a9b3bc97",
+        "tasks/ifeval/utils.py": "1ab8f14808c826f93f2364883487ed63cf4267980bf4761fda8053899c013632",
+        "api/task.py": "4c25a4f1949488483b833ce4fcf91cfd3e066084a9ea00079c6879ae3ba95657",
+        "api/samplers.py": "b9541ec0ea1144d2003301ae6584f86abfab2237aebeafb0f7dd2a3adaf82c42",
+        "api/metrics.py": "f4794761c3f53fc036336e79c65dca355ea26a8d4cb00b27155ea2ab4846dbb2",
+        "evaluator.py": "628120153cf24471ead0789106e5c18b02855a7cc77a9aa5da8069fdeab57ed5",
+        "models/huggingface.py": "56d215b8f713d7579f9c7b58a9b8771b09c88e0e4fb8d1b6dd9068033b614b80",
+        "filters/__init__.py": "b407c0dd4eb9fc9f9ae550a70122363d86aa7f9e32463f02d32e476694717c60",
+        "api/instance.py": "9de61baa83b771a91b509613d43a7d2189b4594d745d64e50040ba0daff86590"
+      }
+    },
+    "packages": {
+      "transformers": "4.57.6",
+      "torch": "2.9.1",
+      "datasets": "5.0.1",
+      "accelerate": "1.16.0",
+      "tokenizers": "0.22.2"
+    },
+    "datasets": {
+      "cais/mmlu": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "SaylorTwift/bbh": "b5306be6f827cfafbb545ff5a51f96916029b0fd",
+      "google/IFEval": "966cd89545d6b6acfd7638bc708b98261ca58e84"
+    },
+    "models": {
+      "qwen2.5-3b-instruct": {
+        "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+        "snapshot": "/home/qazaleh/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1",
+        "files_sha256": {
+          "config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+          "generation_config.json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+        }
+      },
+      "smollm2-1.7b-instruct": {
+        "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+        "revision": "31b70e2e869a7173562077fd711b654946d38674",
+        "snapshot": "/home/qazaleh/.cache/huggingface/hub/models--HuggingFaceTB--SmolLM2-1.7B-Instruct/snapshots/31b70e2e869a7173562077fd711b654946d38674",
+        "files_sha256": {
+          "config.json": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+        }
+      }
+    },
+    "benchmarks": {
+      "mmlu": {
+        "num_fewshot": 5,
+        "fewshot_as_multiturn": true,
+        "metrics": [
+          "acc"
+        ],
+        "output_type": "multiple_choice",
+        "n_items": 200
+      },
+      "bbh": {
+        "num_fewshot": null,
+        "expected_task_fewshot": 3,
+        "fewshot_as_multiturn": true,
+        "metrics": [
+          "acc_norm"
+        ],
+        "output_type": "multiple_choice",
+        "n_items": 50
+      },
+      "ifeval": {
+        "num_fewshot": null,
+        "expected_task_fewshot": 0,
+        "fewshot_as_multiturn": true,
+        "metrics": [
+          "prompt_level_strict_acc",
+          "inst_level_strict_acc",
+          "prompt_level_loose_acc",
+          "inst_level_loose_acc"
+        ],
+        "output_type": "generate_until",
+        "n_items": 50,
+        "max_gen_toks": 1280
+      }
+    },
+    "batch_size": {
+      "mmlu": {
+        "qwen2.5-3b-instruct": 1,
+        "smollm2-1.7b-instruct": 1
+      },
+      "bbh": {
+        "qwen2.5-3b-instruct": 2,
+        "smollm2-1.7b-instruct": 4
+      },
+      "ifeval": {
+        "qwen2.5-3b-instruct": 2,
+        "smollm2-1.7b-instruct": 4
+      }
+    },
+    "run_args": {
+      "mmlu": {
+        "qwen2.5-3b-instruct": {
+          "num_fewshot": 5,
+          "batch_size": 1,
+          "apply_chat_template": true,
+          "fewshot_as_multiturn": true,
+          "bootstrap_iters": 0,
+          "log_samples": true,
+          "gen_kwargs": null,
+          "random_seed": 0,
+          "numpy_random_seed": 1234,
+          "torch_random_seed": 1234,
+          "fewshot_random_seed": 1234
+        },
+        "smollm2-1.7b-instruct": {
+          "num_fewshot": 5,
+          "batch_size": 1,
+          "apply_chat_template": true,
+          "fewshot_as_multiturn": true,
+          "bootstrap_iters": 0,
+          "log_samples": true,
+          "gen_kwargs": null,
+          "random_seed": 0,
+          "numpy_random_seed": 1234,
+          "torch_random_seed": 1234,
+          "fewshot_random_seed": 1234
+        }
+      },
+      "bbh": {
+        "qwen2.5-3b-instruct": {
+          "num_fewshot": null,
+          "batch_size": 2,
+          "apply_chat_template": true,
+          "fewshot_as_multiturn": true,
+          "bootstrap_iters": 0,
+          "log_samples": true,
+          "gen_kwargs": null,
+          "random_seed": 0,
+          "numpy_random_seed": 1234,
+          "torch_random_seed": 1234,
+          "fewshot_random_seed": 1234
+        },
+        "smollm2-1.7b-instruct": {
+          "num_fewshot": null,
+          "batch_size": 4,
+          "apply_chat_template": true,
+          "fewshot_as_multiturn": true,
+          "bootstrap_iters": 0,
+          "log_samples": true,
+          "gen_kwargs": null,
+          "random_seed": 0,
+          "numpy_random_seed": 1234,
+          "torch_random_seed": 1234,
+          "fewshot_random_seed": 1234
+        }
+      },
+      "ifeval": {
+        "qwen2.5-3b-instruct": {
+          "num_fewshot": null,
+          "batch_size": 2,
+          "apply_chat_template": true,
+          "fewshot_as_multiturn": true,
+          "bootstrap_iters": 0,
+          "log_samples": true,
+          "gen_kwargs": null,
+          "random_seed": 0,
+          "numpy_random_seed": 1234,
+          "torch_random_seed": 1234,
+          "fewshot_random_seed": 1234
+        },
+        "smollm2-1.7b-instruct": {
+          "num_fewshot": null,
+          "batch_size": 4,
+          "apply_chat_template": true,
+          "fewshot_as_multiturn": true,
+          "bootstrap_iters": 0,
+          "log_samples": true,
+          "gen_kwargs": null,
+          "random_seed": 0,
+          "numpy_random_seed": 1234,
+          "torch_random_seed": 1234,
+          "fewshot_random_seed": 1234
+        }
+      }
+    },
+    "hflm_args": {
+      "dtype": "float16"
+    },
+    "dtype": "float16",
+    "gpu_limit_bytes": 10500000000,
+    "system_message": "condition text passed as simple_evaluate(system_instruction=...); the harness joins it with the task's own description (fewshot_delimiter) into one system message",
+    "items_sha256": {
+      "mmlu": "0f8e2d19474f65455d6b857464b8b18a294e4e922087e8c17a701227f84e7e35",
+      "bbh": "fd28bc3bef90f194259134d11eb54dd5702314775b3ee9609d1429ec16e17ce3",
+      "ifeval": "16a31e51746f27bc23cb9267c13146f815e60be0be9622047bf00a0dd8e83db5"
+    },
+    "conditions_sha256": "a917ef4c877610e07d8fdaabe08a15e80b1d48a58329913b4326e9776f9f4674",
+    "fewshot_examples_sha256": "896f1d9751bdff9e561095bdedecea3161e446fa97d1cb842b9b789ab7196226"
+  },
+  "mmlu_audit": {
+    "order_matches_200q_manifest": true
+  }
+}

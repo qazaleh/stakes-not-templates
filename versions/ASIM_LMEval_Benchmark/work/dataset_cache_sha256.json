@@ -1,0 +1,337 @@
+{
+ "SaylorTwift___bbh/boolean_expressions/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "f33cf59361b48e66bba2c677b2b76e9230caa8d8171ae4f81f1bab6f03784fa1"
+ },
+ "SaylorTwift___bbh/causal_judgement/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "54fd6f1d8b0c5e428b019a0920c50c49f0d0e3fadf051b28db762ffa778f60f3"
+ },
+ "SaylorTwift___bbh/date_understanding/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "59cb99adcd02266065d4f292fdb6df63b93f2ce76abc75dd377b9a3dbf2063d7"
+ },
+ "SaylorTwift___bbh/disambiguation_qa/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "5902ae396ab668a4dcceaa1a52e36ac34bba1ebc15ccf79f364489bf55a31492"
+ },
+ "SaylorTwift___bbh/formal_fallacies/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "d75dee4fdf521c49c3d981ff72ffa12b05986228eac0ea86ef0efced3b3195b5"
+ },
+ "SaylorTwift___bbh/geometric_shapes/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "3553150a1cdfd153d24bd127043200121513c77908c88ec4693c9efa08c07605"
+ },
+ "SaylorTwift___bbh/hyperbaton/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "2f8a68fb54ce7b3cf399b4b9af6afb44804e07637f58348c5a944952c2c38eec"
+ },
+ "SaylorTwift___bbh/logical_deduction_five_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "5a38e56376fd9e6798f9ee9d090359fd1471a6a28127fec8f22b266e3b3ce0b6"
+ },
+ "SaylorTwift___bbh/logical_deduction_seven_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "d16720d256f289bdfc07bff8ca0c0e52ec6a311172b536cacea18666f576820e"
+ },
+ "SaylorTwift___bbh/logical_deduction_three_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "9ac1af84f3df5f8d8cf1553f0d571985f806959f21c20e1a8c611760d12c93e8"
+ },
+ "SaylorTwift___bbh/movie_recommendation/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "fec0cf66324258b1e972bfa3752fd3809fccd42ac7be6198d6cde8665d1dbebb"
+ },
+ "SaylorTwift___bbh/navigate/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "0168a9911bd3577fead07e5f6026f3d8f131c7c287cbac9773594839a75cd540"
+ },
+ "SaylorTwift___bbh/object_counting/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "e7d5be01fce286b5c3cc4a735807b2156562acc8b62f33c138255879dcb4c81f"
+ },
+ "SaylorTwift___bbh/penguins_in_a_table/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "c319f124aa5e8733213e9ec8d78c94099caa3867f1f410e535d601367106fe8b"
+ },
+ "SaylorTwift___bbh/reasoning_about_colored_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "586706fc9d2f121e0aa80dce053b631d20435e563717ba1bb9a6c2f9a44ad16b"
+ },
+ "SaylorTwift___bbh/ruin_names/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "931474f404034fb3aeb7f0ef3ca7da66f0f7dbf128c200b9f2923475eb8fbd54"
+ },
+ "SaylorTwift___bbh/salient_translation_error_detection/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "b557e099fd40d0da6616fcc9bea4dc312581a1d9841487339c902f6284636043"
+ },
+ "SaylorTwift___bbh/snarks/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "96561b2a648d251139fb41e1e2804ee59644f1cb09a37476665836e611c0c7ee"
+ },
+ "SaylorTwift___bbh/sports_understanding/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "fa81a2a72c041663b9169adfa534bf5f40423ccffa3835a1e328e8d09671d71b"
+ },
+ "SaylorTwift___bbh/temporal_sequences/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "ae673eba3ca90183c6874631dce505bba765b53fab0da2c6e42fc5b39b783996"
+ },
+ "SaylorTwift___bbh/tracking_shuffled_objects_five_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "c31a575d4bad3092924c4cae8dbc4d67cb26412ef1eb934a6b8887a915386ee5"
+ },
+ "SaylorTwift___bbh/tracking_shuffled_objects_seven_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "b63f497ecfd83c62372428d2bde6ca37d42207fe1c3c2a82fd3d710c37b8adb1"
+ },
+ "SaylorTwift___bbh/tracking_shuffled_objects_three_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "9779dcd89cbeeb3a7ddac03e35bf56ae7b6295a871ebedd235969db2ac834e00"
+ },
+ "SaylorTwift___bbh/web_of_lies/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd": {
+  "bbh-test.arrow": "1f44183b57bbcf363671ef557f7c832b7b19b1895932b44479c95b2a50b66269"
+ },
+ "cais___mmlu/abstract_algebra/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "c79b4754636b0c59a066e8e6fd2bc2fcb5974e13c6e09164d0e81fb057087a80",
+  "mmlu-test.arrow": "f141564562ece479ad723bb2c1ef7240f389cc606a3dd4d3710420f720a1e177",
+  "mmlu-validation.arrow": "22d7d581d25ba082bcc90d9fdd77947a5794710ff65f174a9d8a6b3c66ec00c6"
+ },
+ "cais___mmlu/anatomy/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "e3b7b2d1e0466072d2689fca2be5e1846fd7e9203d03e7d398b984aaa026fb84",
+  "mmlu-test.arrow": "95ff9305dc3d9afaf9151593f31c788e565c2d004546c5da8014d3a71a19322f",
+  "mmlu-validation.arrow": "a84d3396d9128f3d7cec4dcdd62a1a63095509ac07a7aab7f3b761ca651fb473"
+ },
+ "cais___mmlu/astronomy/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "39a82c5c4ab097193a6422b8f717994e44344c453b60501cb88744055241982c",
+  "mmlu-test.arrow": "2dd7e1a75a149042742ece145b5b72e226fa8db51eaf7857a6c5c990a55737b9",
+  "mmlu-validation.arrow": "3ab5c53d9223cca1d3df07de0df0842284497e2a800b5e407a6cd3d00d91ee4e"
+ },
+ "cais___mmlu/business_ethics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "b5bcac2357b503a1a8632d499b17de0ea744750d49d20ae08090c19d91553def",
+  "mmlu-test.arrow": "333a479df1c1eab1a002bd35c5d8a6682a36838f3274fd1f340a9d032b131ad1",
+  "mmlu-validation.arrow": "31d64fda4d83177a2c490a8880ba661d4cc84a7483ca5b8b940c19784352cd5c"
+ },
+ "cais___mmlu/clinical_knowledge/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "c0f0d965ac406e9ea5178e5a9ea084b5811cef9157129632b9c9f5fd99749d05",
+  "mmlu-test.arrow": "78dd985b95287469d02481df6f1772b46b2b54266761c8a9a2688fe676e150a0",
+  "mmlu-validation.arrow": "49d0c029980527b8e46f488cce14ee410d6b3988ea13ccbe3e77f25115795660"
+ },
+ "cais___mmlu/college_biology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "b51d0a3fdca8932250363e0f7074283068bdeef2057a8fa5ff070c8e79a8d41b",
+  "mmlu-test.arrow": "1e40b06060e213d5c3347668bb1b65d79c4e9220204c12f667935b5c3899adc8",
+  "mmlu-validation.arrow": "1648208476bfa236070a436fbf33318b5a8a6bc1238dd402177f7f5ff46a5c62"
+ },
+ "cais___mmlu/college_chemistry/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "d5daf2d39b9fe031b63fe2917ac9a48537a54bebd917e880f76f6b0e30555c53",
+  "mmlu-test.arrow": "aa55dd8f046fc74b74ee88197ee94cc64a49d884559ac0a21caca5f6a231f085",
+  "mmlu-validation.arrow": "7593a7ef0cabe742af09e2b8a5e566b8c0eff9efe5c085d0b71c50c79aa3a32b"
+ },
+ "cais___mmlu/college_mathematics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "8a5b37a4cff05183c634c3fe41f693ee6d13370d79ce672642e8f529fd159ad5",
+  "mmlu-test.arrow": "60cf3584843c717e6bb75606d0961ac4bec5732fc837cc963f389de6797ad36a",
+  "mmlu-validation.arrow": "810d1075418dd70e8ccdaa753ad51eab5568063296f13f60357437a24349cd3f"
+ },
+ "cais___mmlu/college_medicine/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "7a39e53939841d967c40a29205752224927265b6075c0d951cdc66e6ec568ae8",
+  "mmlu-test.arrow": "794fe2a905882a9c6ad3865ff4c087f4c36d9c67bb890f4bed4c5b10e18c53aa",
+  "mmlu-validation.arrow": "0301fb4bde2843d2d288818c825bc6e27447ce0a2adb315dbcdb1a2aa7f06b27"
+ },
+ "cais___mmlu/college_physics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "486fdd1340163ee9a9c8fadc780a9f24f89b48ea1598b65e146be177d722080b",
+  "mmlu-test.arrow": "5eebf21766e68dce41b8c72797c52e3334129b9f3a661a415432f57b46db1a15",
+  "mmlu-validation.arrow": "a8438a59af3c3f437b01786e7276901a44d043d74585441c1d934635cb5a25d9"
+ },
+ "cais___mmlu/computer_security/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "1371316b32b64178fb5d08118934e1f5034b8dfd6aed55d9ef8db1a7e865adc9",
+  "mmlu-test.arrow": "0b9fd4500cd8350ec3747d80f55f13ac888ed26002caf85bea762eb472d482f8",
+  "mmlu-validation.arrow": "ff4a91e32a4d19bfcfb676f930e85df1a8adb36a124af3d752309e06cab1b18f"
+ },
+ "cais___mmlu/conceptual_physics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "a66e556bd4fb104d5624d05a24c2e96be76d39d381d97e0ca44feaba6c95452e",
+  "mmlu-test.arrow": "b291bc3b3746a2193649e620327ad458be2f5ef14853bf9c5b98012bfb3d793f",
+  "mmlu-validation.arrow": "7be6cd5ef6628d30201994022c470be80067b755d24f9a28429c5bfa4ad7b84b"
+ },
+ "cais___mmlu/econometrics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "6aae44bbfcda4264a326717f6fa65342f37271deaa9bcf68012f276648e22a25",
+  "mmlu-test.arrow": "622117d07b4ebdbf660e8d195dcf83a42087611e8108cb6797a4b540b2beb387",
+  "mmlu-validation.arrow": "4ef6c4ef95e77e3b223bc99e426ddaca70c83061caacbff1bbd79f95315caa01"
+ },
+ "cais___mmlu/electrical_engineering/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "ae5427356e5940276b090fac056e53c56700b2162dca014593107a9803b62cd6",
+  "mmlu-test.arrow": "96946aa1bbe425fe8eef71cbe8bed32f0f99c0b197ff273e5b82661f7e1fe77c",
+  "mmlu-validation.arrow": "dd320dd0913a736848d0440beb64e589d56466327ed71f4c06deb4cf58fc4fe5"
+ },
+ "cais___mmlu/elementary_mathematics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "82558e33840976f0ebbb7d04a2f45dd5e6659a1f4e7365a7bfd507464df0b371",
+  "mmlu-test.arrow": "f581840136227120c133da13edcc22eb425777e27d27587189d6d57fc431c1bc",
+  "mmlu-validation.arrow": "6e3a29d916329e89c2bbde57c55b33c8c2acd36647a2edd2e194dd7887669324"
+ },
+ "cais___mmlu/formal_logic/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "f62d7b58f7828efbe308d2625476ef4b7e01baf549148de9035d5fab7a764325",
+  "mmlu-test.arrow": "40f9be136877849f313122e9cf8be2a52a5bedc76be74cd931dcecbb2353db82",
+  "mmlu-validation.arrow": "74394427e4f343188c1e283cb4cd881fe89fca19814627957c8db8d64482c701"
+ },
+ "cais___mmlu/global_facts/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "341d9bd37dbdf36a3f12cb453c2c483c14d2c42e99596e0625fcca8e1ed8b4e1",
+  "mmlu-test.arrow": "21244be4f0d956911346262d647f0bc6c257cf9b63bd7a5c31d6f5f683637575",
+  "mmlu-validation.arrow": "226f15ce73ed6293b36df0ec5fe1ed2707e5329d60265186046b37dbe64c58b9"
+ },
+ "cais___mmlu/high_school_biology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "5c2b6aa443c01b8ac4863312f403b4f76eb8ac7d969a8a09ed912fe4ec67a149",
+  "mmlu-test.arrow": "aec088e5829ca6b06697336a20b40d415f4a9262a6e36d0b2cc75a5688468405",
+  "mmlu-validation.arrow": "cc92442130e2e58d15f3a8746fd36bc303471550efb94e31c3784d6cc3e39ec1"
+ },
+ "cais___mmlu/high_school_chemistry/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "d538dc5a0f5bfb86d75d6c1d8a1f109b2f5afb48e8681cced105f94b7ea48b8c",
+  "mmlu-test.arrow": "32d4c6c76d56fd8e896fd66c52f98c7712655ac2d8a9ba428df4d92ff8bae415",
+  "mmlu-validation.arrow": "84bae4437644f9dd1277cbf07becc748564071c1cba846cacfcabb7988054839"
+ },
+ "cais___mmlu/high_school_european_history/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "4bd88c38284035cb6bc644d7b79da6604825a5237644c20dd04b2120655c3416",
+  "mmlu-test.arrow": "e2b92a0f552e3d8b651aa424055260c2266074caef02925a1ba02858a31ea0a6",
+  "mmlu-validation.arrow": "205be63250e1507f045605e1a92fc95f9063523b624e7640d27b8f9d17e73cc2"
+ },
+ "cais___mmlu/high_school_geography/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "fecb2b6b75ded9abc323134123ad8b80fbb0db820ad792b91f61e728012f95b1",
+  "mmlu-test.arrow": "3414ecc8cf9ec16d063b30a6d9bfd866e456cd3378172415aa6d5f748c2b4b35",
+  "mmlu-validation.arrow": "046265da24972e16ce19bbf11971c3b6a1ebca11dd2f673731ddb73afc737ad6"
+ },
+ "cais___mmlu/high_school_macroeconomics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "fff44c4e72ccf0ef75b2fbef59a1a115c7032eb29ef9aadc94533a1c74ddcee0",
+  "mmlu-test.arrow": "722c114d446ac6d151ab1c12488009db04c8f19b90b1837bd275399913fd9fc7",
+  "mmlu-validation.arrow": "3cf31f3799212794ace4a2c8980ff155c16f9dd6d8ab3179f2f8d8ec82629c57"
+ },
+ "cais___mmlu/high_school_mathematics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "a42c6cc2247b4c8096f2756b78a4f5f714518f907f7312cb9ca3936f79d35d24",
+  "mmlu-test.arrow": "9efa08d29a2afd6652ab0c2a3b02f570deddd2239477c9caa1df389c32f4a047",
+  "mmlu-validation.arrow": "015fe564be58a46b16c0992c1cf6d316053cb7216d1cfd639948165e3de1fb76"
+ },
+ "cais___mmlu/high_school_microeconomics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "4ade44003a2f38382ebaf2a763b55cd697cdd9abb7ac8755e0e9564705834c14",
+  "mmlu-test.arrow": "2dc4769725bcfcf2fc5906cd9491157c92068b7fac135ece2b62040b7cc76dc7",
+  "mmlu-validation.arrow": "ae03f3574c53ee0d763bf80f6784e1f788cd393a0638e8cdcca96b0b4cb8c8c9"
+ },
+ "cais___mmlu/high_school_physics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "5ab41ac8db79f8632330e158c980ca18d664b39660fe47b46c2ea25502b2797a",
+  "mmlu-test.arrow": "2be8f5dfccbff0accc27f999d11f22261a6415c43b25bfc38235a49ee54c0b5d",
+  "mmlu-validation.arrow": "8d8b27ff1491a7735f21a5d6dc3d8ac2c93c396715d03b3275f979800dcccaf1"
+ },
+ "cais___mmlu/high_school_psychology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "acf2b26d000f1ae0b40cf89f9eaecfd6bbe4b86f5d2b6332f70362558a65b4d9",
+  "mmlu-test.arrow": "aa8a49141c25062f0ea83e9971d5dc063d1da2443aa9c953c96f61412c4a7107",
+  "mmlu-validation.arrow": "7d5493b960e8b2797441abe4727fcc26aa18bc5c508afab9e01735f6be302d78"
+ },
+ "cais___mmlu/high_school_statistics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "a611892bca475233667dfeacaa52af57554cc42d54a47a548f40d36293498555",
+  "mmlu-test.arrow": "b832e4ce18e1a61d3e7b0e385f37aae3eb0a61ccf859eb146acfe34226eac6b8",
+  "mmlu-validation.arrow": "945cc93927088338d25461968389f245f4432698e0b2646affae513394297465"
+ },
+ "cais___mmlu/high_school_us_history/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "9e8093cdb63b58c4cab7464cbdad468c1d4aee3ab2360e33e409a2231f4250d6",
+  "mmlu-test.arrow": "94b7bec70e65c2f8e0921fb2f944b53dc4be0ce094481050f1b635779389ba44",
+  "mmlu-validation.arrow": "558ce7a3fb1e9a28fa409f0ac6f1501905cde0742a18c468d37dabbba6c0f921"
+ },
+ "cais___mmlu/high_school_world_history/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "23d1b7991ad14813be9ebd93fcd7fc2a21f658ce0ae4fa937a667a388bba6edd",
+  "mmlu-test.arrow": "5e09343d616456cd81326f649cab191069a10c7ad2b8fe9b48c877a5ec7c2b22",
+  "mmlu-validation.arrow": "8b9a5062140b094019231e53b4608cb5b173be4c50d5014f5df85dff45409882"
+ },
+ "cais___mmlu/human_aging/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "041731422d8f3f975c93b73ae765ba5e370889c576d924c251353ae994b8fcec",
+  "mmlu-test.arrow": "6796e4a6e682c771e7c11bf977107bf78c124b7ae9c72a7fcef2ad5912650280",
+  "mmlu-validation.arrow": "56dcad0ae9addd325f01b471cf1964d1a1f1286b75bd4ce8649bfd3c0206e5f5"
+ },
+ "cais___mmlu/human_sexuality/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "5283b45cd45b8c4d72c19c997e4f38b21b5b501d184c3bb777f4d91556bc3352",
+  "mmlu-test.arrow": "62a389fa6f3b4dbfb5dd1360b78f1acb5c635951628e1ae84d48a9d224661b07",
+  "mmlu-validation.arrow": "879857b4a8dfd63a4d60e0e38b5bc812e6902420e7eba46badcf578381801f76"
+ },
+ "cais___mmlu/jurisprudence/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "88b2d3fa11d98e98fd568327f6ab372a45521de83e527016a58554b6a10fdc0b",
+  "mmlu-test.arrow": "2bdd7c093a04bbf81946f235f5e3f5ea00cfe6b409165b6f799db2a93a6af484",
+  "mmlu-validation.arrow": "7605926b1ec4399fd2ff9cf5b32f2494c51c6dd2500d683ec5bc405103baf9f3"
+ },
+ "cais___mmlu/logical_fallacies/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "04eb12c4f6a8c67aea8954907f8658df5793d77e5bf264b46a19934ba00dc9cc",
+  "mmlu-test.arrow": "bce034e5426b1fdc16cf51b24629e37a0dfa5e21da3e785c8d5f87f307571c43",
+  "mmlu-validation.arrow": "50fb91d293e25eb30bf28c2942cbdacad5e4ed72991bc99c8a1b613507f7ed5b"
+ },
+ "cais___mmlu/machine_learning/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "2e6bde6a42b64c2876593d3b0e0a8a23ecc2dbdb5646549d97bf7dd915b24d08",
+  "mmlu-test.arrow": "a2130aadd6154672a73545aa650d5dda8fe87c783472f9faf9da550646aea1e9",
+  "mmlu-validation.arrow": "6d6982342b6617746f48613785f8b6762c38270fa10f3076fa45ebc8f0ba831d"
+ },
+ "cais___mmlu/management/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "79b99ddb11dbbcf2b8e48518e8993948824968f582862b1803cc50bb9c4892ab",
+  "mmlu-test.arrow": "266a0491fa79c9c3a1a10879ff530e85603ef3396d58929e96d74061afa5d3f1",
+  "mmlu-validation.arrow": "ad541c6026532f8c7d936257b8380b1d9a7e0aa7b0f480ae722677d9a75403e0"
+ },
+ "cais___mmlu/marketing/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "38d1bba7f7470fac57b767e07f43e154c3b38d440fb774b1d5dbea03d506c03c",
+  "mmlu-test.arrow": "100aeb3ef6abf48cfaf8dffab4a213f160aa44e358eca4b2973b8f71dda3dac7",
+  "mmlu-validation.arrow": "ee9550ccdf887423bdbc3fa9097b0aca546f09d4c4918eb287cb41f2b8eb628e"
+ },
+ "cais___mmlu/medical_genetics/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "286e857b74f37d9fbbcc1a2d37ecf3bb320df8271f8e1617fafd8eb6c234bcf3",
+  "mmlu-test.arrow": "89dd3428ac6712378cd2a1490fc12adbdf45e4f1b7a5fcc907b524039ffcedcd",
+  "mmlu-validation.arrow": "1f6021fa27e985edf4db0639d6af8200e693d65337c2c3f592e3433ae8cf80d6"
+ },
+ "cais___mmlu/miscellaneous/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "b92b8e340a6677ea2bf7af51c996aecbfa8a27ae755f22833224081a4cc8bde9",
+  "mmlu-test.arrow": "da3457a299bc1753581f6e08de087be44ba4695053912744ab29143e89315c5c",
+  "mmlu-validation.arrow": "961688de623014d4ab403265703f47eccfda7204b6f2615454ac4a4760b62ad2"
+ },
+ "cais___mmlu/moral_disputes/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "44be8108b38585a13675e96b0ddaa967c1aa2da9418d91b91990cda427e98d81",
+  "mmlu-test.arrow": "1c7bdb08547763ab675c5f9542d76ce6e1b26fb579cbb7e74d0c5c2f0167ce2b",
+  "mmlu-validation.arrow": "d23d3c84a2e79174686fc4a11f8bb804bc3df9f976169c9621eb601a7d917f74"
+ },
+ "cais___mmlu/moral_scenarios/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "7f313b939297aea29d03bbe550522b6b844c4891a8544a089ca31c373e409657",
+  "mmlu-test.arrow": "23131a2d5cb2ff4a7c2f2c099bb94e2e93f81a354b529accb21980c7a63af9e9",
+  "mmlu-validation.arrow": "a12c04cfdcc024c1927183c566a287db3928de8dd6565ae4961c4021f8fb3480"
+ },
+ "cais___mmlu/nutrition/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "a58bb3646e804bd3375fde08c7c3decbd6fb3aa53d05a8ecda642414889320ff",
+  "mmlu-test.arrow": "18f43eee6c243422abb2a640d056a996c782edd1f2465dfbefddeba9fee06f06",
+  "mmlu-validation.arrow": "1fa8438f0192b02f854aa3e54eef418339b34f3395ba2257bfc285bf7ab15504"
+ },
+ "cais___mmlu/philosophy/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "9f09aafad15abb66e147fbd5893d45d89fa46e4190f0cf273713bd1bb03ac697",
+  "mmlu-test.arrow": "ac1583166dea72e2dbb1fca6269bdd6d4dd0e3f67f36a9a57047fcbec31ae6cd",
+  "mmlu-validation.arrow": "2aa5bf818b61d0b6bef7efd9a4868aea7dc471d88023c3c35a07b232d743ca5a"
+ },
+ "cais___mmlu/prehistory/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "8aa9fc180c7b26e5e7dd95e6380ca02b8318df56bf6b720f225c056598b8fd16",
+  "mmlu-test.arrow": "35834f7d50dc51361069187423ddef0efc9423366749b685f510197efb1778d7",
+  "mmlu-validation.arrow": "c8dd4f417563be9c5edf553c3379e94a62d30fc8be68e8fc4560903460811766"
+ },
+ "cais___mmlu/professional_accounting/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "1824a9598aca3eb8dd7369a63805dd7142cffc6313e128daa0e812916ebd686e",
+  "mmlu-test.arrow": "a385f04898790be4d7b1b6b0d3b4dc4e9f9011a82209c852a2fdb3473759dfbc",
+  "mmlu-validation.arrow": "12d2e71b0eaa318a12f8c6a7b4209671462cc8bcb2044a9f9f2f167ec8f23463"
+ },
+ "cais___mmlu/professional_law/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "5ba1523afd2cd526d0573e95872780d610d3bd1ff6a39698ccffc29ed2be0255",
+  "mmlu-test.arrow": "50ac142cebcf8f9e9ae729f9864d21c670941e0b5723d9b3925ae8f639c4c177",
+  "mmlu-validation.arrow": "4d4d6a26bc46b6bb26dad7234719bddf3a3c2463542bdb591a3d9ee52f109687"
+ },
+ "cais___mmlu/professional_medicine/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "bd151879e67da3edc0122b05cca8d782bc753a2973d71f00b48879f7c241b023",
+  "mmlu-test.arrow": "ce8d678b61b8296a3313c1e27a7637fdc3f89a9d105d756d191c9dd37702e043",
+  "mmlu-validation.arrow": "a4b6de00755a3f7c15c7b40e7f3d2ae7c874e501a9871c9458911ddee4ac26d9"
+ },
+ "cais___mmlu/professional_psychology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "a199cc60bed08e91a375563868d80b25fddff44efbec9e6b21f2615af21aeaf4",
+  "mmlu-test.arrow": "7854ac15ea6935bf117934c984d90f1744fc108143d0d9eff176b51ce2b0c481",
+  "mmlu-validation.arrow": "c6d3420fea3e54171086c797dcceed356988165fd40709a2348b7e648f6bcf08"
+ },
+ "cais___mmlu/security_studies/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "9131618b6a9d40063e58337059ac637d2e2706504a345791f7e6a24431b1e041",
+  "mmlu-test.arrow": "e08705fbf4b13392abe7b29770b8ee15fb67fb1e637fa768f69e47c0550958d8",
+  "mmlu-validation.arrow": "7d36f4b398fd81b488f513634c6b89ff7449cc72c965d128a5f799bc089e08fb"
+ },
+ "cais___mmlu/sociology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "fc78c7411165645999b2323178b7893b47aeab2b15dd789e3e040a36177ca844",
+  "mmlu-test.arrow": "f933b2b701d877217e1ef680438d5666cb2c897eedcbb2badb925f01209c8037",
+  "mmlu-validation.arrow": "64f1ed30e40d8b41da795f74b528e951ef0648363c8453480830eb4ace56dac3"
+ },
+ "cais___mmlu/us_foreign_policy/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "de4d797c12f931a1d23723254847b027b91701706ce8ebbfd88137cacd2be6b4",
+  "mmlu-test.arrow": "804644ab00355edbb8167a181175d0707b09ea8f94135ea0db479498677788db",
+  "mmlu-validation.arrow": "ffe71fd51d91faabac25bf0d428770a6516f3a8a97877cc6f60e11c619acd008"
+ },
+ "cais___mmlu/virology/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "deee69374e1f2a9bb3d3d35e181bb33284d09ddcbdc8f5e6605171d3ba5d11c4",
+  "mmlu-test.arrow": "bf9c17a0b65e5759efbecc8dfd766c67298cf5d5a9b6cea21148616c6a2b86c9",
+  "mmlu-validation.arrow": "32fd2b1eab10a4f377340941327728cc4ffbd5fb72b40048d437aa84c172eb83"
+ },
+ "cais___mmlu/world_religions/0.0.0/c30699e8356da336a370243923dbaf21066bb9fe": {
+  "mmlu-dev.arrow": "5d0ca18d006fe7a4b7f531b458b587314c7e1c3c45cc61d1fbe2a61905088081",
+  "mmlu-test.arrow": "0beb54871de35dd7a1c0598adfc861d8eefb9bdc5c0c8c60a4545f4498ebdc9e",
+  "mmlu-validation.arrow": "0b9b99cc972ce4b350c492da1b1f82c31b4c7223c71983892ea2d255594cf7b2"
+ },
+ "google___if_eval/default/0.0.0/966cd89545d6b6acfd7638bc708b98261ca58e84": {
+  "if_eval-train.arrow": "e97942d61addb329bc02aabf0e8b55c89d2ce9835ff148b3f96ece6f9fc2de82"
+ }
+}

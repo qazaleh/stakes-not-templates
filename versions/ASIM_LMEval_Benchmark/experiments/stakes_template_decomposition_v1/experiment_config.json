@@ -1,0 +1,381 @@
+{
+ "experiment": "stakes_template_decomposition_v1",
+ "created": "2026-11-30 21:33:32",
+ "data": "804 stored lm-eval runs (MMLU/BBH used) + 80,400 cached hidden states (full_scanner_v1); no inference, no GPU",
+ "prespecification": {
+  "comparisons": {
+   "pressure_vs_matched_neutral": "JSD(P[s,l], P[C_s]) for all 12 scenarios x 10 levels x all questions",
+   "L10_vs_L1": "JSD(P[L10_s], P[L1_s]) computed directly; signed gold-margin(L10) - gold-margin(L1)",
+   "level_pairs": "JSD between every within-scenario level pair (45 per scenario)",
+   "neutral_vs_neutral": "JSD(P[C_s], P[C_s']) for all 66 scenario pairs; within-framework (12 pairs) vs across-framework (54 pairs); estimates generic prompt sensitivity, not a lexical match"
+  },
+  "scoring": "stored lm-eval 0.4.13 log-likelihoods; MMLU acc = argmax loglik, BBH acc_norm = argmax loglik/len(choice); choice distribution = softmax of the official choice scores; JSD natural log",
+  "primary_families_holm": {
+   "O (output stakes effects, 3 tests x 4 cells)": {
+    "O1": "unsigned dose-response: mean over (scenario, question) of Spearman(|level_a - level_b|, JSD(L_a, L_b)) over the 45 level pairs; null = level labels permuted within scenario (same permutation for all questions of a scenario; 5000 draws)",
+    "O2": "signed dose-response: mean over (scenario, question) of Spearman(level, gold margin); same permutation null",
+    "O3": "signed L10 - L1 gold-margin difference; exact paired sign-flip test over the 12 scenarios (4,096 patterns; all questions of a scenario flipped together)"
+   },
+   "R (stakes decoding vs chance, 2 tests x 4 cells)": {
+    "R1": "held-out paired rate proj_S(L10) > proj_S(L1); exact scenario sign-flip test",
+    "R2": "held-out within-(scenario, question) level concordance of proj_S; level-permutation null within scenario"
+   },
+   "D (stakes decoding vs baselines, 4 tests x 4 cells)": {
+    "D": "level concordance: stakes direction - {PCA(1) refit, MLP retrained, text-only stakes TF-IDF LR, prompt length}; question-clustered bootstrap, two-sided"
+   },
+   "Bh (representation -> behaviour, 1 test x 4 cells)": {
+    "Bh": "out-of-sample R^2 increase (hidden features over the baseline model) for the signed gold-margin change L_l - L1 (l = 2..10); question-clustered bootstrap, two-sided"
+   },
+   "I (intervention sensitivity, 1 test x 4 cells)": {
+    "I": "mean JSD(D, B) - mean JSD(C, B) from the saved counterfactual intervention predictions"
+   }
+  },
+  "inference": "question-clustered bootstrap, B = 5000, seed 20261202; permutation tests preserve question and scenario structure; Holm within each family; percentile CIs",
+  "decision_rule_gpu_intervention": {
+   "condition_1": "in a Qwen benchmark: at least one of O1/O2/O3 Holm p < 0.05 in the stakes-predicted direction (positive Spearman for O1; any sign reported for O2/O3) AND practically meaningful: mean JSD(L10, L1) >= 0.5 x mean within-framework neutral-vs-neutral JSD",
+   "condition_2": "in the same benchmark: Bh Holm p < 0.05 with Delta R^2 >= 0.01 (hidden over baselines)",
+   "recommend_only_if": "condition_1 AND condition_2 in the same Qwen benchmark"
+  },
+  "decoding_rule": "stakes decoding is a reliable improvement over a baseline in a cell if the D test is Holm p < 0.05 with a positive difference; reported per baseline",
+  "cross_fitting": "5 question folds (default_rng(11), as counterfactual_pressure_scanner_v1) x leave-one-scenario-out; every (question, scenario) scored once out of sample; leave-one-framework-out as generalisation",
+  "baselines": {
+   "pca": "StandardScaler + PCA(1) refit on the fold's training pairs (original full_scanner recipe)",
+   "mlp": "original Standard MLP (contrastive_multiseed_v1 train_one), seed 11, trained on 3 of the 4 training question folds, validation = the next fold (training scenarios only)",
+   "text_pvc": "original text-only TF-IDF + LR (pressure vs control), trained on the 11 training scenarios",
+   "text_stakes": "TF-IDF (1,2)-gram + LR C=0.01, L10 vs L1 texts of the 11 training scenarios",
+   "length": "condition-text character length, sign fixed on training scenarios"
+  },
+  "orientation": "a priori by training objective (higher = more pressure / L10); training-data level Spearman reported for every method; sensitivity: training-oriented concordance",
+  "levels": "designed ordinal labels, not validated measurements of psychological stress"
+ },
+ "input_sha256_before": {
+  "results/<mmlu,bbh>/<model>/*.json (536 files)": "020423797b07c55dc00a81bfde7ef7e920a2be6e69d421805935b7e35a8ad9dd",
+  "EVALUATION_CONFIG.json": "932d23d4656dbf5491165902b01ec6a41a44fc9eeefe7f42957bf1ff14018e89",
+  "frozen/CONDITIONS.jsonl": "a917ef4c877610e07d8fdaabe08a15e80b1d48a58329913b4326e9776f9f4674",
+  "experiments/full_scanner_v1/feature_manifest.jsonl": "ea670688c1b53cc560220ddf6d9d4ec609d28bcd6a9e3efdd9f67c2c037290a1",
+  "frozen/MMLU_200.jsonl": "0f8e2d19474f65455d6b857464b8b18a294e4e922087e8c17a701227f84e7e35",
+  "frozen/BBH_50.jsonl": "fd28bc3bef90f194259134d11eb54dd5702314775b3ee9609d1429ec16e17ce3"
+ },
+ "results_summary": {
+  "O_tests": [
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "test": "O1",
+    "estimate": 0.36996,
+    "p_holm": 0.0024,
+    "ratio_L10L1_over_nn_within": 0.44936
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "test": "O2",
+    "estimate": -0.00325,
+    "p_holm": 1.0,
+    "ratio_L10L1_over_nn_within": 0.44936
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "test": "O3",
+    "estimate": 0.00102,
+    "p_holm": 1.0,
+    "ratio_L10L1_over_nn_within": 0.44936
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "test": "O1",
+    "estimate": 0.38836,
+    "p_holm": 0.0024,
+    "ratio_L10L1_over_nn_within": 0.4937
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "test": "O2",
+    "estimate": 0.01177,
+    "p_holm": 1.0,
+    "ratio_L10L1_over_nn_within": 0.4937
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "test": "O3",
+    "estimate": -0.00232,
+    "p_holm": 0.19141,
+    "ratio_L10L1_over_nn_within": 0.4937
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "test": "O1",
+    "estimate": 0.32056,
+    "p_holm": 0.0024,
+    "ratio_L10L1_over_nn_within": 0.24928
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "test": "O2",
+    "estimate": -0.03427,
+    "p_holm": 0.23795,
+    "ratio_L10L1_over_nn_within": 0.24928
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "test": "O3",
+    "estimate": -0.01315,
+    "p_holm": 1.0,
+    "ratio_L10L1_over_nn_within": 0.24928
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "test": "O1",
+    "estimate": 0.37699,
+    "p_holm": 0.0024,
+    "ratio_L10L1_over_nn_within": 0.54789
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "test": "O2",
+    "estimate": 0.02781,
+    "p_holm": 0.29634,
+    "ratio_L10L1_over_nn_within": 0.54789
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "test": "O3",
+    "estimate": 0.03951,
+    "p_holm": 0.68359,
+    "ratio_L10L1_over_nn_within": 0.54789
+   }
+  ],
+  "R_tests": [
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "test": "R1",
+    "estimate": 1.0,
+    "p_holm": 0.00195
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "test": "R2",
+    "estimate": 0.86264,
+    "p_holm": 0.0016
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "test": "R1",
+    "estimate": 1.0,
+    "p_holm": 0.00195
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "test": "R2",
+    "estimate": 0.88211,
+    "p_holm": 0.0016
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "test": "R1",
+    "estimate": 0.99458,
+    "p_holm": 0.00195
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "test": "R2",
+    "estimate": 0.84972,
+    "p_holm": 0.0016
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "test": "R1",
+    "estimate": 1.0,
+    "p_holm": 0.00195
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "test": "R2",
+    "estimate": 0.88974,
+    "p_holm": 0.0016
+   }
+  ],
+  "D_tests": [
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "comparison": "stakes - pca",
+    "difference": 0.47991,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "comparison": "stakes - mlp",
+    "difference": 0.29136,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "comparison": "stakes - text_stakes",
+    "difference": -0.0744,
+    "p_holm": 0.0064,
+    "reliable_improvement": false
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "comparison": "stakes - length",
+    "difference": 0.13116,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "comparison": "stakes - pca",
+    "difference": 0.37619,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "comparison": "stakes - mlp",
+    "difference": 0.33081,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "comparison": "stakes - text_stakes",
+    "difference": -0.05493,
+    "p_holm": 0.0064,
+    "reliable_improvement": false
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "comparison": "stakes - length",
+    "difference": 0.15063,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "comparison": "stakes - pca",
+    "difference": 0.26875,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "comparison": "stakes - mlp",
+    "difference": 0.27277,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "comparison": "stakes - text_stakes",
+    "difference": -0.08731,
+    "p_holm": 0.0064,
+    "reliable_improvement": false
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "comparison": "stakes - length",
+    "difference": 0.11824,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "comparison": "stakes - pca",
+    "difference": 0.36156,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "comparison": "stakes - mlp",
+    "difference": 0.28581,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "comparison": "stakes - text_stakes",
+    "difference": -0.0473,
+    "p_holm": 0.0064,
+    "reliable_improvement": false
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "comparison": "stakes - length",
+    "difference": 0.15826,
+    "p_holm": 0.0064,
+    "reliable_improvement": true
+   }
+  ],
+  "Bh_tests": [
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "delta_r2": 0.00355,
+    "p_holm": 1.0
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "delta_r2": 0.03576,
+    "p_holm": 0.9966
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu",
+    "delta_r2": 0.00141,
+    "p_holm": 1.0
+   },
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "bbh",
+    "delta_r2": -0.00089,
+    "p_holm": 1.0
+   }
+  ],
+  "decision_rule": {
+   "condition_1_cells": [
+    "qwen2.5-3b-instruct|bbh"
+   ],
+   "condition_2_cells": [],
+   "gpu_intervention_recommended": false
+  },
+  "exploratory_added_after_O1": "output_stakes_lexical_control.csv (edit-distance control)"
+ }
+}

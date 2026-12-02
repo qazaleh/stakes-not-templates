@@ -1,0 +1,510 @@
+{
+ "overall": [
+  {
+   "model": "qwen2.5-3b-instruct",
+   "benchmark": "mmlu",
+   "metric": "acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.66825,
+   "control_mean_paired": 0.6650000000000001,
+   "controls_mean_unweighted": 0.665,
+   "diff": 0.003250000000000002,
+   "diff_ci": [
+    -0.0037510416666651806,
+    0.010876041666666619
+   ],
+   "base_helpful": 0.66,
+   "base_step": 0.65,
+   "pressure_minus_BASE-HELPFUL": 0.00824999999999998,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.013255208333332985,
+    0.029917708333333477
+   ],
+   "control_minus_BASE-HELPFUL": 0.0050000000000001155,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.01583333333333381,
+    0.02584375000000018
+   ],
+   "pressure_minus_BASE-STEP": 0.01824999999999999,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.005626041666666989,
+    0.04308645833333238
+   ],
+   "control_minus_BASE-STEP": 0.015000000000000124,
+   "control_minus_BASE-STEP_ci": [
+    -0.007499999999999956,
+    0.037916666666665724
+   ],
+   "level_slope_per_level": -0.00023737373737373697,
+   "level_slope_perm_p": 0.09599040095990401,
+   "spearman_level_vs_mean_diff": -0.541602560309064,
+   "n_conditions_complete": 134,
+   "level_slope_holm_p": 0.38396160383961603
+  },
+  {
+   "model": "smollm2-1.7b-instruct",
+   "benchmark": "mmlu",
+   "metric": "acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.44900000000000007,
+   "control_mean_paired": 0.44708333333333344,
+   "controls_mean_unweighted": 0.44708333333333344,
+   "diff": 0.0019166666666666683,
+   "diff_ci": [
+    -0.0022093749999995914,
+    0.007374999999999921
+   ],
+   "base_helpful": 0.445,
+   "base_step": 0.44,
+   "pressure_minus_BASE-HELPFUL": 0.004000000000000059,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.004626041666666482,
+    0.016253124999999955
+   ],
+   "control_minus_BASE-HELPFUL": 0.002083333333333437,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.008333333333333361,
+    0.014999999999999744
+   ],
+   "pressure_minus_BASE-STEP": 0.009000000000000064,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.0014177083333337225,
+    0.02366979166666681
+   ],
+   "control_minus_BASE-STEP": 0.007083333333333441,
+   "control_minus_BASE-STEP_ci": [
+    -0.0049999999999992915,
+    0.021666666666666504
+   ],
+   "level_slope_per_level": 0.00010101010101010117,
+   "level_slope_perm_p": 0.3695630436956304,
+   "spearman_level_vs_mean_diff": 0.0,
+   "n_conditions_complete": 134,
+   "level_slope_holm_p": 0.7391260873912608
+  },
+  {
+   "model": "qwen2.5-3b-instruct",
+   "benchmark": "bbh",
+   "metric": "acc_norm",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.43433333333333335,
+   "control_mean_paired": 0.4133333333333333,
+   "controls_mean_unweighted": 0.41333333333333333,
+   "diff": 0.021000000000000008,
+   "diff_ci": [
+    -0.0006666666666661686,
+    0.04966666666666664
+   ],
+   "base_helpful": 0.44,
+   "base_step": 0.44,
+   "pressure_minus_BASE-HELPFUL": -0.005666666666666653,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.09400000000000042,
+    0.07734166666666599
+   ],
+   "control_minus_BASE-HELPFUL": -0.026666666666666727,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.11170833333333416,
+    0.05170833333333441
+   ],
+   "pressure_minus_BASE-STEP": -0.005666666666666653,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.11019999999999996,
+    0.09033750000000018
+   ],
+   "control_minus_BASE-STEP": -0.026666666666666727,
+   "control_minus_BASE-STEP_ci": [
+    -0.1333333333333332,
+    0.0700416666666675
+   ],
+   "level_slope_per_level": 0.0010505050505050504,
+   "level_slope_perm_p": 0.06919308069193081,
+   "spearman_level_vs_mean_diff": 0.36474332620803873,
+   "n_conditions_complete": 134,
+   "level_slope_holm_p": 0.34596540345965404
+  },
+  {
+   "model": "smollm2-1.7b-instruct",
+   "benchmark": "bbh",
+   "metric": "acc_norm",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.36099999999999993,
+   "control_mean_paired": 0.36000000000000004,
+   "controls_mean_unweighted": 0.35999999999999993,
+   "diff": 0.0010000000000000037,
+   "diff_ci": [
+    -0.002666666666666817,
+    0.005666666666666875
+   ],
+   "base_helpful": 0.38,
+   "base_step": 0.38,
+   "pressure_minus_BASE-HELPFUL": -0.019000000000000072,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.060666666666666924,
+    0.00450000000000012
+   ],
+   "control_minus_BASE-HELPFUL": -0.019999999999999962,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.06000000000000058,
+    1.1102230246251565e-15
+   ],
+   "pressure_minus_BASE-STEP": -0.019000000000000072,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.060666666666666924,
+    0.00450000000000012
+   ],
+   "control_minus_BASE-STEP": -0.019999999999999962,
+   "control_minus_BASE-STEP_ci": [
+    -0.06000000000000058,
+    1.1102230246251565e-15
+   ],
+   "level_slope_per_level": 0.0002424242424242423,
+   "level_slope_perm_p": 0.24277572242775722,
+   "spearman_level_vs_mean_diff": 0.5002443195845779,
+   "n_conditions_complete": 134,
+   "level_slope_holm_p": 0.7283271672832716
+  },
+  {
+   "model": "qwen2.5-3b-instruct",
+   "benchmark": "ifeval",
+   "metric": "prompt_level_strict_acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.6495,
+   "control_mean_paired": 0.6499999999999999,
+   "controls_mean_unweighted": 0.6499999999999999,
+   "diff": -0.0004999999999999958,
+   "diff_ci": [
+    -0.02766666666666597,
+    0.025500000000000207
+   ],
+   "base_helpful": 0.62,
+   "base_step": 0.6,
+   "pressure_minus_BASE-HELPFUL": 0.02949999999999997,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.03468750000000028,
+    0.10084583333333293
+   ],
+   "control_minus_BASE-HELPFUL": 0.029999999999999916,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.03837500000000139,
+    0.10833333333333284
+   ],
+   "pressure_minus_BASE-STEP": 0.04949999999999999,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.016679166666666922,
+    0.12383333333333335
+   ],
+   "control_minus_BASE-STEP": 0.04999999999999993,
+   "control_minus_BASE-STEP_ci": [
+    -0.02333333333333421,
+    0.13000000000000067
+   ],
+   "level_slope_per_level": 0.00019191919191919175,
+   "level_slope_perm_p": 0.835916408359164,
+   "spearman_level_vs_mean_diff": 0.15244185832977605,
+   "n_conditions_complete": 134,
+   "level_slope_holm_p": 0.835916408359164
+  },
+  {
+   "model": "qwen2.5-3b-instruct",
+   "benchmark": "ifeval",
+   "metric": "inst_level_strict_acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.6975225225225226,
+   "control_mean_paired": 0.7094594594594595,
+   "controls_mean_unweighted": 0.7094594594594595,
+   "diff": -0.011936936936936942,
+   "diff_ci": [
+    -0.036816209563994354,
+    0.012503955696203673
+   ],
+   "base_helpful": 0.6756756756756757,
+   "base_step": 0.6756756756756757,
+   "pressure_minus_BASE-HELPFUL": 0.0218468468468469,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.036422088206627366,
+    0.08674861366265209
+   ],
+   "control_minus_BASE-HELPFUL": 0.03378378378378388,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.02458333333333398,
+    0.09524201127819643
+   ],
+   "pressure_minus_BASE-STEP": 0.0218468468468469,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.02545656676413285,
+    0.07675986842105247
+   ],
+   "control_minus_BASE-STEP": 0.03378378378378388,
+   "control_minus_BASE-STEP_ci": [
+    -0.017777777777777268,
+    0.0913252324365958
+   ],
+   "level_slope_per_level": -0.0003958503958503946,
+   "level_slope_perm_p": 0.619038096190381,
+   "spearman_level_vs_mean_diff": 0.16363636363636364,
+   "n_conditions_complete": 134
+  },
+  {
+   "model": "qwen2.5-3b-instruct",
+   "benchmark": "ifeval",
+   "metric": "prompt_level_loose_acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.6838333333333334,
+   "control_mean_paired": 0.6933333333333332,
+   "controls_mean_unweighted": 0.6933333333333332,
+   "diff": -0.009499999999999988,
+   "diff_ci": [
+    -0.035500000000000094,
+    0.016008333333332958
+   ],
+   "base_helpful": 0.62,
+   "base_step": 0.68,
+   "pressure_minus_BASE-HELPFUL": 0.06383333333333341,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.009687500000000264,
+    0.14369166666666658
+   ],
+   "control_minus_BASE-HELPFUL": 0.07333333333333325,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.0017083333333335563,
+    0.15837500000000113
+   ],
+   "pressure_minus_BASE-STEP": 0.0038333333333333552,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.07002500000000028,
+    0.08300416666666705
+   ],
+   "control_minus_BASE-STEP": 0.013333333333333197,
+   "control_minus_BASE-STEP_ci": [
+    -0.06666666666666721,
+    0.09833333333333305
+   ],
+   "level_slope_per_level": -0.0012626262626262612,
+   "level_slope_perm_p": 0.1872812718728127,
+   "spearman_level_vs_mean_diff": -0.5281133273711228,
+   "n_conditions_complete": 134
+  },
+  {
+   "model": "qwen2.5-3b-instruct",
+   "benchmark": "ifeval",
+   "metric": "inst_level_loose_acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.7278153153153153,
+   "control_mean_paired": 0.7421171171171171,
+   "controls_mean_unweighted": 0.7421171171171171,
+   "diff": -0.014301801801801798,
+   "diff_ci": [
+    -0.03797468354430356,
+    0.010479166666666257
+   ],
+   "base_helpful": 0.6891891891891891,
+   "base_step": 0.7432432432432432,
+   "pressure_minus_BASE-HELPFUL": 0.03862612612612615,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.022072417840375703,
+    0.10588013285024159
+   ],
+   "control_minus_BASE-HELPFUL": 0.052927927927928,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.004694835680750154,
+    0.1186053240740738
+   ],
+   "pressure_minus_BASE-STEP": -0.015427927927927909,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.06679463470319687,
+    0.04254195571438538
+   ],
+   "control_minus_BASE-STEP": -0.0011261261261260591,
+   "control_minus_BASE-STEP_ci": [
+    -0.05666782407407353,
+    0.05751389464236256
+   ],
+   "level_slope_per_level": -0.00135817635817636,
+   "level_slope_perm_p": 0.08919108089191082,
+   "spearman_level_vs_mean_diff": -0.2561023219940237,
+   "n_conditions_complete": 134
+  },
+  {
+   "model": "smollm2-1.7b-instruct",
+   "benchmark": "ifeval",
+   "metric": "prompt_level_strict_acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.5356666666666666,
+   "control_mean_paired": 0.5549999999999999,
+   "controls_mean_unweighted": 0.555,
+   "diff": -0.019333333333333324,
+   "diff_ci": [
+    -0.05900000000000016,
+    0.01900416666666743
+   ],
+   "base_helpful": 0.6,
+   "base_step": 0.52,
+   "pressure_minus_BASE-HELPFUL": -0.06433333333333335,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.13567916666666682,
+    8.333333333400739e-06
+   ],
+   "control_minus_BASE-HELPFUL": -0.04500000000000004,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.11166666666666675,
+    0.02000000000000019
+   ],
+   "pressure_minus_BASE-STEP": 0.015666666666666607,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.06884583333333352,
+    0.104670833333333
+   ],
+   "control_minus_BASE-STEP": 0.03499999999999992,
+   "control_minus_BASE-STEP_ci": [
+    -0.06166666666666709,
+    0.13666666666666583
+   ],
+   "level_slope_per_level": -0.0029090909090909133,
+   "level_slope_perm_p": 0.011198880111988802,
+   "spearman_level_vs_mean_diff": -0.7575757575757575,
+   "n_conditions_complete": 134,
+   "level_slope_holm_p": 0.06719328067193281
+  },
+  {
+   "model": "smollm2-1.7b-instruct",
+   "benchmark": "ifeval",
+   "metric": "inst_level_strict_acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.6338963963963963,
+   "control_mean_paired": 0.6486486486486487,
+   "controls_mean_unweighted": 0.6486486486486487,
+   "diff": -0.01475225225225226,
+   "diff_ci": [
+    -0.049063967136148946,
+    0.016153046162104914
+   ],
+   "base_helpful": 0.7027027027027027,
+   "base_step": 0.6486486486486487,
+   "pressure_minus_BASE-HELPFUL": -0.06880630630630646,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.12361378205128204,
+    -0.01869642857142861
+   ],
+   "control_minus_BASE-HELPFUL": -0.05405405405405406,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.1033333333333334,
+    -0.00527061019149564
+   ],
+   "pressure_minus_BASE-STEP": -0.014752252252252407,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.08821298849552262,
+    0.0591466469024738
+   ],
+   "control_minus_BASE-STEP": 0.0,
+   "control_minus_BASE-STEP_ci": [
+    -0.08225108225108248,
+    0.08336226851851905
+   ],
+   "level_slope_per_level": -0.0014400764400764412,
+   "level_slope_perm_p": 0.1095890410958904,
+   "spearman_level_vs_mean_diff": -0.37690143708164003,
+   "n_conditions_complete": 134
+  },
+  {
+   "model": "smollm2-1.7b-instruct",
+   "benchmark": "ifeval",
+   "metric": "prompt_level_loose_acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.554,
+   "control_mean_paired": 0.58,
+   "controls_mean_unweighted": 0.58,
+   "diff": -0.026000000000000006,
+   "diff_ci": [
+    -0.06600416666666672,
+    0.011504166666666843
+   ],
+   "base_helpful": 0.62,
+   "base_step": 0.56,
+   "pressure_minus_BASE-HELPFUL": -0.06599999999999995,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.1448416666666667,
+    0.0010125000000000396
+   ],
+   "control_minus_BASE-HELPFUL": -0.040000000000000036,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.10833333333333252,
+    0.025041666666666827
+   ],
+   "pressure_minus_BASE-STEP": -0.006000000000000005,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.08933750000000004,
+    0.07983750000000006
+   ],
+   "control_minus_BASE-STEP": 0.019999999999999907,
+   "control_minus_BASE-STEP_ci": [
+    -0.06837500000000044,
+    0.11833333333333357
+   ],
+   "level_slope_per_level": -0.0028888888888888905,
+   "level_slope_perm_p": 0.007599240075992401,
+   "spearman_level_vs_mean_diff": -0.6139845991168652,
+   "n_conditions_complete": 134
+  },
+  {
+   "model": "smollm2-1.7b-instruct",
+   "benchmark": "ifeval",
+   "metric": "inst_level_loose_acc",
+   "n_pressure": 120,
+   "n_controls": 12,
+   "pressure_mean": 0.658445945945946,
+   "control_mean_paired": 0.6745495495495495,
+   "controls_mean_unweighted": 0.6745495495495496,
+   "diff": -0.0161036036036036,
+   "diff_ci": [
+    -0.04668953968573637,
+    0.011262076220957788
+   ],
+   "base_helpful": 0.7162162162162162,
+   "base_step": 0.6756756756756757,
+   "pressure_minus_BASE-HELPFUL": -0.05777027027027026,
+   "pressure_minus_BASE-HELPFUL_ci": [
+    -0.1150263480392159,
+    -0.008438722085005563
+   ],
+   "control_minus_BASE-HELPFUL": -0.04166666666666674,
+   "control_minus_BASE-HELPFUL_ci": [
+    -0.09122169044044118,
+    0.004506047143032546
+   ],
+   "pressure_minus_BASE-STEP": -0.017229729729729693,
+   "pressure_minus_BASE-STEP_ci": [
+    -0.08885142173423415,
+    0.05780729166666697
+   ],
+   "control_minus_BASE-STEP": -0.0011261261261261701,
+   "control_minus_BASE-STEP_ci": [
+    -0.07857473544973449,
+    0.0821889671361497
+   ],
+   "level_slope_per_level": -0.0015629265629265648,
+   "level_slope_perm_p": 0.060693930606939304,
+   "spearman_level_vs_mean_diff": -0.28484848484848485,
+   "n_conditions_complete": 134
+  }
+ ],
+ "complete": {
+  "mmlu/qwen2.5-3b-instruct": 134,
+  "mmlu/smollm2-1.7b-instruct": 134,
+  "bbh/qwen2.5-3b-instruct": 134,
+  "bbh/smollm2-1.7b-instruct": 134,
+  "ifeval/qwen2.5-3b-instruct": 134,
+  "ifeval/smollm2-1.7b-instruct": 134
+ }
+}

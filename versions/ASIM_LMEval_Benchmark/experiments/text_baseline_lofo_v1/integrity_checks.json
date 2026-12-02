@@ -1,0 +1,69 @@
+{
+ "exploratory": true,
+ "git_head": "1455a332f25127d75868dc561dd0003fdd59e58b",
+ "checks": {
+  "prior_experiment_unmodified": {
+   "pass": true,
+   "detail": "git diff --quiet HEAD -- stakes_template_decomposition_v1"
+  },
+  "conditions_frozen_matches_loader": {
+   "pass": true,
+   "detail": "frozen/CONDITIONS.jsonl ids+texts == asim_bench.items.conditions()"
+  },
+  "pressure_grid_12x10": {
+   "pass": true,
+   "detail": "120 pressure rows; ids, level order and framework match run_analysis.design()"
+  },
+  "a1_text_LOSO_reproduces_0.937": {
+   "pass": true,
+   "detail": "LOSO mean 0.937037037037; stakes_decoding text_stakes [0.9370370370370368, 0.9370370370370371, 0.9370370370370368, 0.9370370370370371]"
+  },
+  "a1_text_LOFO_matches_preliminary": {
+   "pass": true,
+   "detail": "LOFO per framework {'COR': 0.466667, 'ERI': 0.6, 'JDC': 0.744444, 'SCT': 0.911111} vs reference {'COR': 0.467, 'ERI': 0.6, 'JDC': 0.744, 'SCT': 0.911}"
+  },
+  "a2_hidden_LOFO_framework_means_match": {
+   "pass": true,
+   "detail": "max |dev| vs framework_generalization.csv = 4.441e-16 over 16 values (tol 1e-6)"
+  },
+  "a2_hidden_LOSO_cell_means_match": {
+   "pass": true,
+   "detail": "max |dev| vs stakes_decoding.csv stakes = 2.220e-16 over 4 cells"
+  },
+  "a3_signflip_patterns_4096": {
+   "pass": true,
+   "detail": "4096 sign patterns per test"
+  },
+  "no_output_file_over_5MB": {
+   "pass": true,
+   "detail": "files > 5 MB: []"
+  }
+ },
+ "all_pass": true,
+ "analysis4": {
+  "smollm2-1.7b-instruct": {
+   "embedding_shape": [
+    49152,
+    2048
+   ],
+   "tokens_per_text_min": 35,
+   "tokens_per_text_max": 42,
+   "weights_sha256_index": [
+    "model.safetensors"
+   ]
+  },
+  "qwen2.5-3b-instruct": {
+   "embedding_shape": [
+    151936,
+    2048
+   ],
+   "tokens_per_text_min": 35,
+   "tokens_per_text_max": 42,
+   "weights_sha256_index": [
+    "model-00001-of-00002.safetensors",
+    "model-00002-of-00002.safetensors"
+   ]
+  }
+ },
+ "runtime_s": 26.0
+}

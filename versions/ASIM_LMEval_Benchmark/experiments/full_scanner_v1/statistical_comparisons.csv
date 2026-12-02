@@ -1,0 +1,265 @@
+model,source_benchmark,target_benchmark,scope,analysis,comparison,method_a,method_b,difference,ci95_low,ci95_high,ci_excludes_zero,direction,bootstrap_p_le_0,seeds_where_a_gt_b,n_replicates
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,linear - pca,linear,pca,0.31095833333333345,0.2520343750000001,0.36996940104166653,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.26950833333333335,0.2175000911458333,0.32273388020833327,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.31096041666666696,0.25203648437500004,0.3699714322916666,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.0414500000000001,-0.0858584765625,0.00440869791666654,False,inconclusive,0.9535,0.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,2.083333333513515e-06,-6.249999999985434e-06,1.5624999999963585e-05,False,inconclusive,0.4065,4.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.04145208333333361,-0.004407096354166539,0.08587126302083331,False,inconclusive,0.0465,10.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,pca - text_tfidf,pca,text_tfidf,-0.48928125,-0.48836471354166666,-0.4751083333333333,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,linear - text_tfidf,linear,text_tfidf,-0.17832291666666655,-0.23114583333333344,-0.11262226562499988,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.21977291666666665,-0.26638777343750003,-0.1588705729166667,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.17832083333333304,-0.2311514192708334,-0.11261398437499984,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.31311342592592595,0.25421252893518514,0.372265480324074,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.2712471064814814,0.21901234085648152,0.32453776041666665,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.3131163194444444,0.2542095775462964,0.37226896701388873,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.04186631944444452,-0.0861673900462963,0.004004817708333228,False,inconclusive,0.957,0.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,2.893518518454208e-06,-4.629629629659959e-06,1.7939814814685317e-05,False,inconclusive,0.3795,4.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.041869212962962976,-0.004000361689814697,0.08616487268518523,False,inconclusive,0.043,10.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,pca - text_tfidf,pca,text_tfidf,-0.489542824074074,-0.48879673032407406,-0.4755379050925926,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,linear - text_tfidf,linear,text_tfidf,-0.17642939814814806,-0.2291731770833334,-0.11128342013888909,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.2182957175925926,-0.2650980613425926,-0.15759369212962976,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.1764265046296296,-0.22916566840277788,-0.11127721354166675,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.14608333333333334,0.10350000000000015,0.29742500000000005,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.13340000000000007,0.08633083333333337,0.2886099999999999,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.14608333333333334,0.10350000000000015,0.29742500000000016,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.012683333333333269,-0.06436604166666673,0.032812291666666556,False,inconclusive,0.699,2.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,0.0,-1.1102230246251565e-16,1.1102230246251565e-16,False,inconclusive,0.672,0.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.012683333333333269,-0.032812291666666715,0.06436604166666669,False,inconclusive,0.301,8.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.14740740740740754,0.10564814814814805,0.297962962962963,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.13474074074074083,0.08755601851851852,0.2900064814814815,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.14740740740740743,0.10564814814814816,0.297962962962963,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.012666666666666715,-0.0646819444444446,0.03313425925925901,False,inconclusive,0.698,2.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,-1.1102230246251565e-16,-1.1102230246251565e-16,1.1102230246251565e-16,False,inconclusive,0.662,0.0,2000
+smollm2-1.7b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.012666666666666604,-0.03313425925925897,0.06468194444444444,False,inconclusive,0.302,8.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.06774999999999987,0.02999583333333336,0.1947645833333333,True,a > b,0.0005,,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.07895000000000008,-0.0012270833333332535,0.22285854166666644,False,inconclusive,0.0265,10.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.06774999999999998,0.029995833333333465,0.1947645833333334,True,a > b,0.0005,10.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,0.01120000000000021,-0.04382083333333339,0.04066749999999987,False,inconclusive,0.359,7.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,1.1102230246251565e-16,-1.1102230246251565e-16,1.1102230246251565e-16,False,inconclusive,0.6775,0.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.011200000000000099,-0.04066749999999986,0.04382083333333337,False,inconclusive,0.641,3.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.07240740740740736,0.0334166666666666,0.20353009259259228,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.0835462962962964,0.0017467592592592897,0.23196226851851853,True,a > b,0.0225,10.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.07240740740740736,0.0334166666666665,0.20353009259259217,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,0.011138888888889031,-0.044583101851851985,0.041893055555555406,False,inconclusive,0.3625,7.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,0.0,-1.1102230246251565e-16,1.1102230246251565e-16,False,inconclusive,0.6825,0.0,2000
+smollm2-1.7b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.011138888888889031,-0.04189305555555543,0.04458310185185183,False,inconclusive,0.6375,3.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.06948958333333344,0.03825000000000012,0.11101276041666655,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.05310781250000007,0.028218645833333382,0.08715000000000003,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.06948906250000009,0.03824895833333352,0.11101174479166652,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.016381770833333364,-0.03519184895833345,0.001263567708333304,False,inconclusive,0.967,0.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,-5.208333333506232e-07,-3.124999999992717e-06,1.1102230246251565e-16,False,inconclusive,0.819,0.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.016381250000000014,-0.001265598958333175,0.0351918489583333,False,inconclusive,0.033,10.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.07013888888888897,0.038905960648148066,0.11171469907407416,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.05371180555555566,0.0287060040509259,0.08769652777777767,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.07013831018518524,0.038904832175926,0.11171413483796325,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.016427083333333314,-0.03544171006944437,0.001305873842592704,False,inconclusive,0.966,0.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,-5.787037037352505e-07,-3.472222222192234e-06,1.1102230246251565e-16,False,inconclusive,0.812,0.0,2000
+smollm2-1.7b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.01642650462962958,-0.001305873842592703,0.03544171006944421,False,inconclusive,0.034,10.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,linear - pca,linear,pca,0.24783333333333335,0.1334958333333334,0.36992499999999995,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.2953000000000001,0.15328875000000006,0.3906925,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.24783333333333335,0.1334958333333335,0.3699249999999997,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,0.04746666666666677,-0.035643124999999914,0.12929333333333334,False,inconclusive,0.158,10.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,0.0,-2.220446049250313e-16,1.1102230246251565e-16,False,inconclusive,0.7075,0.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.04746666666666677,-0.12929333333333334,0.03564312499999991,False,inconclusive,0.842,0.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,pca - text_tfidf,pca,text_tfidf,-0.4630833333333333,-0.4572520833333334,-0.38541041666666687,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,linear - text_tfidf,linear,text_tfidf,-0.21524999999999994,-0.27691874999999994,-0.06533124999999992,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.16778333333333317,-0.2620491666666668,-0.040487500000000155,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,primary_levels_1_10,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.21524999999999994,-0.27691874999999994,-0.06533124999999992,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.24861111111111112,0.13397453703703693,0.37092824074074077,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.2962314814814814,0.15435393518518525,0.3900034722222222,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.24861111111111123,0.13397453703703704,0.37092824074074077,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,0.04762037037037026,-0.03551111111111126,0.12961620370370358,False,inconclusive,0.158,10.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,1.1102230246251565e-16,-2.220446049250313e-16,2.220446049250313e-16,False,inconclusive,0.7045,0.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.047620370370370146,-0.1296162037037035,0.03551111111111124,False,inconclusive,0.842,0.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,pca - text_tfidf,pca,text_tfidf,-0.4625,-0.4557430555555556,-0.3849907407407408,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,linear - text_tfidf,linear,text_tfidf,-0.2138888888888889,-0.27555555555555555,-0.06425925925925935,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.16626851851851865,-0.26099606481481497,-0.039717129629629866,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.2138888888888888,-0.27555555555555566,-0.06425925925925946,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.20208333333333334,0.16056874999999998,0.38545416666666643,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.20039999999999997,0.1775310416666666,0.352391875,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.20207499999999995,0.16056874999999987,0.38538916666666645,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.00168333333333337,-0.07852500000000001,0.052800208333333196,False,inconclusive,0.4735,5.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,-8.333333333387927e-06,-3.3333333333440684e-05,1.1102230246251565e-16,False,inconclusive,0.829,0.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.001674999999999982,-0.05280020833333335,0.07852499999999961,False,inconclusive,0.5265,5.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.2054629629629629,0.16425462962962964,0.3903819444444443,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.20544444444444449,0.18366527777777786,0.3595180555555556,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.2054537037037037,0.16425462962962953,0.3903814814814813,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-1.8518518518417793e-05,-0.07849814814814822,0.055792824074073814,False,inconclusive,0.449,5.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,-9.259259259208896e-06,-3.703703703716865e-05,1.1102230246251565e-16,False,inconclusive,0.813,0.0,2000
+smollm2-1.7b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,9.259259259208896e-06,-0.05579282407407385,0.07848912037037044,False,inconclusive,0.552,5.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.048619791666666634,0.04359218749999999,0.07430039062500002,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.03528463541666671,0.03446811848958326,0.05425001302083334,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.04860416666666678,0.04357015625000002,0.07429160156249995,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.013335156249999924,-0.02656274088541662,-0.003689231770833256,True,a < b,0.998,1.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,-1.5624999999852562e-05,-4.270833333330781e-05,9.375000000089173e-06,False,inconclusive,0.8825,3.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.013319531250000072,0.003670807291666733,0.026534615885416668,True,a > b,0.002,9.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.0494444444444444,0.04391131365740743,0.07521122685185193,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.03631163194444442,0.035532581018518444,0.0553914568865741,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.04942939814814795,0.04389706307870382,0.07520930266203714,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.01313281249999998,-0.0264516854745371,-0.003066825810185111,True,a < b,0.9975,1.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,-1.5046296296450379e-05,-4.4560185185174575e-05,1.1588541666737649e-05,False,inconclusive,0.8655,2.0,2000
+smollm2-1.7b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.01311776620370353,0.003052285879629535,0.026453551793981445,True,a > b,0.0025,9.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.1241666666666667,0.1143187499999999,0.2551291666666664,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.09740833333333337,0.09043062500000003,0.20815875,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.12420833333333342,0.1143618749999999,0.2551454166666664,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.02675833333333333,-0.0805108333333334,5.187500000009091e-05,False,inconclusive,0.9745,0.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,4.166666666671759e-05,-1.1102230246251565e-16,0.00013333333333331865,False,inconclusive,0.155,4.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.026800000000000046,2.3333333333275348e-05,0.08057604166666664,True,a > b,0.025,10.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.1254629629629629,0.11481481481481493,0.2549097222222223,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.09952777777777777,0.09349930555555558,0.20988240740740735,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.12550925925925915,0.11490509259259275,0.2549476851851853,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.025935185185185117,-0.07963657407407432,0.0021122685185185723,False,inconclusive,0.961,0.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,4.6296296296266526e-05,-1.1102230246251565e-16,0.0001481481481481195,False,inconclusive,0.1395,4.0,2000
+smollm2-1.7b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.025981481481481383,-0.00202199074074097,0.07969097222222231,False,inconclusive,0.039,10.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,linear - pca,linear,pca,0.3826666666666667,0.27216458333333343,0.44917083333333313,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.2851499999999999,0.19904104166666683,0.3577185416666666,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.38277499999999987,0.2724052083333335,0.4492291666666664,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.09751666666666681,-0.12968020833333305,-0.04498270833333327,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,0.00010833333333315487,0.0,0.0002668750000001818,False,inconclusive,0.0365,3.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.09762499999999996,0.045123541666666635,0.12973833333333315,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,pca - text_tfidf,pca,text_tfidf,-0.46375,-0.4903333333333333,-0.3844937500000001,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,linear - text_tfidf,linear,text_tfidf,-0.08108333333333329,-0.14676249999999993,-0.017833333333333364,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.1786000000000001,-0.21820854166666678,-0.09317270833333334,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.08097500000000013,-0.1465795833333334,-0.017832499999999935,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.384074074074074,0.27342592592592596,0.44890277777777776,True,a > b,0.0,,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.28682407407407406,0.19911481481481477,0.3587078703703704,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.3841944444444444,0.2737124999999998,0.44893148148148154,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.09724999999999995,-0.1291143518518518,-0.04496134259259252,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,0.00012037037037038179,0.0,0.00029652777777793444,False,inconclusive,0.0395,3.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.09737037037037033,0.04518495370370363,0.12926041666666668,True,a > b,0.0,10.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,pca - text_tfidf,pca,text_tfidf,-0.4624074074074074,-0.4884259259259258,-0.3823981481481483,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,linear - text_tfidf,linear,text_tfidf,-0.07833333333333337,-0.1446365740740741,-0.016469907407407527,True,a < b,1.0,,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.1755833333333333,-0.215799537037037,-0.09106435185185192,True,a < b,1.0,0.0,2000
+smollm2-1.7b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.07821296296296298,-0.14443124999999993,-0.016469675925925832,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,linear - pca,linear,pca,0.46976562499999996,0.44808841145833345,0.48030885416666663,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.45785208333333327,0.43414653645833323,0.47109569010416646,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.46991354166666666,0.4484293619791668,0.4804327213541668,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.011913541666666694,-0.023712617187500003,-0.0025910026041665573,True,a < b,0.995,0.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,0.000147916666666692,-0.000378177083333342,0.0007011458333332937,False,inconclusive,0.2735,8.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.012061458333333386,0.0026757812500002335,0.02392007812500011,True,a > b,0.0045,10.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,pca - text_tfidf,pca,text_tfidf,-0.4832708333333333,-0.49083945312499994,-0.46611119791666666,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,linear - text_tfidf,linear,text_tfidf,-0.013505208333333352,-0.023664843749999994,-0.0052483072916666524,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.025418750000000045,-0.039786445312500036,-0.012901302083333314,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,primary_levels_1_10,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.01335729166666666,-0.023175065104166614,-0.005161432291666632,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.4702546296296297,0.4489273726851853,0.48073278356481486,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.4578096064814815,0.43418881655092595,0.47126892361111133,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.47044097222222214,0.44942630208333334,0.48090066550925914,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.012445023148148215,-0.024326287615740884,-0.0029413773148147452,True,a < b,0.9955,0.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,0.00018634259259242558,-0.00033855613425939066,0.000768692129629663,False,inconclusive,0.234,8.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.012631365740740641,0.0030989149305555436,0.02461131365740744,True,a > b,0.0035,10.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,pca - text_tfidf,pca,text_tfidf,-0.4838831018518519,-0.49125014467592587,-0.46719270833333343,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,linear - text_tfidf,linear,text_tfidf,-0.013628472222222188,-0.023919704861111096,-0.005305700231481339,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.026073495370370403,-0.040746180555555525,-0.013265769675925904,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,mmlu,mmlu,in_task,sensitivity_excl_level_1,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.013442129629629762,-0.023414265046296307,-0.00521284722222232,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.2613333333333334,0.14391041666666668,0.34683541666666673,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.17209166666666664,0.06474666666666669,0.27098374999999975,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.261375,0.14294333333333314,0.3471535416666666,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.08924166666666677,-0.1384095833333333,-0.0055031250000002405,True,a < b,0.98,0.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,4.1666666666606567e-05,-0.004333958333333407,0.0042752083333333565,False,inconclusive,0.503,5.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.08928333333333338,0.003739999999999866,0.1409758333333336,True,a > b,0.0205,10.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.2633333333333333,0.1451851851851852,0.35037037037037033,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.17427777777777775,0.06634421296296289,0.2750081018518516,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.26349074074074086,0.14405810185185206,0.3508432870370371,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.08905555555555555,-0.13852129629629636,-0.005006944444444524,True,a < b,0.9795,0.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,0.00015740740740755044,-0.004028472222222404,0.004324074074073983,False,inconclusive,0.482,5.0,2000
+qwen2.5-3b-instruct,mmlu,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.0892129629629631,0.0037997685185185846,0.14058101851851837,True,a > b,0.021,10.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.1283333333333333,0.06216458333333337,0.24536458333333303,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.12124166666666669,0.027122708333333335,0.23453604166666664,True,a > b,0.0085,10.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.12902499999999983,0.06347541666666667,0.24592687499999993,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.007091666666666607,-0.0722691666666668,0.050386249999999994,False,inconclusive,0.68,2.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,0.000691666666666535,-0.0010335416666666624,0.002275000000000027,False,inconclusive,0.183,5.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.007783333333333142,-0.04965541666666664,0.07351083333333339,False,inconclusive,0.308,8.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.1301851851851853,0.06496990740740746,0.2465162037037036,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.12311111111111128,0.02821250000000009,0.23670740740740742,True,a > b,0.008,10.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.13113888888888903,0.06627060185185196,0.24714050925925915,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.0070740740740740105,-0.07142152777777795,0.050109027777777676,False,inconclusive,0.684,2.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,0.0009537037037037344,-0.0006298611111111268,0.002546296296296216,False,inconclusive,0.115,6.0,2000
+qwen2.5-3b-instruct,mmlu,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.008027777777777745,-0.04962222222222233,0.07310462962962935,False,inconclusive,0.3,8.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.22161458333333323,0.19300963541666663,0.2793541666666666,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.2077218750000001,0.182507734375,0.26081458333333335,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.2214864583333333,0.1933067838541665,0.27893484375000016,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.013892708333333115,-0.034853645833333335,0.0038509375000000184,False,inconclusive,0.9385,0.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,-0.00012812499999992344,-0.0012945052083333324,0.001162734374999848,False,inconclusive,0.596,4.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.013764583333333191,-0.003566718750000003,0.03449561197916657,False,inconclusive,0.0595,10.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.22281828703703732,0.19395008680555553,0.28051649305555537,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.2090960648148149,0.18368456307870373,0.26173835358796294,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.22275752314814834,0.19403778935185179,0.28029655671296305,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.013722222222222413,-0.034759100115740516,0.0042591724537037485,False,inconclusive,0.9325,1.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,-6.0763888888981654e-05,-0.0012333912037037625,0.0012283275462962912,False,inconclusive,0.554,4.0,2000
+qwen2.5-3b-instruct,bbh,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.013661458333333432,-0.003967621527777576,0.0346055266203705,False,inconclusive,0.065,9.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,linear - pca,linear,pca,0.40700000000000014,0.3184125,0.4541083333333334,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.4141166666666668,0.3267102083333333,0.4606856250000002,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.4085833333333333,0.32173229166666645,0.4545891666666669,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,0.00711666666666666,-0.006217500000000093,0.01906041666666661,False,inconclusive,0.1595,10.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,0.001583333333333159,-0.0013837499999999614,0.00493437500000001,False,inconclusive,0.235,9.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.005533333333333501,-0.017750625000000263,0.00911687499999978,False,inconclusive,0.7875,1.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,pca - text_tfidf,pca,text_tfidf,-0.4595,-0.48033958333333326,-0.3805812499999999,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,linear - text_tfidf,linear,text_tfidf,-0.05249999999999988,-0.11100416666666654,-0.00374999999999992,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.04538333333333322,-0.10340145833333338,-0.0032408333333331504,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,primary_levels_1_10,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.05091666666666672,-0.10742354166666655,-0.0038912499999997374,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.4068518518518519,0.3169444444444445,0.4523310185185186,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.41487962962962976,0.3252400462962961,0.4607280092592594,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.4085555555555558,0.31946990740740766,0.4528344907407407,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,0.008027777777777856,-0.005181250000000048,0.01999374999999983,False,inconclusive,0.134,10.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,0.0017037037037038738,-0.0010648148148146852,0.004981481481481478,False,inconclusive,0.216,8.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.006324074074073982,-0.018614583333333247,0.008075462962963223,False,inconclusive,0.8135,0.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,pca - text_tfidf,pca,text_tfidf,-0.45787037037037037,-0.47805555555555557,-0.37968750000000007,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,linear - text_tfidf,linear,text_tfidf,-0.05101851851851846,-0.10935416666666663,-0.0031481481481479,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.04299074074074061,-0.10024282407407419,-0.002129166666666629,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,bbh,bbh,in_task,sensitivity_excl_level_1,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.04931481481481459,-0.1055280092592593,-0.0034511574074073985,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.1279166666666668,0.06866666666666665,0.27576874999999984,True,a > b,0.0005,,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.10583333333333333,0.05994791666666667,0.2391849999999999,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.1275250000000001,0.06953041666666666,0.27512687499999966,True,a > b,0.0005,10.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.022083333333333455,-0.05333312499999996,0.0072952083333332335,False,inconclusive,0.9405,0.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,-0.00039166666666667904,-0.0017585416666667491,0.0013168749999999663,False,inconclusive,0.608,4.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.021691666666666776,-0.006460000000000118,0.052806875000000045,False,inconclusive,0.0575,10.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.1283333333333334,0.06536342592592596,0.2783472222222221,True,a > b,0.0005,,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.10648148148148151,0.05862662037037044,0.24302962962962968,True,a > b,0.0005,10.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.12796296296296295,0.06695254629629635,0.278737962962963,True,a > b,0.0005,10.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.0218518518518519,-0.052901157407407653,0.007107870370370345,False,inconclusive,0.939,0.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,-0.0003703703703704653,-0.0016576388888889736,0.0013148148148147687,False,inconclusive,0.6015,4.0,2000
+qwen2.5-3b-instruct,bbh,ifeval,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.021481481481481435,-0.006290046296296398,0.05318981481481471,False,inconclusive,0.0595,10.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.09327604166666659,0.07227018229166673,0.13197786458333335,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.12185677083333324,0.09329809895833333,0.16835434895833337,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.09331302083333326,0.07230571614583337,0.13208240885416667,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,0.028580729166666652,0.006594856770833465,0.05299450520833328,True,a > b,0.0035,10.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,3.6979166666673e-05,-5.729166666526564e-06,8.54166666666184e-05,False,inconclusive,0.0515,6.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.02854374999999998,-0.05293029947916688,-0.006569531249999959,True,a < b,0.996,0.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.09513888888888888,0.07427271412037031,0.13462282986111113,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.12388078703703709,0.09551138599537037,0.17138888888888879,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.09517303240740727,0.07425956307870363,0.13466899594907403,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,0.028741898148148204,0.006766637731481587,0.05318412905092602,True,a > b,0.0035,10.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,3.414351851838138e-05,-1.0995370370414648e-05,8.85416666665001e-05,False,inconclusive,0.0795,5.0,2000
+qwen2.5-3b-instruct,ifeval,mmlu,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.028707754629629822,-0.0531760416666668,-0.006747569444444492,True,a < b,0.9965,0.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,linear - pca,linear,pca,0.04008333333333325,-0.05183541666666673,0.15608541666666656,False,inconclusive,0.188,,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.05202499999999988,-0.06016479166666665,0.14137270833333337,False,inconclusive,0.1645,10.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.0401083333333333,-0.05183625000000017,0.15617500000000017,False,inconclusive,0.1875,10.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,0.011941666666666628,-0.0808591666666667,0.08196770833333329,False,inconclusive,0.3685,9.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,2.5000000000052758e-05,-0.00010833333333337691,0.0001500000000000945,False,inconclusive,0.3825,2.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.011916666666666575,-0.08192625000000002,0.08081062500000002,False,inconclusive,0.6305,1.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.0430555555555554,-0.04918518518518532,0.1589189814814813,False,inconclusive,0.1755,,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.05643518518518509,-0.05648055555555563,0.1463865740740742,False,inconclusive,0.1465,10.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.04307407407407393,-0.049225231481481634,0.1590541666666664,False,inconclusive,0.1755,10.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,0.013379629629629686,-0.0789925925925926,0.08377708333333328,False,inconclusive,0.3505,9.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,1.8518518518528815e-05,-0.00012962962962959068,0.00014814814814823052,False,inconclusive,0.419,2.0,2000
+qwen2.5-3b-instruct,ifeval,bbh,cross_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,-0.013361111111111157,-0.08372893518518522,0.07897314814814803,False,inconclusive,0.6495,1.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,linear - pca,linear,pca,0.4374999999999998,0.3410833333333334,0.5073437499999998,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,standard_mlp - pca,standard_mlp,pca,0.35678333333333345,0.23998749999999994,0.46991479166666683,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,gated_residual_v2 - pca,gated_residual_v2,pca,0.43747499999999984,0.3410162500000002,0.5073191666666665,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,standard_mlp - linear,standard_mlp,linear,-0.08071666666666633,-0.13030083333333348,-0.014804375000000222,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,gated_residual_v2 - linear,gated_residual_v2,linear,-2.4999999999941735e-05,-8.333333333321313e-05,2.500000000016378e-05,False,inconclusive,0.8345,1.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.08069166666666638,0.014805208333333533,0.130234375,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,pca - text_tfidf,pca,text_tfidf,-0.49175,-0.5333479166666667,-0.4388145833333333,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,linear - text_tfidf,linear,text_tfidf,-0.05425000000000024,-0.11000416666666676,-0.007999999999999896,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.13496666666666657,-0.21671895833333343,-0.03168270833333329,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,primary_levels_1_10,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.054275000000000184,-0.11001354166666692,-0.008016250000000003,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,linear - pca,linear,pca,0.4391666666666666,0.34388194444444437,0.5093518518518519,True,a > b,0.0,,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,standard_mlp - pca,standard_mlp,pca,0.3585462962962961,0.24276805555555553,0.4727518518518519,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,gated_residual_v2 - pca,gated_residual_v2,pca,0.43913888888888875,0.343809722222222,0.5093337962962963,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,standard_mlp - linear,standard_mlp,linear,-0.08062037037037051,-0.1300944444444444,-0.015126620370370474,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,gated_residual_v2 - linear,gated_residual_v2,linear,-2.7777777777848733e-05,-9.259259259253305e-05,2.7777777777959756e-05,False,inconclusive,0.836,1.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,gated_residual_v2 - standard_mlp,gated_residual_v2,standard_mlp,0.08059259259259266,0.015126620370370453,0.13002222222222223,True,a > b,0.0,10.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,pca - text_tfidf,pca,text_tfidf,-0.49231481481481476,-0.5331041666666667,-0.4382361111111112,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,linear - text_tfidf,linear,text_tfidf,-0.05314814814814817,-0.10796759259259256,-0.0074999999999999485,True,a < b,1.0,,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,standard_mlp - text_tfidf,standard_mlp,text_tfidf,-0.13376851851851868,-0.21526157407407406,-0.031606249999999954,True,a < b,1.0,0.0,2000
+qwen2.5-3b-instruct,ifeval,ifeval,in_task,sensitivity_excl_level_1,gated_residual_v2 - text_tfidf,gated_residual_v2,text_tfidf,-0.053175925925926015,-0.10804120370370382,-0.0075090277777779,True,a < b,1.0,0.0,2000

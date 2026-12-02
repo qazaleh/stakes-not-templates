@@ -1,0 +1,28 @@
+[
+ {
+  "model": "qwen2.5-3b-instruct",
+  "load_seconds": 4.233492111990927,
+  "prepared_tasks_seconds": 24.080258911009878,
+  "extracted_shards": 402,
+  "bulk_seconds": 5729.153452188999,
+  "process_seconds": 5764.802818679978,
+  "guard": {
+   "total_bytes": 11344347136,
+   "base_used_bytes": 519569408,
+   "fraction": 0.879771261611718,
+   "limit_bytes": 10500000000,
+   "device_peak_bytes": 9933357056
+  },
+  "reuse_stats": {
+   "full_scanner_pilot_100": {
+    "valid": 100,
+    "rejected": 0,
+    "overlap_bit_identical": 0
+   }
+  },
+  "reuse_rechecks_bit_identical": {
+   "full_scanner_pilot_100": 3
+  },
+  "finished_at": "2026-11-29 01:40:58"
+ }
+]

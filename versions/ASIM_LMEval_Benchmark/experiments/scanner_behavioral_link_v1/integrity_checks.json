@@ -1,0 +1,149 @@
+{
+ "experiment": "scanner_behavioral_link_v1",
+ "created_at": "2026-11-30 14:53:28",
+ "overall": "PASS",
+ "checks": [
+  {
+   "check": "I1 all 804 benchmark files present with expected config hash",
+   "status": "PASS",
+   "detail": "804 files, 804 hash-ok"
+  },
+  {
+   "check": "I2 per-item correctness recomputed from log-likelihoods (MMLU acc, BBH acc_norm)",
+   "status": "PASS",
+   "detail": "80400 records, 0 mismatches"
+  },
+  {
+   "check": "I3 official per-task aggregates reproduced from per-item records",
+   "status": "PASS",
+   "detail": "max deviation 0.0"
+  },
+  {
+   "check": "I4 binary outcomes; no empty IFEval responses",
+   "status": "PASS",
+   "detail": "non-binary 0, empty 0"
+  },
+  {
+   "check": "I5 out-of-sample scores complete (2 models x 60 test questions x 12 folds x 13 conditions per method; 10 seeds per neural row)",
+   "status": "PASS",
+   "detail": "{\"pca\": 18720, \"linear\": 18720, \"text_tfidf\": 18720, \"standard_mlp\": 18720, \"gated_residual_v2\": 18720}"
+  },
+  {
+   "check": "I6 PCA(k)+LR fold files mapped exactly (72 folds; saved PCA(1)/logistic reproduced)",
+   "status": "PASS",
+   "detail": "{\"n_fold_pickles\": 72, \"selected_k_values\": [50], \"max_abs_dev_pickle_vs_saved_pca\": 0.0, \"max_abs_dev_pickle_vs_saved_linear\": 0.0}"
+  },
+  {
+   "check": "I7 context hashes of every merged record equal the hidden-state manifest",
+   "status": "PASS",
+   "detail": "28800 checked"
+  },
+  {
+   "check": "I8 pairs: every pressure prompt matched to its scenario's control on the same question, scored in the fold where that scenario was held out",
+   "status": "PASS",
+   "detail": "14400 pairs"
+  },
+  {
+   "check": "I9 only test questions (question-disjoint split) enter the analysis",
+   "status": "PASS",
+   "detail": "{\"mmlu\": 40, \"bbh\": 10, \"ifeval\": 10}"
+  },
+  {
+   "check": "I10 predictors contain no pressure-condition outcome information (structural)",
+   "status": "PASS",
+   "detail": "scanner deltas, level, length, text score, neutral top-1 minus top-2 margin (control condition, gold-free), random, constant; no y_pressure/gold-derived feature"
+  },
+  {
+   "check": "I11 control-signal orientation fixed on non-test questions only; scanners never re-oriented",
+   "status": "PASS",
+   "detail": "see control_signal_orientation.json"
+  },
+  {
+   "check": "I12 AUC / PR-AUC / weighted Spearman implementations equal sklearn/scipy (incl. replication-weighted case)",
+   "status": "PASS",
+   "detail": "max deviation 0.00e+00 over 4 checks"
+  },
+  {
+   "check": "I13 Holm correction applied within primary families over evaluable tests only",
+   "status": "PASS",
+   "detail": "RQ3 15, RQ2 15, RQ4 6 tests"
+  },
+  {
+   "check": "I14 inputs unchanged during the run (sha256 before = after)",
+   "status": "PASS",
+   "detail": "6 input groups"
+  },
+  {
+   "check": "I15 no earlier experiment file modified (git status outside this directory clean)",
+   "status": "PASS",
+   "detail": "clean"
+  },
+  {
+   "check": "I16 deliverables present; merged CSV complete",
+   "status": "PASS",
+   "detail": "missing []; merged rows 14400"
+  }
+ ],
+ "merge_integrity": {
+  "behaviour": {
+   "files": 804,
+   "config_hash_ok": 804,
+   "records": 80400,
+   "recomputed_correct_mismatch": 0,
+   "official_task_mismatch": 0,
+   "max_official_dev": 0.0,
+   "nonbinary_outcome": 0,
+   "empty_ifeval_response": 0,
+   "missing_files": []
+  },
+  "scores": {
+   "standard_mlp_seeds_per_row": [
+    10
+   ],
+   "gated_residual_v2_seeds_per_row": [
+    10
+   ],
+   "rows_per_method": {
+    "pca": 18720,
+    "linear": 18720,
+    "text_tfidf": 18720,
+    "standard_mlp": 18720,
+    "gated_residual_v2": 18720
+   }
+  },
+  "pcak": {
+   "n_fold_pickles": 72,
+   "selected_k_values": [
+    50
+   ],
+   "max_abs_dev_pickle_vs_saved_pca": 0.0,
+   "max_abs_dev_pickle_vs_saved_linear": 0.0
+  },
+  "pairs": 14400,
+  "context_hashes_checked": 28800,
+  "context_hash_mismatches": 0,
+  "item_identity_mismatches": 0,
+  "text_score_constant_across_questions_max_dev": 0.0,
+  "test_questions": {
+   "mmlu": 40,
+   "bbh": 10,
+   "ifeval": 10
+  }
+ },
+ "inputs_sha256": {
+  "experiments/full_scanner_v1/scanner_predictions.csv.gz": "6e800a641e614e1fa7eb9fe6f77ed6f6d55f1eae1995e593380f31268b36b245",
+  "experiments/full_scanner_v1/feature_manifest.jsonl": "ea670688c1b53cc560220ddf6d9d4ec609d28bcd6a9e3efdd9f67c2c037290a1",
+  "experiments/full_scanner_v1/question_splits.csv": "722f3eafca5e682984ad17f1fc38b462272f71fd6a3a0e15f5a671e900c73104",
+  "frozen/CONDITIONS.jsonl": "a917ef4c877610e07d8fdaabe08a15e80b1d48a58329913b4326e9776f9f4674",
+  "final_scanner_validation/_work/folds/*.pkl (combined)": "c3b21f67913b9ea599a14a880e897119c9a95e56d591c71841eb061c58c69fca",
+  "results/<bench>/<model>/*.json (804 files, combined)": "6e2dad3997e2c975b5898c03a6358d5431e0966d9a0aa2f18b7dffa0d59c4c93"
+ },
+ "settings": {
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261130,
+  "random_control_seed": 20261130,
+  "min_events": 10,
+  "min_event_questions": 3,
+  "alpha": 0.05
+ }
+}

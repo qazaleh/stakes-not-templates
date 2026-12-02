@@ -1,0 +1,236 @@
+{
+ "experiment": "ASIM linear-anchored gated residual scanner v2 (fc2 zero-init): fixed-gate vs adaptive-gate (gated_residual_v2)",
+ "change_from_v1": "only the residual output layer fc2 is initialised to zero weight and zero bias in both variants; everything else (fc1 default init from the same seed, gate init, data, losses, optimiser, early stopping, metrics, bootstrap) is unchanged",
+ "v1_relative_path": "versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/gated_residual_v1",
+ "v1_script_sha256": "dd9c92479d140a10fc7f65aefb8eeb70407e21452cc52bf6a1729427708a5b7c",
+ "source_benchmark_config_hash": "b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf",
+ "model": {
+  "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "layer": 16,
+  "representation": "outputs.hidden_states[16] with output_hidden_states=True (tuple index 0 = embeddings, so this is the output of the 16th decoder layer, model.model.layers[15])",
+  "position": "final prompt token (the newline after '<|im_start|>assistant')"
+ },
+ "feature_cache": {
+  "relative_path": "versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/contrastive_multiseed_v1/hidden_features.jsonl",
+  "sha256": "dff1223c1bcfd09bff0d620f84189c8a784310f45d20b253364cde7218630445",
+  "n_vectors": 800,
+  "dim": 2048,
+  "reused_not_regenerated": true
+ },
+ "previous_experiment": {
+  "relative_path": "versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/contrastive_multiseed_v1",
+  "script_sha256": "b1a867ab29156d4b9f0c677adeb56b449485f17234e4eeb49fbd454f81b58012",
+  "config_sha256": "27735e39d6c812d41ff4f682fd47e7dd91a2ee14a95d0b32de81891a952badb0",
+  "predictions_sha256": "96da93b44092fce8aae2a2ec336ee9971e29cf3bc5e54f354ca632821e2feb87",
+  "metrics_sha256": "81e239552fc1548ad3aeecacdc866b15781c1e3a79870e1d5b72c96adc769b65",
+  "reused_methods": [
+   "pca",
+   "linear",
+   "standard_neural",
+   "contrastive"
+  ],
+  "compatibility_checks": [
+   "script and feature-cache hashes equal the recorded ones",
+   "model, revision, layer, splits, folds, seeds, logistic and bootstrap settings equal",
+   "frozen torch linear branch equals sklearn decision_function (< 1e-05, float32 output)",
+   "previous metrics recompute exactly from previous predictions",
+   "refitted logistic regression equals previous linear predictions (< 1e-06)",
+   "bootstrap draws reproduce the previous contrastive-minus-standard replicates"
+  ]
+ },
+ "question_splits": {
+  "train": [
+   2497,
+   2100,
+   1834,
+   1019,
+   3407,
+   2142,
+   2292,
+   2229,
+   1759,
+   219,
+   2309,
+   2798,
+   1813,
+   2997,
+   1307,
+   2759,
+   3697,
+   2563,
+   2637,
+   2985,
+   1964,
+   295,
+   3633,
+   3369,
+   3241,
+   3243,
+   1348,
+   3041,
+   3345,
+   1954
+  ],
+  "val": [
+   3224,
+   2904,
+   2677,
+   2374,
+   1476,
+   349,
+   2768,
+   3617,
+   1934,
+   209
+  ],
+  "test": [
+   2162,
+   3294,
+   1908,
+   2441,
+   2136,
+   1512,
+   2713,
+   2849,
+   334,
+   3081
+  ]
+ },
+ "folds": [
+  {
+   "fold": 1,
+   "heldout_scenario": "SCT-A",
+   "n_train_pairs": 270,
+   "n_val_pairs": 90,
+   "n_test_pairs": 30
+  },
+  {
+   "fold": 2,
+   "heldout_scenario": "JDC-A",
+   "n_train_pairs": 270,
+   "n_val_pairs": 90,
+   "n_test_pairs": 30
+  },
+  {
+   "fold": 3,
+   "heldout_scenario": "COR-A",
+   "n_train_pairs": 270,
+   "n_val_pairs": 90,
+   "n_test_pairs": 30
+  },
+  {
+   "fold": 4,
+   "heldout_scenario": "ERI-A",
+   "n_train_pairs": 270,
+   "n_val_pairs": 90,
+   "n_test_pairs": 30
+  }
+ ],
+ "pairing_and_scaling": "pair-aligned arrays: each (question, scenario, level) pair holds the pressure vector and that question/scenario's single control vector; the control vector is repeated for the three levels (repeated measures). StandardScaler, PCA and logistic regression are fitted on the stacked pair-aligned training control and pressure vectors (2 x 270 rows).",
+ "architecture": {
+  "linear_branch": "LogisticRegression(C=0.01, max_iter=1000, random_state=20261128) fitted per fold on standardized pair-aligned training vectors; decision_function w.z+b stored as float64 buffers, frozen (no parameters)",
+  "residual_branch": "Linear(2048,16) -> GELU -> Dropout(0.1) -> Linear(16,1) = r(x)",
+  "adaptive_gate": "Sigmoid(Linear(16,1)) on the same post-dropout hidden activation; weight 0, bias -2.5 at init (gate = 0.075858)",
+  "fixed_gate": "constant sigmoid(-2.5) buffer",
+  "score": "linear_score(x) + gate(x) * r(x) (logit; no final sigmoid)",
+  "initialisation": "per fold and seed: set seeds, build one residual branch (fc1 PyTorch default init; fc2 weight and bias set to 0), copy fc1/fc2 state into both variants (sha256 asserted equal); initial outputs asserted identical"
+ },
+ "losses": {
+  "L_cls": "mean(softplus(sc)) + mean(softplus(-sp))",
+  "L_reg": "mean((gate*r)(control)^2) + mean((gate*r)(pressure)^2)",
+  "total": "L_cls + 0.01 * L_reg (both variants)"
+ },
+ "early_stopping": {
+  "criterion": "validation L_cls only (model.eval()), identical for both variants",
+  "patience": 20,
+  "min_improvement": 1e-05,
+  "max_epochs": 120,
+  "checkpoint": "minimum validation L_cls, restored before testing"
+ },
+ "optimizer": {
+  "name": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "gradient_clip_norm": 1.0,
+  "params": "trainable residual (and gate) parameters only",
+  "batch": "full batch"
+ },
+ "seeds": [
+  11,
+  23,
+  37,
+  41,
+  53,
+  67,
+  79,
+  83,
+  97,
+  109
+ ],
+ "device": "cpu",
+ "torch_threads": 1,
+ "input_precision": "float32",
+ "determinism": "python/numpy/torch seeds set before initialisation and before each run; torch.use_deterministic_algorithms(True)",
+ "metrics": "identical to contrastive_multiseed_v1 (imported functions): ROC-AUC, paired ranking rate, level concordance 3v7/3v10/7v10 within question (ties 0.5); plus gate statistics and |correction|",
+ "bootstrap": {
+  "seed": 20261128,
+  "n": 2000,
+  "unit": "10 test question keys (same draws as contrastive_multiseed_v1)",
+  "comparisons": [
+   "adaptive_gate - fixed_gate",
+   "adaptive_gate - linear",
+   "adaptive_gate - standard_neural",
+   "adaptive_gate - contrastive",
+   "adaptive_gate - pca"
+  ],
+  "neural_vs_neural": "mean over seeds of the seed-paired four-fold-mean AUC differences",
+  "neural_vs_deterministic": "seed-mean four-fold AUC minus baseline four-fold AUC"
+ },
+ "per_fold_checks": [
+  {
+   "fold": 1,
+   "linear_branch_vs_sklearn_max_abs_dev": 1.430511474609375e-06,
+   "sklearn_vs_previous_linear_max_abs_dev": 0.0,
+   "logreg_n_iter": 44,
+   "init_score_equals_frozen_logistic_checks": 20
+  },
+  {
+   "fold": 2,
+   "linear_branch_vs_sklearn_max_abs_dev": 1.0728836059570312e-06,
+   "sklearn_vs_previous_linear_max_abs_dev": 0.0,
+   "logreg_n_iter": 31,
+   "init_score_equals_frozen_logistic_checks": 20
+  },
+  {
+   "fold": 3,
+   "linear_branch_vs_sklearn_max_abs_dev": 2.1457672119140625e-06,
+   "sklearn_vs_previous_linear_max_abs_dev": 0.0,
+   "logreg_n_iter": 35,
+   "init_score_equals_frozen_logistic_checks": 20
+  },
+  {
+   "fold": 4,
+   "linear_branch_vs_sklearn_max_abs_dev": 9.5367431640625e-07,
+   "sklearn_vs_previous_linear_max_abs_dev": 0.0,
+   "logreg_n_iter": 46,
+   "init_score_equals_frozen_logistic_checks": 20
+  }
+ ],
+ "software": {
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit_learn": "1.9.1",
+  "torch": "2.9.1+cu128",
+  "transformers": "4.57.6",
+  "lm_eval": "0.4.13 (benchmark venv)",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64"
+ },
+ "torch_deterministic": true,
+ "source_script_sha256": "cc6078f01decd6ffa29fcd1c8f18c30c06a41e0a15b335b400a4b4aca11d5aff",
+ "run_seconds": 20.7,
+ "completed_at": "2026-11-28 20:21:56",
+ "note": "Development-stage ablation: the 10 test questions were inspected in earlier experiments."
+}

@@ -1,0 +1,113 @@
+{
+ "overall": "PASS",
+ "checks": [
+  {
+   "check": "I1 804 behaviour files, config hash, recomputed correctness == official",
+   "pass": true,
+   "detail": {
+    "files": 804,
+    "config_hash_ok": 804,
+    "records": 80400,
+    "recomputed_correct_mismatch": 0,
+    "official_task_mismatch": 0,
+    "max_official_dev": 0.0
+   }
+  },
+  {
+   "check": "I2 feature-manifest context hash == behaviour context hash for every record",
+   "pass": true,
+   "detail": {
+    "checked": 80400,
+    "mismatches": 0
+   }
+  },
+  {
+   "check": "I3 item order == question_splits positions",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "I4 72 fold results present, current fingerprint, finite outputs",
+   "pass": true,
+   "detail": {
+    "n": 72
+   }
+  },
+  {
+   "check": "I5 identical initial encoder for all variants (dual net pressure output == original ScoreNet at init)",
+   "pass": true,
+   "detail": "asserted per fold"
+  },
+  {
+   "check": "I6 refitted PCA(1) test scores == saved full_scanner_v1 scores (float32 precision: max abs dev <= 1e-6 x max |score|, i.e. ~8 float32 ulps)",
+   "pass": true,
+   "detail": {
+    "pca_max_abs_dev": 0.0,
+    "mlp_seed11_max_abs_dev": 0.0,
+    "pca_max_abs_score": 44.85723876953125
+   }
+  },
+  {
+   "check": "I7 retrained pressure-only MLP (seed 11, original train_one) == saved seed-11 scores",
+   "pass": true,
+   "detail": {
+    "pca_max_abs_dev": 0.0,
+    "mlp_seed11_max_abs_dev": 0.0,
+    "pca_max_abs_score": 44.85723876953125
+   }
+  },
+  {
+   "check": "I8 determinism: one fold run twice is bit-identical",
+   "pass": true,
+   "detail": {
+    "same": true
+   }
+  },
+  {
+   "check": "I9 test outcomes cannot influence fitting: flipping all test-question correctness labels leaves every output of a fold bit-identical",
+   "pass": true,
+   "detail": {
+    "fold": "qwen2.5-3b-instruct/ifeval/SCT-B"
+   }
+  },
+  {
+   "check": "I10 margin scale computed on training pairs only (count == training pairs)",
+   "pass": true,
+   "detail": "per fold"
+  },
+  {
+   "check": "I11 AUC / AP / Brier / Spearman implementations == sklearn / scipy",
+   "pass": true,
+   "detail": {
+    "auc": 0.5128644939965694,
+    "ap": 0.32558778217251033,
+    "brier": 0.2738811017746473,
+    "spearman_example": 0.538138423760264
+   }
+  },
+  {
+   "check": "I12 every method scored on the identical held-out sample set",
+   "pass": true,
+   "detail": {
+    "rows": 15840
+   }
+  },
+  {
+   "check": "I13 input files unchanged (hashes before == after)",
+   "pass": true,
+   "detail": {
+    "experiments/full_scanner_v1/scanner_predictions.csv.gz": "6e800a641e614e1fa7eb9fe6f77ed6f6d55f1eae1995e593380f31268b36b245",
+    "experiments/full_scanner_v1/feature_manifest.jsonl": "ea670688c1b53cc560220ddf6d9d4ec609d28bcd6a9e3efdd9f67c2c037290a1",
+    "experiments/full_scanner_v1/question_splits.csv": "722f3eafca5e682984ad17f1fc38b462272f71fd6a3a0e15f5a671e900c73104",
+    "frozen/CONDITIONS.jsonl": "a917ef4c877610e07d8fdaabe08a15e80b1d48a58329913b4326e9776f9f4674",
+    "final_scanner_validation/_work/folds/*.pkl (combined)": "c3b21f67913b9ea599a14a880e897119c9a95e56d591c71841eb061c58c69fca",
+    "results/<bench>/<model>/*.json (804 files, combined)": "6e2dad3997e2c975b5898c03a6358d5431e0966d9a0aa2f18b7dffa0d59c4c93"
+   }
+  },
+  {
+   "check": "I14 no tracked/untracked change outside this directory (except .gitignore)",
+   "pass": true,
+   "detail": "clean"
+  }
+ ]
+}

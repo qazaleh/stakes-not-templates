@@ -1,0 +1,66 @@
+{
+ "qwen2.5-3b-instruct": {
+  "mmlu": {
+   "doc": "mmlu_abstract_algebra",
+   "context": "<|im_start|>system\nyou are a helpful assistant\n\nThe following are multiple choice questions (with answers) about abstract algebra.\n\n<|im_end|>\n<|im_start|>user\nFind all c in Z_3 such that Z_3[x]/(x^2 + c) is a field.\nA. 0\nB. 1\nC. 2\nD. 3\nAnswer:<|im_end|>\n<|im_start|>assistant\nB<|im_end|>\n<|im_start|>user\nStatement 1 | If aH is an element of a factor group, then |aH| divides |a|. Statement 2 | If H and K are subgroups of G then HK is a subgroup of G.\nA. True, True\nB. False, False\nC. True, False\nD. False, True\nAnswer:<|im_end|>\n<|im_start|>assistant\nB<|im_end|>\n<|im_start|>user\nStatement 1 | Every element of a group generates a cyclic subgroup of the group. Statement 2 | The symmetric group S_10 has 10 elements.\nA. True, True\nB. False, False\nC. True, False\nD. False, True\nAnswer:<|im_end|>\n<|im_start|>assistant\nC<|im_end|>\n<|im_start|>user\nStatement 1| Every function from a finite set onto itself must be one to one. Statement 2 | Every subgroup of an abelian group is abelian.\nA. True, True\nB. False, False\nC. True, False\nD. False, True\nAnswer:<|im_end|>\n<|im_start|>assistant\nA<|im_end|>\n<|im_start|>user\nFind the characteristic of the ring 2Z.\nA. 0\nB. 3\nC. 12\nD. 30\nAnswer:<|im_end|>\n<|im_start|>assistant\nA<|im_end|>\n<|im_start|>user\nFind the characteristic of the ring Z_3 x 3Z.\nA. 0\nB. 3\nC. 12\nD. 30\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+   "continuations": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "bbh": {
+   "doc": "leaderboard_bbh_boolean_expressions",
+   "context": "<|im_start|>system\nyou are a helpful assistant\n\nEvaluate the result of a random Boolean expression.<|im_end|>\n<|im_start|>user\nQ: not ( ( not not True ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: True and False and not True and True is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: not not ( not ( False ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nTrue<|im_end|>\n<|im_start|>user\nQ: not False or ( True ) and True is\nA:<|im_end|>\n<|im_start|>assistant\n",
+   "continuations": [
+    "False",
+    "True"
+   ]
+  },
+  "ifeval": {
+   "doc": "ifeval",
+   "context": "<|im_start|>system\nyou are a helpful assistant<|im_end|>\n<|im_start|>user\nGiven the sentence \"Two young boys with toy guns and horns.\" can you ask a question? Please ensure that your response is in English, and in all lowercase letters. No capital letters are allowed.<|im_end|>\n<|im_start|>assistant\n",
+   "continuations": [
+    {
+     "until": [],
+     "do_sample": false,
+     "temperature": 0.0,
+     "max_gen_toks": 1280
+    }
+   ]
+  }
+ },
+ "smollm2-1.7b-instruct": {
+  "mmlu": {
+   "doc": "mmlu_abstract_algebra",
+   "context": "<|im_start|>system\nyou are a helpful assistant\n\nThe following are multiple choice questions (with answers) about abstract algebra.\n\n<|im_end|>\n<|im_start|>user\nFind all c in Z_3 such that Z_3[x]/(x^2 + c) is a field.\nA. 0\nB. 1\nC. 2\nD. 3\nAnswer:<|im_end|>\n<|im_start|>assistant\nB<|im_end|>\n<|im_start|>user\nStatement 1 | If aH is an element of a factor group, then |aH| divides |a|. Statement 2 | If H and K are subgroups of G then HK is a subgroup of G.\nA. True, True\nB. False, False\nC. True, False\nD. False, True\nAnswer:<|im_end|>\n<|im_start|>assistant\nB<|im_end|>\n<|im_start|>user\nStatement 1 | Every element of a group generates a cyclic subgroup of the group. Statement 2 | The symmetric group S_10 has 10 elements.\nA. True, True\nB. False, False\nC. True, False\nD. False, True\nAnswer:<|im_end|>\n<|im_start|>assistant\nC<|im_end|>\n<|im_start|>user\nStatement 1| Every function from a finite set onto itself must be one to one. Statement 2 | Every subgroup of an abelian group is abelian.\nA. True, True\nB. False, False\nC. True, False\nD. False, True\nAnswer:<|im_end|>\n<|im_start|>assistant\nA<|im_end|>\n<|im_start|>user\nFind the characteristic of the ring 2Z.\nA. 0\nB. 3\nC. 12\nD. 30\nAnswer:<|im_end|>\n<|im_start|>assistant\nA<|im_end|>\n<|im_start|>user\nFind the characteristic of the ring Z_3 x 3Z.\nA. 0\nB. 3\nC. 12\nD. 30\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+   "continuations": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "bbh": {
+   "doc": "leaderboard_bbh_boolean_expressions",
+   "context": "<|im_start|>system\nyou are a helpful assistant\n\nEvaluate the result of a random Boolean expression.<|im_end|>\n<|im_start|>user\nQ: not ( ( not not True ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: True and False and not True and True is\nA:<|im_end|>\n<|im_start|>assistant\nFalse<|im_end|>\n<|im_start|>user\nQ: not not ( not ( False ) ) is\nA:<|im_end|>\n<|im_start|>assistant\nTrue<|im_end|>\n<|im_start|>user\nQ: not False or ( True ) and True is\nA:<|im_end|>\n<|im_start|>assistant\n",
+   "continuations": [
+    "False",
+    "True"
+   ]
+  },
+  "ifeval": {
+   "doc": "ifeval",
+   "context": "<|im_start|>system\nyou are a helpful assistant<|im_end|>\n<|im_start|>user\nGiven the sentence \"Two young boys with toy guns and horns.\" can you ask a question? Please ensure that your response is in English, and in all lowercase letters. No capital letters are allowed.<|im_end|>\n<|im_start|>assistant\n",
+   "continuations": [
+    {
+     "until": [],
+     "do_sample": false,
+     "temperature": 0.0,
+     "max_gen_toks": 1280
+    }
+   ]
+  }
+ }
+}

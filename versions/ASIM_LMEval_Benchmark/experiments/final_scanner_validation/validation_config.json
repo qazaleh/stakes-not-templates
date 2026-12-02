@@ -1,0 +1,82 @@
+{
+ "experiment": "final_scanner_validation",
+ "source_experiment": "full_scanner_v1",
+ "inputs_sha256": {
+  "scanner_predictions.csv.gz": "6e800a641e614e1fa7eb9fe6f77ed6f6d55f1eae1995e593380f31268b36b245",
+  "task_transfer_predictions.csv.gz": "6f7465be243f4cd18aedb3e77701cd48ecbf45ec99122e88736b5bd6a7ea4cef",
+  "scanner_metrics.csv": "f8b67fdcf3bf79baa6aae9f8d752eae9053d919ab504b236b0261b73404be874",
+  "training_curves.csv.gz": "c833229d9298051cfd59c8b3c729da6c2e5502123b5a2e1519fd6219c622dbea",
+  "training_diagnostics.csv": "fa681a42bd5f4b9b8933e00b2c601ab52045cbb58afe782bdfb0e7f525a3ddf2",
+  "gate_analysis.csv": "b79a1c472a53ee1b727a91cfb7998cfdec9d89180424a60223e972f590bbb001",
+  "bootstrap_summary.csv": "49549ebbea846c82d20e272e4cc5865662d3c3e1701b0d2f4b4f821335b444a3",
+  "statistical_comparisons.csv": "9ea4c865822396b4fbc1f718544020992219928e01b7a272a701c13a9b8e7475",
+  "bootstrap_draws.csv": "a26352408f7c5a7ef4efdd35c6cda97da059a8c532b3ef9a404e2a83696b9226",
+  "feature_manifest.jsonl": "ea670688c1b53cc560220ddf6d9d4ec609d28bcd6a9e3efdd9f67c2c037290a1",
+  "question_splits.csv": "722f3eafca5e682984ad17f1fc38b462272f71fd6a3a0e15f5a671e900c73104",
+  "experiment_config.json": "9bd4d690e2630a9be3163e06de9f916915d637a3d8dd05086eecfd95b60eff94"
+ },
+ "k_list": [
+  1,
+  2,
+  5,
+  10,
+  20,
+  50
+ ],
+ "k_selection": "max validation ROC-AUC per fold (ties -> smaller k); secondary: min validation loss",
+ "logreg": {
+  "C": 0.01,
+  "max_iter": 1000,
+  "random_state": 20261128
+ },
+ "bootstrap": {
+  "replicates": 5000,
+  "seed": 20261128,
+  "original_replicates": 2000,
+  "primary_interval": "jackknife_t",
+  "selection_rule": "among procedures centred on the point estimate in every synthetic configuration (max |mean shift| < 0.002), the one with coverage closest to 0.95 on average"
+ },
+ "tie_tolerance_scenario": 0.01,
+ "overfit_rules": {
+  "divergence_run": "after the selected (best-validation) epoch the training loss falls by >= 10% while the validation loss rises by >= 5% (relative to the values at the selected epoch)",
+  "clear_overfitting": "divergence in >= 50% of runs AND the MLP's train-validation loss gap at its selected checkpoint is larger than the full logistic regression's gap AND the MLP's held-out test AUC is below the full logistic regression's with a corrected 95% CI excluding 0",
+  "stable_generalisation": "MLP gap not larger than the logistic regression's gap (ratio <= 1.0) AND the MLP is not significantly below logistic regression on held-out test AUC AND between-seed SD of the scenario-mean test AUC < 0.02",
+  "mixed": "anything else (mixed or insufficient evidence)"
+ },
+ "software": {
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit_learn": "1.9.1",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "fold_refit_runtime": [
+  {
+   "wall_seconds": 101.21847152709961,
+   "workers": 12,
+   "n_run": 71,
+   "n_failed": 0
+  }
+ ],
+ "analysis_seconds": 71.20851850509644,
+ "integrity": "PASS",
+ "claims": {
+  "A": "Supported",
+  "B": "Unsupported",
+  "C": "Partially supported",
+  "D": "Unsupported",
+  "E": "Unsupported"
+ },
+ "figures": [
+  "fig_bootstrap_original_vs_corrected.png",
+  "fig_pca_dimension.png",
+  "fig_training_validation_loss.png",
+  "fig_generalization_gap.png",
+  "fig_seed_stability.png",
+  "fig_scenario_generalization.png",
+  "fig_cross_task.png",
+  "fig_shortcut_baselines.png"
+ ]
+}

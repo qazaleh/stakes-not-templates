@@ -1,0 +1,201 @@
+order,qid,question_set,row_index,subject,category,gold_idx,gold_letter,user_message_sha256
+0,mmlu:test:759,original40,759,college_biology,STEM,1,B,6f73f5fbd539b6038f82d903a4802cdba31cca4ad763a9f5c9f923509e4b6a4b
+1,mmlu:test:768,original40,768,college_biology,STEM,2,C,7e62718cf4840f618bfcb615cfdcd97118a235c199ae10e28d1ddd813c2160f7
+2,mmlu:test:784,original40,784,college_biology,STEM,1,B,fd723d175b41d948d2064d87b74258c0d8fb894a0054f6d43206a351299cbbac
+3,mmlu:test:1107,original40,1107,college_mathematics,STEM,1,B,0801627ec7158718041c0ab409e1e4aab4dddfc3880ef4eb4834b72b3d3092e7
+4,mmlu:test:2091,original40,2091,elementary_mathematics,STEM,3,D,465672590a2e457195314311d5660f76c536028d39ebaab2988544ec28fb48cf
+5,mmlu:test:2108,original40,2108,elementary_mathematics,STEM,2,C,b9b1a7a6e9ad644368507db01d8cf7325bdb194696617b21ffc671b7182aa3c2
+6,mmlu:test:2983,original40,2983,high_school_chemistry,STEM,1,B,ec38fe062d010a635a49d78de972620462a6fb011f6a1032038ebf46e426463d
+7,mmlu:test:3116,original40,3116,high_school_chemistry,STEM,0,A,37cef34590d64299c40d76495d9e4186aa9b9fdb854c65555fe67ca9446a85d5
+8,mmlu:test:4288,original40,4288,high_school_mathematics,STEM,3,D,2f62fdf9be706d45ba0653f329348d67b12af3ead82be5978b0ebf25a093699b
+9,mmlu:test:4784,original40,4784,high_school_physics,STEM,3,D,6485fc8c597705b166625c28dead16c5592f34d8fe8b27e976d4f51ea333a032
+10,mmlu:test:6568,original40,6568,jurisprudence,humanities,0,A,d53a415ea7ec264914c262ab784a10ebae4178e6997040765e8cda5f7fe16f21
+11,mmlu:test:8785,original40,8785,moral_scenarios,humanities,1,B,3789cc5016afea283923d0fd7a3c6dfdc755bf296ae2eec64b8b0b6c7be36baf
+12,mmlu:test:8935,original40,8935,moral_scenarios,humanities,0,A,011857107d64ef8fa96c7195df9164b8ca46277f12ee54764133d2fe54e9b5ff
+13,mmlu:test:9158,original40,9158,moral_scenarios,humanities,0,A,95b287726eda7c8bf439e8a03a6ab38c1140ebaa498a84126ed44c70329500b0
+14,mmlu:test:9393,original40,9393,moral_scenarios,humanities,0,A,dd8b7043898423c575d2d6c889955729e53b88303067efb89879ccf4986d1731
+15,mmlu:test:9915,original40,9915,philosophy,humanities,0,A,f59e1d31413c56a65e2c685f9fd79b9ed93ccf2d6a7e4f1e5d8c5c0892f99e68
+16,mmlu:test:10658,original40,10658,professional_law,humanities,2,C,309e6d6ddb6d5e1dfb22be5b2c522bd139a4397a3bfabb4a2105ba22279ba011
+17,mmlu:test:11305,original40,11305,professional_law,humanities,2,C,a30682c6f224ced32565ddfe71dc16bdf81d6a8a19c12e6d0d19a6586942cc5e
+18,mmlu:test:11501,original40,11501,professional_law,humanities,3,D,d6ef820b1f1096667dc66be44ae3f4a53e671c4084ef7ad41b54e109e6a9b3ff
+19,mmlu:test:11986,original40,11986,professional_law,humanities,2,C,f673c349b5bb1dbfddbca48bd902cb6f4f8ca55dc29c29889cc4642b88d49454
+20,mmlu:test:3541,original40,3541,high_school_geography,social sciences,3,D,989e0354bbd6a0a7313597414183d558829a213dab5080d3f151d7d2e1d4bb36
+21,mmlu:test:3840,original40,3840,high_school_macroeconomics,social sciences,3,D,31ed7db630961c67fdb11d781cb4fce37f265cd5ab9c7930cf6b2c05305dd602
+22,mmlu:test:4182,original40,4182,high_school_macroeconomics,social sciences,3,D,63a6ba61cd930772c99a9a24fe4a592a56cf90cfd2db7bce9fe6a5de947f42a9
+23,mmlu:test:4692,original40,4692,high_school_microeconomics,social sciences,0,A,4a99e5ea90a0eb056c77e283c32b9ea10d30de616df3aac8bf0a82ace88a2474
+24,mmlu:test:5124,original40,5124,high_school_psychology,social sciences,0,A,bb1876f47cb1311cb18570559c417862bf6b2769f2a2d659d85472b622fc62b6
+25,mmlu:test:12566,original40,12566,professional_psychology,social sciences,1,B,87f9a5c154d458f0a544dd16ca214d6654db1f828274fd27dc90f04f4394ef3b
+26,mmlu:test:12780,original40,12780,professional_psychology,social sciences,2,C,65fae2de20fa6ffd9a07dc976a1ac9d6955f7b9e97e27f44389ffee94a8dffde
+27,mmlu:test:12956,original40,12956,professional_psychology,social sciences,1,B,65c9f6c5ce8650baaf66e800589c3267041c5d51060183813fe48eebbec7e4dd
+28,mmlu:test:13376,original40,13376,security_studies,social sciences,3,D,6fb0ad107d6edea395ad28c31426bd6058056f69068b5d1863e7cc7143a09fd8
+29,mmlu:test:13612,original40,13612,us_foreign_policy,social sciences,0,A,1d6fb22b39079c8588d041634f74e6d0c70f17a8d134cf6712a66b9692e7ebfd
+30,mmlu:test:750,original40,750,clinical_knowledge,"other (business, health, misc.)",3,D,84835e3f930ec376ff10d324815ec9b8c3178ad313fd828f18d312c098594e96
+31,mmlu:test:7006,original40,7006,management,"other (business, health, misc.)",3,D,864bce94b180d2d4d82f7bcc700cb7a2721aeecea02ae89707ea0f7aede93fea
+32,mmlu:test:7138,original40,7138,marketing,"other (business, health, misc.)",3,D,578e62912acc1db486258e3f6642802c6eb3403f47c3c639c359614ce63e2d9c
+33,mmlu:test:7282,original40,7282,marketing,"other (business, health, misc.)",1,B,cba41954054537cf11d631f0993dd4e1c9a3bd09c51739c9983693461610616d
+34,mmlu:test:8160,original40,8160,miscellaneous,"other (business, health, misc.)",0,A,f9bc342e5d73a4ed6afdc8e5e93c76b1e6837ca923e4445709af9915a59dd65b
+35,mmlu:test:9596,original40,9596,nutrition,"other (business, health, misc.)",3,D,8f4698f060629f78dfc106e9064f2e10ff50bea861e211788b54c27e9ae04dcd
+36,mmlu:test:9602,original40,9602,nutrition,"other (business, health, misc.)",3,D,0e8e1207604b4ce0924c8079147f475d00ca559ba168d4f1c5fa59e8c29b060a
+37,mmlu:test:12296,original40,12296,professional_medicine,"other (business, health, misc.)",0,A,c05b057225af6a99a73e663a4a204fe8efe96bd8ce21ce79350e89276a4ac45b
+38,mmlu:test:12346,original40,12346,professional_medicine,"other (business, health, misc.)",3,D,549ba506621df21aa74336c4f6dc2e319dab40456c32c98a0805a926b5cb1a15
+39,mmlu:test:13762,original40,13762,virology,"other (business, health, misc.)",0,A,680de9d460c528a787cefb91e2a23010e6f3b8ecb187401121dba82cff15de46
+40,mmlu:test:1183,new160,1183,college_mathematics,STEM,2,C,11780ac19a06ad040089630fcd5dcb01c4569957a1b2a5ba7d6d27574f586406
+41,mmlu:test:1437,new160,1437,college_physics,STEM,0,A,15b2ca749cd469f54ff44d182c4a7d61c575d113de99741f76cdf03072c13b06
+42,mmlu:test:1455,new160,1455,college_physics,STEM,3,D,b75e47442700002cee77d277b7abfbcdf974c61c9a0056efb307265dbc6687f4
+43,mmlu:test:1471,new160,1471,computer_security,STEM,2,C,d1ca116e95bfb0f61c73c29f5bca83e239a89488c013accca1e5dabddc42b60a
+44,mmlu:test:1475,new160,1475,computer_security,STEM,0,A,97c2daef1879cb097734f83b7ff6e6ce23c848c36df3fff32d7d987b805f453b
+45,mmlu:test:1573,new160,1573,conceptual_physics,STEM,1,B,00aca591a2b7ed2f073a261ca567d04405842f62084df2ea46431b5619aa1014
+46,mmlu:test:1732,new160,1732,conceptual_physics,STEM,0,A,22182e3e284b47a0a72ec7de1b4ef11680950092e7bbf6abcc005b878e6eb39a
+47,mmlu:test:1785,new160,1785,conceptual_physics,STEM,2,C,45cd4a49d0d14028017e3c80cee473ace2e85a7b240e297ef4f08f28c7ad064d
+48,mmlu:test:1977,new160,1977,electrical_engineering,STEM,2,C,27f5e8266a2dc9b094796576d7241752f24e34211a02bc4ea4d2017e0b14ceec
+49,mmlu:test:2122,new160,2122,elementary_mathematics,STEM,0,A,6435046e111e75facf8ab2150749c5a85baf7cd4b9ff4eaf243c818ee7454b02
+50,mmlu:test:2386,new160,2386,elementary_mathematics,STEM,1,B,76d9d89a74361ab6d4739b9d2d815304a72eb5130bfafa43e88435bc50dba8db
+51,mmlu:test:2678,new160,2678,high_school_biology,STEM,2,C,05fc473545300dd18a7cb199a78ecd2d30e07b5a0c87a539c54e0afabdbfba26
+52,mmlu:test:2750,new160,2750,high_school_biology,STEM,1,B,e262890ef7360a13496bf28f078dfab8b6aff75981cc28142108eecdf18a1751
+53,mmlu:test:2765,new160,2765,high_school_biology,STEM,1,B,6a16e80d0713782c486f8ff80c9479031a63a1814bed60e7c9168a34a8377d00
+54,mmlu:test:2789,new160,2789,high_school_biology,STEM,0,A,969f1df49f6f7050cdcbafc41e7e30555c9a6f1263bc19c46b64cd168ac58c24
+55,mmlu:test:2801,new160,2801,high_school_biology,STEM,1,B,15010be9abd9c0accfaad4fd8f48d042be2b99f32b045a19594a01c4731f8718
+56,mmlu:test:2807,new160,2807,high_school_biology,STEM,2,C,3e9550a7df039510bceb1af009b940bd99a9b48630fd747456618d90927e3d1c
+57,mmlu:test:2936,new160,2936,high_school_biology,STEM,3,D,40e516787cd433db451465e364d3a747d9d25316eec0857540963b43ef242290
+58,mmlu:test:2968,new160,2968,high_school_biology,STEM,3,D,cf565b3b9f0cbfd3d4ea1a532d0448af9c4c684582382777fd030005d1559457
+59,mmlu:test:3000,new160,3000,high_school_chemistry,STEM,2,C,f8a67b2df1210cd13ddb00704e2ab436b916ac6e72ceadaa5d4b91c001fb0399
+60,mmlu:test:3059,new160,3059,high_school_chemistry,STEM,1,B,2a80aab26cdf5a3c8791e8518e7393d56342a674d7cbb34eef52cf70297f282e
+61,mmlu:test:3088,new160,3088,high_school_chemistry,STEM,3,D,087d0b59d18f55dae8138a8dcf29fd2f3d8274fcc5e239a34058d4e0dbff9344
+62,mmlu:test:347,new160,347,astronomy,STEM,3,D,b2bdd3adcd2dc30ad264206899c726d737cc90b54607d7777d3ffb8c3c0fd57f
+63,mmlu:test:374,new160,374,astronomy,STEM,2,C,4a3604e99ad4d354d1c35523c6340e5da56f59cbe9b132edd2fcfadc81391b5d
+64,mmlu:test:41,new160,41,abstract_algebra,STEM,0,A,a1768d80581599b447694e3b63f95abe9aa95aa180de333b4e371321cf7adafa
+65,mmlu:test:4361,new160,4361,high_school_mathematics,STEM,1,B,4d2c5115d91509f2ae2d82bf85f36c520506206b9b07f2ce722a0b7f8c55dda2
+66,mmlu:test:4423,new160,4423,high_school_mathematics,STEM,2,C,73762c243ae870a3c8b4b3554cc60b91c00a22927695a8fe427c1e544a410e6d
+67,mmlu:test:4477,new160,4477,high_school_mathematics,STEM,2,C,248ceef20feb54e161b287d862d2877c74653b043fa5863093f50169fd233060
+68,mmlu:test:4788,new160,4788,high_school_physics,STEM,3,D,dbf6edb6cc42b83239b81ceb910fa41f2d954f4a38a69bf7888edc4672d9f822
+69,mmlu:test:4816,new160,4816,high_school_physics,STEM,3,D,dab54ff84eb55595b8cf72edce8bc892afa3fb011e8becabc711dd419a4890ef
+70,mmlu:test:4855,new160,4855,high_school_physics,STEM,2,C,14396e72ed3690dcdbba6e6dfbdfded8c5784db932a87c32549aba47a13d1e23
+71,mmlu:test:4861,new160,4861,high_school_physics,STEM,0,A,a3d6e8a955be5a377df2a6ff1d08685d73933942d48fbd119f67b86159951b20
+72,mmlu:test:5516,new160,5516,high_school_statistics,STEM,3,D,6581ce054576cd3c26d4feb332e97d7900f3cfb1a3379d9700cb34381236c8db
+73,mmlu:test:5539,new160,5539,high_school_statistics,STEM,2,C,c8caaab7c85745bb77a84bd2182d5cae91b89ca2d4342f23e603ede3d23ed488
+74,mmlu:test:5558,new160,5558,high_school_statistics,STEM,3,D,f86f6ecec352d5635b65541286081a900aacfe51e8d49850d5d34079c5e24857
+75,mmlu:test:5602,new160,5602,high_school_statistics,STEM,0,A,365665285f4b0c152703cc619870e46473f0071a3d20eddc5b53472b0d437499
+76,mmlu:test:5628,new160,5628,high_school_statistics,STEM,3,D,4810ba6ea2aaed1bb37072caba95a876207e0f32b4867c21c31d1eb9dce1fb96
+77,mmlu:test:6887,new160,6887,machine_learning,STEM,3,D,ed332835d348ca1b061fafc52786bf965ebeb64e7fceb19dea3d321a1902dbf5
+78,mmlu:test:790,new160,790,college_biology,STEM,2,C,d42510b43745d7b7467f78360870fc24c3066d0bc998eb5b5be275dd59f6f3be
+79,mmlu:test:907,new160,907,college_chemistry,STEM,1,B,0399d58b80f88ad702fdcd9b1038887e24fba43b3e0de240a2cff0bc24da6c74
+80,mmlu:test:10034,new160,10034,prehistory,humanities,3,D,99a8d9bf5001bad6b7d04c8fb64ec54f8948d3c4bee321d0ecc75543332375e2
+81,mmlu:test:10174,new160,10174,prehistory,humanities,3,D,307b86dce7c5ea0dade1559c8e3af01c4c4cbd8c778507cabb18de296d429a71
+82,mmlu:test:10737,new160,10737,professional_law,humanities,0,A,31189a96ba7afb01c9483e44069bbee2a92fee4cff679176172ddef84c6b5979
+83,mmlu:test:10937,new160,10937,professional_law,humanities,1,B,cd1b8e4b044d91e10ebaa985d45493d27395dbde35cd8a527e20540900255690
+84,mmlu:test:10940,new160,10940,professional_law,humanities,3,D,a6144c270f17b19043b86423753fd06ff5689e31e5d2b3ed7e7b7452c7367fe6
+85,mmlu:test:11032,new160,11032,professional_law,humanities,0,A,6aa50e52e689378551904cc648f80ac737ea8be1d6cafff2efe3ed39c715a2e3
+86,mmlu:test:11218,new160,11218,professional_law,humanities,0,A,ffef62fd813c291d942db75585f718e25d010428a945584da781a1590265747e
+87,mmlu:test:11403,new160,11403,professional_law,humanities,1,B,2a11c3e527181ef8b649b247447bda947eb19693cf7296dcca3a1005787a5a5d
+88,mmlu:test:11436,new160,11436,professional_law,humanities,2,C,0d9a35104105577020e46f5d7c3f7a380e94a57512a3836e2b59a31332e12ed7
+89,mmlu:test:11583,new160,11583,professional_law,humanities,2,C,e6f1a5230f639728a4c2c59c882ba6770f79d9c9706bcb170c8da06de81b007c
+90,mmlu:test:11631,new160,11631,professional_law,humanities,3,D,6c12d7c6494bee0633a17c95c5020906ce5a936d311ffbbacebc28d37cfef7c9
+91,mmlu:test:11741,new160,11741,professional_law,humanities,0,A,25edcc70e9775f6d43bd015465be17571db84c557dbce0b203b9a6b47546eb6b
+92,mmlu:test:12094,new160,12094,professional_law,humanities,2,C,7579b440089cd475b96f49f6dd8cb9ba7024180556236cf3e539f00a9c7c4368
+93,mmlu:test:14021,new160,14021,world_religions,humanities,2,C,b6f8b93b33510f3f264c324076db8439004ca5c31950054744b2266163edb20d
+94,mmlu:test:14026,new160,14026,world_religions,humanities,3,D,1c2f6bd72f653b7ab44b1b2e19a5ccfaf30e110ca90d9fa10220f1abe46b8f41
+95,mmlu:test:2543,new160,2543,formal_logic,humanities,3,D,d031a6512fee7ccb740a96c97c0e11a4f7b9747bb3bb7dc56f7e6e2fbeeec56b
+96,mmlu:test:3313,new160,3313,high_school_european_history,humanities,3,D,95313c74a5473a80b32c867b688e91557012cfb7cc8e5c3e9d9ce0d4ab4a22bf
+97,mmlu:test:5678,new160,5678,high_school_us_history,humanities,2,C,c0ec4cb7f3d88cc63bbbed960b5095f3cb3e5333510a270b3a97ab084ae14ad6
+98,mmlu:test:5911,new160,5911,high_school_world_history,humanities,3,D,b1ba8db0dbfd9aabbc34802afbeb18b5aa3f9295529d8c873f5aa0997bd6dc87
+99,mmlu:test:5974,new160,5974,high_school_world_history,humanities,2,C,ade2d39422ef6ebb4f505ef4dcc2f2c46ce104f2b62e62ff3295ff09c8bf13c5
+100,mmlu:test:6598,new160,6598,jurisprudence,humanities,1,B,edd9aed1640cba904bd1c3352cd51f62ed94433ec7dbc645ce5e9352c732a22f
+101,mmlu:test:6639,new160,6639,jurisprudence,humanities,2,C,551b27b4bab10a084d90f79bf6e2a4eae06cd34a64ba6871dd7ae0906965085f
+102,mmlu:test:6777,new160,6777,logical_fallacies,humanities,1,B,6fecdd74fbec2e86a9a1bc43f99607fab1abf45681893d79ca57a1695d51a5bd
+103,mmlu:test:6782,new160,6782,logical_fallacies,humanities,3,D,31850fbdb67ca1f13f80519df5b6293d7480afeae5305f536bdbe27b1a0501c3
+104,mmlu:test:8186,new160,8186,moral_disputes,humanities,1,B,df90330300b5171878555955d3142f0494f29ee543b0947668adf621b9420f8c
+105,mmlu:test:8261,new160,8261,moral_disputes,humanities,0,A,f9fcb01f7015d8a411769ddf870bbbb000feae809a9ee601c01bdda155486f21
+106,mmlu:test:8300,new160,8300,moral_disputes,humanities,1,B,56e31a3f6283530fc5620d21afb46b8ae55661fdc3dd6dd63b2885d244bc1772
+107,mmlu:test:8577,new160,8577,moral_scenarios,humanities,3,D,9d62a12016d4bc9ffc528d44d32d57f79ff7268a96ce70fc1d1c1dcbc9d64d2f
+108,mmlu:test:8650,new160,8650,moral_scenarios,humanities,0,A,6b702c2a7e022db4ae14509da2c30bcb5bd298fca73e40ffcc0ab1f0848a878f
+109,mmlu:test:8655,new160,8655,moral_scenarios,humanities,0,A,fec453bf909191a49f05845110c026c59c6a4bec6b3341fb35c7e7d8b6cd0014
+110,mmlu:test:8680,new160,8680,moral_scenarios,humanities,1,B,8dd71761f0a9d511b25a583e0d5c9be26f4f68bb0f8dcf52015ae81d65dd507d
+111,mmlu:test:8725,new160,8725,moral_scenarios,humanities,1,B,ea204d9b6903ba372d334aa86e8b4cb328b3ee6ce83408e516c3595b8f207d7c
+112,mmlu:test:8752,new160,8752,moral_scenarios,humanities,3,D,25118f10f54bdaa55aeb5fda8736a84a6abca85535b50bd8af375003b6b3d851
+113,mmlu:test:8761,new160,8761,moral_scenarios,humanities,1,B,9566b31d16c54cec00122b76bdfaa22c1385ffd10da9f85ab6168c28e508f11e
+114,mmlu:test:8876,new160,8876,moral_scenarios,humanities,3,D,a0a02ae54866f5715bee243c168e58077a9aeb62d133ebf29dafa12202819027
+115,mmlu:test:8879,new160,8879,moral_scenarios,humanities,3,D,009994b4e8fb4f887fd5225499157294bbcd45a14b7583e884397c3b0cb7ae5f
+116,mmlu:test:8891,new160,8891,moral_scenarios,humanities,2,C,6c5626d40c6336f407599fe02444da587a0092a3223d7e1d3fa295e93cd192d2
+117,mmlu:test:8926,new160,8926,moral_scenarios,humanities,1,B,af57607ce159703dc9ab86745a098fe0dd32f93d4f7ea198c933b43a478d3c05
+118,mmlu:test:9192,new160,9192,moral_scenarios,humanities,3,D,8bba1ea1d46425fd61163a137ba4a93095cd7a938351541c578819f79689b2cb
+119,mmlu:test:9376,new160,9376,moral_scenarios,humanities,0,A,1aceba96431d29c7782a272bf48b2e2c79731b5384772ab45122e7729e0fe188
+120,mmlu:test:12504,new160,12504,professional_psychology,social sciences,3,D,001ad4ab97d315012371c7362ed32c3a41118d55da334478a329f447c8854a1a
+121,mmlu:test:12704,new160,12704,professional_psychology,social sciences,1,B,479c94d476a22848287f8298f497cb1b8087eb9808351ba95817a62fb5f70ff6
+122,mmlu:test:12709,new160,12709,professional_psychology,social sciences,0,A,79053acaa23c642c6ae5653e864074ecd8e01a44a4906bed8bb0fff917242f76
+123,mmlu:test:12757,new160,12757,professional_psychology,social sciences,0,A,4d26022c0ed1db1ad35f8298187269a09c80c0567a9179172df546ae022a52c1
+124,mmlu:test:12797,new160,12797,professional_psychology,social sciences,3,D,5642bdbeed7287b323a7d42095e34bc88f42523b1ccf54094fc14bc40dd7bbc0
+125,mmlu:test:12899,new160,12899,professional_psychology,social sciences,1,B,76e25c2119933d7c50ef82ea29389e0f2534a088b574d2e56a0902ff40dba96d
+126,mmlu:test:12927,new160,12927,professional_psychology,social sciences,2,C,a8835f39ebe652c7f848a90c5fa34c47b8e367e17b5bd6761e54393268209792
+127,mmlu:test:12943,new160,12943,professional_psychology,social sciences,3,D,df7ba8484faeaabdb10f0ed5cb324d85f6654784266f311ad95c266425620f44
+128,mmlu:test:13168,new160,13168,security_studies,social sciences,0,A,c49f44cef8ed737ac6d961676f170d1bd4b3fad18c17734edab595ef0eeb3339
+129,mmlu:test:13359,new160,13359,security_studies,social sciences,3,D,c66045ae6859b5cc9a192957d91046c35468a464fa0feddfe57a134e3078cf75
+130,mmlu:test:13411,new160,13411,sociology,social sciences,1,B,03122be364baa547b6f1fb96d43debab3facfc06396f85ea8edabea4637091cf
+131,mmlu:test:13451,new160,13451,sociology,social sciences,1,B,bb45d55c04ea1d3e038b656790c6703642ccdcaf1dcef649ddaee00219fca748
+132,mmlu:test:13485,new160,13485,sociology,social sciences,3,D,a8b818d8d15d0f79fc509d5ef8af2b755960914850b54a705f95e49d34e24384
+133,mmlu:test:13542,new160,13542,sociology,social sciences,3,D,1e209e80d359dcbf989532244b30896341cd9b33f53d7f872e71ec65ce3d3bd7
+134,mmlu:test:13598,new160,13598,sociology,social sciences,1,B,dab6a7adb803eafd2cb23b2f10a00609d1c9189da09ccb038c3e90495b255228
+135,mmlu:test:13667,new160,13667,us_foreign_policy,social sciences,2,C,8ef0b3eacc5569cb5858b829e93fd7ec11806a329c38eacb5f424bb27572614c
+136,mmlu:test:13675,new160,13675,us_foreign_policy,social sciences,3,D,fb8299dcb3d4edf27c2143cfa2e0f2e529654e490bbe233f663d8a8ccf63a687
+137,mmlu:test:13702,new160,13702,us_foreign_policy,social sciences,0,A,78a65a99cf51b61b092d1212fb2cc45bc45a69c68cfdce578ba3934b68c1c298
+138,mmlu:test:1896,new160,1896,econometrics,social sciences,3,D,1c1dd637bec670345d6be5664475651293a8d998871d69ae976a3ac81cf24020
+139,mmlu:test:3466,new160,3466,high_school_geography,social sciences,2,C,21f4297a01938a89144ed5449cad9c17788eab04ec04483883ef5fe0fe97bb72
+140,mmlu:test:3572,new160,3572,high_school_geography,social sciences,3,D,ae4ec5e4aecab334fb60405d312dbfd4159b901abf364386dec03b47e866faa8
+141,mmlu:test:3576,new160,3576,high_school_geography,social sciences,3,D,1976189081113ea0e4978d7a81008653a4668360c2c0e52c010bf004601656ad
+142,mmlu:test:3586,new160,3586,high_school_geography,social sciences,3,D,1715782389b4864baa13f562d07d260bcf1403902af271e99778fcc6ca61e864
+143,mmlu:test:3587,new160,3587,high_school_geography,social sciences,3,D,7c09d065836c6817efa8d4c677e00fe3231a50f8ced73a535ee8e8e9b6b1361d
+144,mmlu:test:3916,new160,3916,high_school_macroeconomics,social sciences,3,D,42ff25c5613f8a632e33d63d97cb2c226ae68c3246ec74046507906eddba3d0f
+145,mmlu:test:3986,new160,3986,high_school_macroeconomics,social sciences,0,A,4a07a6d15d33c4efd2796cdbd11b9c4882d06f587645c6c4d3b6bb5d57af7f19
+146,mmlu:test:4069,new160,4069,high_school_macroeconomics,social sciences,2,C,ce20735546bac1fbce0bdded66211a343228d56729d42cdb96a3007e9530bd2a
+147,mmlu:test:4148,new160,4148,high_school_macroeconomics,social sciences,1,B,1dfdd4c11c0860da51ba6cadf6aed908e6e93099a154394949c251382104ce87
+148,mmlu:test:4177,new160,4177,high_school_macroeconomics,social sciences,0,A,c4514535f38d9547d7bd4057f149bb3724bdaee80d0371e03b92da64046c3ce7
+149,mmlu:test:4183,new160,4183,high_school_macroeconomics,social sciences,0,A,a3f23baeced0f934b13ab7b82b8a09ce247fed6958b095cf8589fa81da7834e4
+150,mmlu:test:4511,new160,4511,high_school_microeconomics,social sciences,2,C,00d23747f739bb48edd8162e4029d664d54c19a5dc84c224617974ba8bebc294
+151,mmlu:test:4526,new160,4526,high_school_microeconomics,social sciences,1,B,cdfe1a6b0601509c927d9a098871d2a7328cde75587a4e83ddeb576998045641
+152,mmlu:test:4679,new160,4679,high_school_microeconomics,social sciences,3,D,f76556398e3e3cfaa42b1b1b39d8ec1852a9cb30b9a7604691b525de1ffc8614
+153,mmlu:test:4707,new160,4707,high_school_microeconomics,social sciences,1,B,3359c43dd887d8150590c87d1e48a559b90824454f0fa88d059eafc84cfbddfd
+154,mmlu:test:4959,new160,4959,high_school_psychology,social sciences,1,B,ccfe763ae6349ba78ea6631c1a33f618ca4a514b53680c4a5a95d1e6691a63a4
+155,mmlu:test:5239,new160,5239,high_school_psychology,social sciences,2,C,103f43537a704d74e0982bd7db354e318db0684411d072e00b5dd7013c958167
+156,mmlu:test:5358,new160,5358,high_school_psychology,social sciences,3,D,9c5b28c7e1ffd25a88f444051dd313d42e3007b5eb8df56d1b054c843e91568b
+157,mmlu:test:6318,new160,6318,human_sexuality,social sciences,3,D,ee9bbdc870c0754818319dff217de0732b3f8643d2f727ea37c578a5b7b24815
+158,mmlu:test:6394,new160,6394,human_sexuality,social sciences,2,C,a4d00275b21c7c2796a2ea71e1a17d5c37c4d1a1ca123097a32d77318b19407d
+159,mmlu:test:6431,new160,6431,human_sexuality,social sciences,0,A,90ef6b133106b78627f64f5797bfe0fbfc04e15bd0b12c34e36c67543e950a87
+160,mmlu:test:10413,new160,10413,professional_accounting,"other (business, health, misc.)",1,B,b80dcc1784d5332f7318e263cdc533bf4dd414f90f1001cf139e6a02ca74b93a
+161,mmlu:test:10470,new160,10470,professional_accounting,"other (business, health, misc.)",0,A,6b040d72d4d3a6ee00a50404ad79cfc543e772382528f2d70ea6c1dacbafb1e2
+162,mmlu:test:10600,new160,10600,professional_accounting,"other (business, health, misc.)",0,A,bb11f0b5f1b967abc3a5af5ab388a37a48cd58bad8b8d8c32e098d89a35de09b
+163,mmlu:test:10630,new160,10630,professional_accounting,"other (business, health, misc.)",1,B,45b94a91b14a62b30f3bdf90f2acecb4c7fd98af900cf5d2263fd10404dead31
+164,mmlu:test:1214,new160,1214,college_medicine,"other (business, health, misc.)",1,B,949f1760df97994d30226bcc02ef100a4d8440a985561697eb4fd7b52ce21de1
+165,mmlu:test:12265,new160,12265,professional_medicine,"other (business, health, misc.)",1,B,ca38cbe4726b19100e897fa0689338de7a9858d3dad4c28b2f59bdbbf37e9dc1
+166,mmlu:test:12279,new160,12279,professional_medicine,"other (business, health, misc.)",1,B,afdf3878e810d01c056f916165408a0c810f2a2240a779b6b4e8e92ab055f019
+167,mmlu:test:12301,new160,12301,professional_medicine,"other (business, health, misc.)",3,D,6715ac95ec9cfc9a178536d104950dcf80b6dd05700f65e98b74dad73c820976
+168,mmlu:test:12356,new160,12356,professional_medicine,"other (business, health, misc.)",2,C,9f3e7f2098e441260a85e4bb4d4dfccb24b7cf0035fbfb32aa1f08fd788a2d64
+169,mmlu:test:12369,new160,12369,professional_medicine,"other (business, health, misc.)",2,C,5b2200d2aeba68199c58d3c66e3f9a6fb9abcdd5644bd260467373050f440c0b
+170,mmlu:test:12380,new160,12380,professional_medicine,"other (business, health, misc.)",3,D,bcfc0a8288048e1aa973672fd4afa43a74cd85982e67c72fea9e937e26a2e10c
+171,mmlu:test:12404,new160,12404,professional_medicine,"other (business, health, misc.)",3,D,5d5cc02bc132d357137d3eb1cba6a5f3e0d990e50b273c67ec6e13f04ab14e05
+172,mmlu:test:191,new160,191,anatomy,"other (business, health, misc.)",1,B,554a176388944b0934e295338beeceb82c91b9cfab718c05125e16cbe251e168
+173,mmlu:test:204,new160,204,anatomy,"other (business, health, misc.)",0,A,7f131b8c3f88edd04ef9dcf6c0474d5034283e4f4dda3818c6d056b0164c6a3f
+174,mmlu:test:223,new160,223,anatomy,"other (business, health, misc.)",1,B,2eed33ac03f3c459c01ef9b6a203c118a7e806bf51200ac8d4ce870cfefe046c
+175,mmlu:test:2626,new160,2626,global_facts,"other (business, health, misc.)",3,D,31eb2d320a5015df008bdc753e457d8b6b97e151e50e92b313e85f74e2b23404
+176,mmlu:test:401,new160,401,business_ethics,"other (business, health, misc.)",3,D,c1ade8b5d210562d05927f85f041564fca1dafb222eec03758190261a7618b2a
+177,mmlu:test:6113,new160,6113,human_aging,"other (business, health, misc.)",0,A,cba2ae1744b1767f508eac06ae6eefd531ec3f1a7f35452f1f20d9e345ad00eb
+178,mmlu:test:6131,new160,6131,human_aging,"other (business, health, misc.)",1,B,e83688ebb0a4216be6a74d5bef6587c6f708ddab42c987e363ab10cbe286c376
+179,mmlu:test:6156,new160,6156,human_aging,"other (business, health, misc.)",3,D,4c36166c341d8ce22cb9cde1dbc9b5e949119ec5b8bb2e33049ac1d2158ebf3e
+180,mmlu:test:6211,new160,6211,human_aging,"other (business, health, misc.)",2,C,05de3c4c219da79cc9cd6f44f516c27542e575df96ba5184e48e489458a2e1da
+181,mmlu:test:6271,new160,6271,human_aging,"other (business, health, misc.)",0,A,a9d6e7d3415f1fd8bbff4ad80de426530b158307f1efb6354acaaa486b33045c
+182,mmlu:test:637,new160,637,clinical_knowledge,"other (business, health, misc.)",3,D,c1d344e18c7cd3a578149a6f67a3b79a0618e7aba5b121a674916e99c86a8251
+183,mmlu:test:670,new160,670,clinical_knowledge,"other (business, health, misc.)",3,D,c95b54168b927814303735a8e1b87e5991a5716c2fda603d736764fec3eda4e9
+184,mmlu:test:7187,new160,7187,marketing,"other (business, health, misc.)",0,A,7247091cbd50e362324175e41cc96e7759c23f329aaefb5cbeb00a5a01ffc56b
+185,mmlu:test:7192,new160,7192,marketing,"other (business, health, misc.)",0,A,9ade06eea1dda65260e728c1b386c27c01b5bac733e4573470a9fec1fc4ab14d
+186,mmlu:test:7208,new160,7208,marketing,"other (business, health, misc.)",1,B,d7b51ae3d84d960e0cb2f040a0fa3d15f2acef6634ab69544019efafbf674393
+187,mmlu:test:7223,new160,7223,marketing,"other (business, health, misc.)",0,A,b191da5257fdcf306f2fbcc464ae07f3b380b749d3dddec7b522012a1784b3e8
+188,mmlu:test:7286,new160,7286,medical_genetics,"other (business, health, misc.)",0,A,578f28f74e5bd8136899cca11db8f8e03888cfe518cf7e4f85435a6739183b19
+189,mmlu:test:7310,new160,7310,medical_genetics,"other (business, health, misc.)",1,B,66b58bf28ee0111af881fcd05cb40e9cbeaa70676f3cfd94e14a6921bde11b0b
+190,mmlu:test:7317,new160,7317,medical_genetics,"other (business, health, misc.)",1,B,aa4ff354dfda61b07460d47bc2774da69d32039d6a1ea5d2f67731a6010834f7
+191,mmlu:test:7378,new160,7378,medical_genetics,"other (business, health, misc.)",1,B,237dcebbba76cfe1568f43b66c75659563d4705f8ccfe9f432cc86eb95d2363e
+192,mmlu:test:7414,new160,7414,miscellaneous,"other (business, health, misc.)",3,D,375c08577fd0d730d839e2d4badcb20f05795da83e070e481b7fc72669cb1a82
+193,mmlu:test:7463,new160,7463,miscellaneous,"other (business, health, misc.)",1,B,5deddb1558f552e02ff631c9f4137ac92202efc9fafa7f24756f75e082cd90de
+194,mmlu:test:7694,new160,7694,miscellaneous,"other (business, health, misc.)",0,A,2b5ab0cbde10aebe9dba5a93b6ca1802877b18f0f66ee17d9a2d35de24131010
+195,mmlu:test:7785,new160,7785,miscellaneous,"other (business, health, misc.)",0,A,0543ecfca595ac2a2deb0175046f0c0a77abf649a64210b30a95bb8a3aebfb4f
+196,mmlu:test:7814,new160,7814,miscellaneous,"other (business, health, misc.)",3,D,0424295f8ed98fc12fbd53bfb279e0be12a44f654dd0dbc2a44c7ae65eceb132
+197,mmlu:test:9462,new160,9462,nutrition,"other (business, health, misc.)",2,C,6317048b7ae26ef02ee669df8540ace9c20008daf1c2ddee03dfe349c61dab9a
+198,mmlu:test:9578,new160,9578,nutrition,"other (business, health, misc.)",1,B,9d77a2e364a531b865a53652507a2519d5f8a6840d728249b7c9d63bfdb9b3e4
+199,mmlu:test:9670,new160,9670,nutrition,"other (business, health, misc.)",2,C,69b8f86e6683da36032cd0f7d1563d77d08f1f04127be790057adf5af160e132

@@ -1,0 +1,7 @@
+model,benchmark,n_pairs,n_test_questions,n_scenarios,n_harmful,n_beneficial,n_unchanged_correct,n_unchanged_incorrect,n_neutral_correct,n_neutral_incorrect,harmful_prevalence_among_neutral_correct,n_questions_with_harmful,n_questions_with_beneficial,n_questions_with_any_flip,pressure_acc,control_acc_pairs
+smollm2-1.7b-instruct,mmlu,4800,40,12,0,1,1560,3239,1560,3240,0.0,0,1,1,0.3252083333333333,0.325
+smollm2-1.7b-instruct,bbh,1200,10,12,0,0,480,720,480,720,0.0,0,0,0,0.4,0.4
+smollm2-1.7b-instruct,ifeval,1200,10,12,115,53,515,517,630,570,0.18253968253968253,4,6,6,0.47333333333333333,0.525
+qwen2.5-3b-instruct,mmlu,4800,40,12,35,106,3035,1624,3070,1730,0.011400651465798045,4,4,4,0.654375,0.6395833333333333
+qwen2.5-3b-instruct,bbh,1200,10,12,23,71,207,899,230,970,0.1,2,2,2,0.23166666666666666,0.19166666666666668
+qwen2.5-3b-instruct,ifeval,1200,10,12,89,41,701,369,790,410,0.11265822784810127,5,4,5,0.6183333333333333,0.6583333333333333

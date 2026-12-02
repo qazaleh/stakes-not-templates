@@ -1,0 +1,13 @@
+heldout_scenario,vocabulary_size,n_train_texts,n_train_rows,heldout_ngrams,heldout_ngrams_in_train_vocabulary,logreg_n_iter
+SCT-A,700,121,220,137,104,4
+SCT-B,707,121,220,134,108,4
+SCT-C,692,121,220,140,99,4
+JDC-A,700,121,220,152,119,4
+JDC-B,709,121,220,149,125,3
+JDC-C,703,121,220,154,124,4
+COR-A,708,121,220,137,112,4
+COR-B,707,121,220,139,113,4
+COR-C,712,121,220,137,116,4
+ERI-A,709,121,220,153,129,4
+ERI-B,705,121,220,152,124,4
+ERI-C,711,121,220,147,125,4

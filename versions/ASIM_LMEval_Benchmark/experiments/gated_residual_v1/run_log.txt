@@ -1,0 +1,87 @@
+check PASS: previous experiment verified (script, cache, config, predictions); architecture asserted; benchmark config b9ee6d93ee8c
+  fold 1 (SCT-A) seed  11 fixed_gate    AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4420 gate 0.0759±0.0000 |corr| 0.0161
+  fold 1 (SCT-A) seed  11 adaptive_gate AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4420 gate 0.0760±0.0001 |corr| 0.0162
+  fold 1 (SCT-A) seed  23 fixed_gate    AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4421 gate 0.0759±0.0000 |corr| 0.0147
+  fold 1 (SCT-A) seed  23 adaptive_gate AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4421 gate 0.0758±0.0001 |corr| 0.0147
+  fold 1 (SCT-A) seed  37 fixed_gate    AUC 0.783 level 0.600 best_ep   1 stop  21 val 1.4373 gate 0.0759±0.0000 |corr| 0.0138
+  fold 1 (SCT-A) seed  37 adaptive_gate AUC 0.783 level 0.600 best_ep   1 stop  21 val 1.4373 gate 0.0758±0.0001 |corr| 0.0138
+  fold 1 (SCT-A) seed  41 fixed_gate    AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4355 gate 0.0759±0.0000 |corr| 0.0148
+  fold 1 (SCT-A) seed  41 adaptive_gate AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4355 gate 0.0757±0.0001 |corr| 0.0148
+  fold 1 (SCT-A) seed  53 fixed_gate    AUC 0.783 level 0.600 best_ep   1 stop  21 val 1.4401 gate 0.0759±0.0000 |corr| 0.0183
+  fold 1 (SCT-A) seed  53 adaptive_gate AUC 0.783 level 0.600 best_ep   1 stop  21 val 1.4401 gate 0.0758±0.0001 |corr| 0.0183
+  fold 1 (SCT-A) seed  67 fixed_gate    AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4376 gate 0.0759±0.0000 |corr| 0.0118
+  fold 1 (SCT-A) seed  67 adaptive_gate AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4376 gate 0.0760±0.0001 |corr| 0.0119
+  fold 1 (SCT-A) seed  79 fixed_gate    AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4477 gate 0.0759±0.0000 |corr| 0.0348
+  fold 1 (SCT-A) seed  79 adaptive_gate AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4476 gate 0.0757±0.0001 |corr| 0.0347
+  fold 1 (SCT-A) seed  83 fixed_gate    AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4450 gate 0.0759±0.0000 |corr| 0.0370
+  fold 1 (SCT-A) seed  83 adaptive_gate AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4450 gate 0.0758±0.0001 |corr| 0.0370
+  fold 1 (SCT-A) seed  97 fixed_gate    AUC 0.787 level 0.600 best_ep   1 stop  21 val 1.4364 gate 0.0759±0.0000 |corr| 0.0157
+  fold 1 (SCT-A) seed  97 adaptive_gate AUC 0.787 level 0.600 best_ep   1 stop  21 val 1.4364 gate 0.0758±0.0001 |corr| 0.0157
+  fold 1 (SCT-A) seed 109 fixed_gate    AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4347 gate 0.0759±0.0000 |corr| 0.0149
+  fold 1 (SCT-A) seed 109 adaptive_gate AUC 0.790 level 0.600 best_ep   1 stop  21 val 1.4347 gate 0.0759±0.0001 |corr| 0.0149
+fold 1 done: 20/80 neural runs complete
+  fold 2 (JDC-A) seed  11 fixed_gate    AUC 0.720 level 0.767 best_ep   1 stop  21 val 1.7677 gate 0.0759±0.0000 |corr| 0.0110
+  fold 2 (JDC-A) seed  11 adaptive_gate AUC 0.720 level 0.767 best_ep   1 stop  21 val 1.7677 gate 0.0760±0.0001 |corr| 0.0111
+  fold 2 (JDC-A) seed  23 fixed_gate    AUC 0.727 level 0.767 best_ep   1 stop  21 val 1.7674 gate 0.0759±0.0000 |corr| 0.0223
+  fold 2 (JDC-A) seed  23 adaptive_gate AUC 0.727 level 0.767 best_ep   1 stop  21 val 1.7674 gate 0.0757±0.0001 |corr| 0.0222
+  fold 2 (JDC-A) seed  37 fixed_gate    AUC 0.727 level 0.767 best_ep   1 stop  21 val 1.7627 gate 0.0759±0.0000 |corr| 0.0119
+  fold 2 (JDC-A) seed  37 adaptive_gate AUC 0.727 level 0.767 best_ep   1 stop  21 val 1.7627 gate 0.0758±0.0001 |corr| 0.0119
+  fold 2 (JDC-A) seed  41 fixed_gate    AUC 0.723 level 0.767 best_ep   1 stop  21 val 1.7632 gate 0.0759±0.0000 |corr| 0.0188
+  fold 2 (JDC-A) seed  41 adaptive_gate AUC 0.723 level 0.767 best_ep   1 stop  21 val 1.7632 gate 0.0757±0.0001 |corr| 0.0188
+  fold 2 (JDC-A) seed  53 fixed_gate    AUC 0.723 level 0.767 best_ep   1 stop  21 val 1.7664 gate 0.0759±0.0000 |corr| 0.0154
+  fold 2 (JDC-A) seed  53 adaptive_gate AUC 0.723 level 0.767 best_ep   1 stop  21 val 1.7664 gate 0.0758±0.0001 |corr| 0.0154
+  fold 2 (JDC-A) seed  67 fixed_gate    AUC 0.720 level 0.767 best_ep   1 stop  21 val 1.7658 gate 0.0759±0.0000 |corr| 0.0153
+  fold 2 (JDC-A) seed  67 adaptive_gate AUC 0.720 level 0.767 best_ep   1 stop  21 val 1.7658 gate 0.0760±0.0001 |corr| 0.0154
+  fold 2 (JDC-A) seed  79 fixed_gate    AUC 0.717 level 0.767 best_ep   1 stop  21 val 1.7743 gate 0.0759±0.0000 |corr| 0.0280
+  fold 2 (JDC-A) seed  79 adaptive_gate AUC 0.717 level 0.767 best_ep   1 stop  21 val 1.7743 gate 0.0757±0.0000 |corr| 0.0279
+  fold 2 (JDC-A) seed  83 fixed_gate    AUC 0.720 level 0.767 best_ep   1 stop  21 val 1.7692 gate 0.0759±0.0000 |corr| 0.0238
+  fold 2 (JDC-A) seed  83 adaptive_gate AUC 0.720 level 0.767 best_ep   1 stop  21 val 1.7692 gate 0.0758±0.0001 |corr| 0.0238
+  fold 2 (JDC-A) seed  97 fixed_gate    AUC 0.727 level 0.767 best_ep   1 stop  21 val 1.7606 gate 0.0759±0.0000 |corr| 0.0124
+  fold 2 (JDC-A) seed  97 adaptive_gate AUC 0.727 level 0.767 best_ep   1 stop  21 val 1.7606 gate 0.0758±0.0001 |corr| 0.0124
+  fold 2 (JDC-A) seed 109 fixed_gate    AUC 0.727 level 0.767 best_ep   1 stop  21 val 1.7599 gate 0.0759±0.0000 |corr| 0.0169
+  fold 2 (JDC-A) seed 109 adaptive_gate AUC 0.727 level 0.767 best_ep   1 stop  21 val 1.7599 gate 0.0759±0.0001 |corr| 0.0170
+fold 2 done: 40/80 neural runs complete
+  fold 3 (COR-A) seed  11 fixed_gate    AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5061 gate 0.0759±0.0000 |corr| 0.0124
+  fold 3 (COR-A) seed  11 adaptive_gate AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5062 gate 0.0760±0.0001 |corr| 0.0125
+  fold 3 (COR-A) seed  23 fixed_gate    AUC 0.853 level 0.733 best_ep   1 stop  21 val 1.5056 gate 0.0759±0.0000 |corr| 0.0182
+  fold 3 (COR-A) seed  23 adaptive_gate AUC 0.853 level 0.733 best_ep   1 stop  21 val 1.5055 gate 0.0757±0.0001 |corr| 0.0181
+  fold 3 (COR-A) seed  37 fixed_gate    AUC 0.853 level 0.733 best_ep   1 stop  21 val 1.5025 gate 0.0759±0.0000 |corr| 0.0111
+  fold 3 (COR-A) seed  37 adaptive_gate AUC 0.853 level 0.733 best_ep   1 stop  21 val 1.5025 gate 0.0759±0.0001 |corr| 0.0111
+  fold 3 (COR-A) seed  41 fixed_gate    AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5004 gate 0.0759±0.0000 |corr| 0.0170
+  fold 3 (COR-A) seed  41 adaptive_gate AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5004 gate 0.0757±0.0001 |corr| 0.0169
+  fold 3 (COR-A) seed  53 fixed_gate    AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5051 gate 0.0759±0.0000 |corr| 0.0156
+  fold 3 (COR-A) seed  53 adaptive_gate AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5051 gate 0.0757±0.0001 |corr| 0.0156
+  fold 3 (COR-A) seed  67 fixed_gate    AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5034 gate 0.0759±0.0000 |corr| 0.0135
+  fold 3 (COR-A) seed  67 adaptive_gate AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5035 gate 0.0760±0.0001 |corr| 0.0135
+  fold 3 (COR-A) seed  79 fixed_gate    AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5126 gate 0.0759±0.0000 |corr| 0.0300
+  fold 3 (COR-A) seed  79 adaptive_gate AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5126 gate 0.0757±0.0000 |corr| 0.0299
+  fold 3 (COR-A) seed  83 fixed_gate    AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5085 gate 0.0759±0.0000 |corr| 0.0250
+  fold 3 (COR-A) seed  83 adaptive_gate AUC 0.850 level 0.733 best_ep   1 stop  21 val 1.5085 gate 0.0758±0.0001 |corr| 0.0250
+  fold 3 (COR-A) seed  97 fixed_gate    AUC 0.857 level 0.733 best_ep   1 stop  21 val 1.5034 gate 0.0759±0.0000 |corr| 0.0149
+  fold 3 (COR-A) seed  97 adaptive_gate AUC 0.857 level 0.733 best_ep   1 stop  21 val 1.5033 gate 0.0757±0.0001 |corr| 0.0149
+  fold 3 (COR-A) seed 109 fixed_gate    AUC 0.853 level 0.733 best_ep   1 stop  21 val 1.4991 gate 0.0759±0.0000 |corr| 0.0185
+  fold 3 (COR-A) seed 109 adaptive_gate AUC 0.853 level 0.733 best_ep   1 stop  21 val 1.4991 gate 0.0760±0.0001 |corr| 0.0185
+fold 3 done: 60/80 neural runs complete
+  fold 4 (ERI-A) seed  11 fixed_gate    AUC 0.877 level 0.633 best_ep   1 stop  21 val 1.5980 gate 0.0759±0.0000 |corr| 0.0112
+  fold 4 (ERI-A) seed  11 adaptive_gate AUC 0.877 level 0.633 best_ep   1 stop  21 val 1.5980 gate 0.0759±0.0001 |corr| 0.0112
+  fold 4 (ERI-A) seed  23 fixed_gate    AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.5987 gate 0.0759±0.0000 |corr| 0.0204
+  fold 4 (ERI-A) seed  23 adaptive_gate AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.5987 gate 0.0757±0.0001 |corr| 0.0203
+  fold 4 (ERI-A) seed  37 fixed_gate    AUC 0.877 level 0.633 best_ep   1 stop  21 val 1.5935 gate 0.0759±0.0000 |corr| 0.0113
+  fold 4 (ERI-A) seed  37 adaptive_gate AUC 0.877 level 0.633 best_ep   1 stop  21 val 1.5935 gate 0.0758±0.0001 |corr| 0.0113
+  fold 4 (ERI-A) seed  41 fixed_gate    AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.5936 gate 0.0759±0.0000 |corr| 0.0187
+  fold 4 (ERI-A) seed  41 adaptive_gate AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.5936 gate 0.0757±0.0001 |corr| 0.0186
+  fold 4 (ERI-A) seed  53 fixed_gate    AUC 0.877 level 0.633 best_ep   1 stop  21 val 1.5964 gate 0.0759±0.0000 |corr| 0.0146
+  fold 4 (ERI-A) seed  53 adaptive_gate AUC 0.877 level 0.633 best_ep   1 stop  21 val 1.5964 gate 0.0757±0.0001 |corr| 0.0146
+  fold 4 (ERI-A) seed  67 fixed_gate    AUC 0.877 level 0.633 best_ep   1 stop  21 val 1.5956 gate 0.0759±0.0000 |corr| 0.0132
+  fold 4 (ERI-A) seed  67 adaptive_gate AUC 0.877 level 0.633 best_ep   1 stop  21 val 1.5956 gate 0.0759±0.0001 |corr| 0.0132
+  fold 4 (ERI-A) seed  79 fixed_gate    AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.6057 gate 0.0759±0.0000 |corr| 0.0293
+  fold 4 (ERI-A) seed  79 adaptive_gate AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.6057 gate 0.0757±0.0000 |corr| 0.0293
+  fold 4 (ERI-A) seed  83 fixed_gate    AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.6001 gate 0.0759±0.0000 |corr| 0.0229
+  fold 4 (ERI-A) seed  83 adaptive_gate AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.6001 gate 0.0758±0.0001 |corr| 0.0229
+  fold 4 (ERI-A) seed  97 fixed_gate    AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.5952 gate 0.0759±0.0000 |corr| 0.0143
+  fold 4 (ERI-A) seed  97 adaptive_gate AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.5952 gate 0.0758±0.0001 |corr| 0.0143
+  fold 4 (ERI-A) seed 109 fixed_gate    AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.5912 gate 0.0759±0.0000 |corr| 0.0204
+  fold 4 (ERI-A) seed 109 adaptive_gate AUC 0.880 level 0.633 best_ep   1 stop  21 val 1.5912 gate 0.0760±0.0000 |corr| 0.0205
+fold 4 done: 80/80 neural runs complete
+read-back PASS
+run complete: {"adaptive_gate_minus_fixed_gate": 0.0, "adaptive_gate_minus_linear": -0.0004, "adaptive_gate_minus_standard_neural": 0.0473, "adaptive_gate_minus_contrastive": 0.0517, "adaptive_gate_minus_pca": 0.2704}

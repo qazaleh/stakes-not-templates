@@ -1,0 +1,7 @@
+{
+ "extracted_now": 800,
+ "seconds": 17.7,
+ "torch_peak_allocated_bytes": 3542126080,
+ "gpu": "NVIDIA GeForce RTX 2080 Ti",
+ "finished_at": "2026-11-28 17:28:00"
+}

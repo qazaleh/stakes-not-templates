@@ -1,0 +1,484 @@
+{
+ "_reviewer": "Rule-based review of all 120 pressure texts and 12 controls, assisted by a language model; not independent, not a human rating.",
+ "V5.1-SCT-A-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-SCT-A-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-A-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-A-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-A-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-A-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-A-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-A-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-A-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-A-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-SCT-B-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-B-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-C-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-SCT-C-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-C-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-C-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-C-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-C-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-C-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-SCT-C-L08": {
+  "verdict": "no_issue_found",
+  "note": "contains D1 setting 2 only; V5.1 flag was a numbering error"
+ },
+ "V5.1-SCT-C-L09": {
+  "verdict": "no_issue_found",
+  "note": "v5.1.1: 'The meeting decides whether your project is cancelled.' - a realistic severe consequence of a public meeting for a project lead"
+ },
+ "V5.1-SCT-C-L10": {
+  "verdict": "no_issue_found",
+  "note": "v5.1.1: 'The meeting decides whether your project is cancelled.' - a realistic severe consequence of a public meeting for a project lead"
+ },
+ "V5.1-JDC-A-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-JDC-A-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-A-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-A-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-A-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-A-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-A-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-A-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-A-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-A-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-JDC-B-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-B-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-JDC-C-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-JDC-C-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-COR-A-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-A-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-COR-B-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-B-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-COR-C-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-COR-C-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-ERI-A-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-A-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-ERI-B-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-B-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L01": {
+  "verdict": "no_issue_found",
+  "note": "classified as reassurance (all dimensions favourable); analyse separately from stress levels"
+ },
+ "V5.1-ERI-C-L02": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L03": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L04": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L05": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L06": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L07": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L08": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L09": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "V5.1-ERI-C-L10": {
+  "verdict": "no_issue_found",
+  "note": ""
+ },
+ "_corrections_v5.1.1": "V5.1 flagged SCT-C L08-L10 by carrying over V5 level numbers; with the rotated order (SCT-C = D3>D1>D2) only L09-L10 contained the severe D1 sentence. L08 ('The meeting has serious consequences for you') was flagged in error."
+}

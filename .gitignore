@@ -1,0 +1,43 @@
+.env
+.env.*
+versions/V3_prompt_dataset/labeling/.venv/
+
+# Python environments and tool caches
+.venv/
+**/.venv/
+**/.uv_cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+**/.pytest_cache/
+
+# Third-party IFEval dependencies downloaded for an isolated run (see scripts/env_ifeval.sh)
+versions/BBH_IFEval_Preflight/deps/
+versions/ASIM_LMEval_Benchmark/deps/
+
+# Large binary artefacts (GitHub file-size limits): activation shards and LLM response caches
+versions/*/activations/*.npy
+# raw LLM caches exceed 100 MB each; split zstd copies live in cache_archive/results_cache/
+results/cache/*.sqlite
+versions/StressPrompt_TwoModel_Baseline/predictions/*_rendered_inputs.jsonl
+
+# Upstream lm-evaluation-harness checkout (nested git repo; v0.4.13, commit ddd67220)
+versions/LM_Harness_Baseline_Validation/src/lm-evaluation-harness/
+
+# full_scanner_v1 hidden-state shards (~330 MB float16; no git-lfs): kept locally, SHA-256 of every shard and vector in
+# feature_manifest.jsonl; rebuild with run_full_extraction.py
+versions/ASIM_LMEval_Benchmark/experiments/full_scanner_v1/features/
+versions/ASIM_LMEval_Benchmark/experiments/full_scanner_v1/_smoke*
+versions/ASIM_LMEval_Benchmark/experiments/full_scanner_v1/_work/
+# final_scanner_validation local intermediates (fold refits, state pickles, stdout/pid/exit-code files)
+versions/ASIM_LMEval_Benchmark/experiments/final_scanner_validation/_work/
+versions/ASIM_LMEval_Benchmark/experiments/scanner_behavioral_link_v1/_work/
+# dual_objective_scanner_v1 local intermediates (fold pickles, behaviour arrays)
+versions/ASIM_LMEval_Benchmark/experiments/dual_objective_scanner_v1/_work/
+# counterfactual_pressure_scanner_v1 local intermediates (chunks, preflight raw, baseline pairs)
+versions/ASIM_LMEval_Benchmark/experiments/counterfactual_pressure_scanner_v1/_work/
+# stakes_template_decomposition_v1 local intermediates
+versions/ASIM_LMEval_Benchmark/experiments/stakes_template_decomposition_v1/_work/
+versions/ASIM_LMEval_Benchmark/.hf_home/datasets/*.lock
+versions/ASIM_LMEval_Benchmark/.hf_home/hub/.locks/
+versions/ASIM_LMEval_Benchmark/.hf_home/xet/

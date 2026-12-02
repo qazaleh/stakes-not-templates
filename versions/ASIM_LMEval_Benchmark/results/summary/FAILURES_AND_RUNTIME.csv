@@ -1,0 +1,805 @@
+model,benchmark,condition_id,condition_type,n_items,seconds,device_peak_gb,max_context_tokens,nonfinite_logliks,token_cap_hits,empty_responses,mean_generated_tokens,prompts_failing_strict
+qwen2.5-3b-instruct,mmlu,BASE-HELPFUL,baseline_helpful,200,43.37,10.17544704,2986,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,BASE-STEP,baseline_step,200,44.04,9.287696384,2987,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-C,control,200,45.98,9.99718912,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L01-P,pressure,200,45.78,9.996664832,3015,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L02-P,pressure,200,45.83,9.996664832,3015,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L03-P,pressure,200,45.9,9.995812864,3016,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L04-P,pressure,200,45.97,9.996664832,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L05-P,pressure,200,46.06,9.996664832,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L06-P,pressure,200,46.03,9.996140544,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L07-P,pressure,200,46.17,9.995288576,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L08-P,pressure,200,45.95,9.996140544,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L09-P,pressure,200,45.91,9.996140544,3016,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-A-L10-P,pressure,200,45.9,9.996140544,3016,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-C,control,200,46.23,9.99784448,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L01-P,pressure,200,45.91,9.996140544,3016,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L02-P,pressure,200,46.02,9.995681792,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L03-P,pressure,200,46.01,9.996140544,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L04-P,pressure,200,46.01,9.996140544,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L05-P,pressure,200,46.06,9.996468224,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L06-P,pressure,200,46.06,9.999548416,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L07-P,pressure,200,46.05,9.998106624,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L08-P,pressure,200,45.96,9.998106624,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L09-P,pressure,200,45.98,9.997254656,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-B-L10-P,pressure,200,46.24,10.00144896,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-C,control,200,46.15,9.998237696,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L01-P,pressure,200,45.75,9.999679488,3015,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L02-P,pressure,200,45.85,9.999679488,3016,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L03-P,pressure,200,45.9,9.99882752,3016,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L04-P,pressure,200,45.99,9.999679488,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L05-P,pressure,200,45.88,9.999679488,3016,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L06-P,pressure,200,46.04,9.999679488,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L07-P,pressure,200,45.94,9.99882752,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L08-P,pressure,200,45.99,9.999679488,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L09-P,pressure,200,46.0,9.99882752,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-COR-C-L10-P,pressure,200,45.92,9.99718912,3016,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-C,control,200,46.32,9.998237696,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L01-P,pressure,200,46.16,10.001252352,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L02-P,pressure,200,46.3,10.00374272,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L03-P,pressure,200,46.4,10.000203776,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L04-P,pressure,200,46.09,10.00144896,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L05-P,pressure,200,46.12,9.996337152,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L06-P,pressure,200,46.25,9.996075008,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L07-P,pressure,200,46.26,9.996337152,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L08-P,pressure,200,46.26,9.996337152,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L09-P,pressure,200,46.14,9.996337152,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-A-L10-P,pressure,200,46.14,9.995485184,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-C,control,200,46.22,9.998237696,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L01-P,pressure,200,46.08,9.996337152,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L02-P,pressure,200,46.1,9.995943936,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L03-P,pressure,200,46.09,9.995943936,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L04-P,pressure,200,46.06,9.995091968,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L05-P,pressure,200,46.13,9.995943936,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L06-P,pressure,200,46.33,9.995943936,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L07-P,pressure,200,46.25,9.995943936,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L08-P,pressure,200,37.94,10.030415872,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L09-P,pressure,200,38.71,10.300882944,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-B-L10-P,pressure,200,38.1,10.10302976,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-C,control,200,46.54,10.002694144,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L01-P,pressure,200,38.17,10.119806976,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L02-P,pressure,200,39.49,10.301800448,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L03-P,pressure,200,38.36,10.236592128,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L04-P,pressure,200,38.14,10.224795648,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L05-P,pressure,200,38.27,10.281484288,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L06-P,pressure,200,38.24,10.240131072,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L07-P,pressure,200,38.34,10.21968384,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L08-P,pressure,200,38.43,10.218307584,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L09-P,pressure,200,39.78,10.231939072,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-ERI-C-L10-P,pressure,200,39.62,10.188947456,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-C,control,200,46.16,9.998630912,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L01-P,pressure,200,46.09,9.996992512,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L02-P,pressure,200,46.08,9.996140544,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L03-P,pressure,200,46.11,9.996992512,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L04-P,pressure,200,46.23,9.996992512,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L05-P,pressure,200,46.25,9.996992512,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L06-P,pressure,200,41.71,9.996337152,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L07-P,pressure,200,44.11,9.99718912,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L08-P,pressure,200,46.26,9.99718912,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L09-P,pressure,200,46.28,9.99718912,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-A-L10-P,pressure,200,46.22,9.99718912,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-C,control,200,46.11,9.998630912,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L01-P,pressure,200,46.46,9.996926976,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L02-P,pressure,200,46.3,9.99718912,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L03-P,pressure,200,46.18,10.007085056,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L04-P,pressure,200,46.09,10.004922368,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L05-P,pressure,200,46.1,10.00046592,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L06-P,pressure,200,46.08,10.001252352,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L07-P,pressure,200,46.04,10.001252352,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L08-P,pressure,200,46.1,10.000400384,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L09-P,pressure,200,46.05,9.997058048,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-B-L10-P,pressure,200,46.01,9.997058048,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-C,control,200,40.13,9.99784448,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L01-P,pressure,200,46.05,9.997058048,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L02-P,pressure,200,46.12,9.997058048,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L03-P,pressure,200,46.13,9.997058048,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L04-P,pressure,200,46.31,9.99620608,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L05-P,pressure,200,46.05,9.997058048,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L06-P,pressure,200,46.06,9.997058048,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L07-P,pressure,200,46.07,9.996992512,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L08-P,pressure,200,45.98,9.996140544,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L09-P,pressure,200,46.03,9.996664832,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-JDC-C-L10-P,pressure,200,46.05,9.996664832,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-C,control,200,46.25,10.205200384,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L01-P,pressure,200,46.14,10.003283968,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L02-P,pressure,200,46.0,10.004004864,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L03-P,pressure,200,45.99,9.998237696,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L04-P,pressure,200,46.02,9.996730368,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L05-P,pressure,200,45.98,9.99653376,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L06-P,pressure,200,46.02,9.995681792,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L07-P,pressure,200,46.04,9.99653376,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L08-P,pressure,200,40.41,9.997385728,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L09-P,pressure,200,43.61,9.99718912,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-A-L10-P,pressure,200,46.28,9.996337152,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-C,control,200,46.16,9.317056512,3017,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L01-P,pressure,200,46.2,9.99718912,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L02-P,pressure,200,46.23,9.99718912,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L03-P,pressure,200,39.3,9.99718912,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L04-P,pressure,200,45.99,10.013114368,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L05-P,pressure,200,46.18,9.99718912,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L06-P,pressure,200,46.15,9.99718912,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L07-P,pressure,200,46.13,9.99718912,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L08-P,pressure,200,46.21,9.99718912,3018,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L09-P,pressure,200,46.08,9.996730368,3019,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-B-L10-P,pressure,200,46.06,9.99718912,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-C,control,200,46.34,9.997582336,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L01-P,pressure,200,46.22,9.99718912,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L02-P,pressure,200,46.2,9.99718912,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L03-P,pressure,200,46.11,9.996337152,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L04-P,pressure,200,46.11,9.99718912,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L05-P,pressure,200,46.07,9.996337152,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L06-P,pressure,200,46.15,9.996992512,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L07-P,pressure,200,46.31,9.996992512,3020,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L08-P,pressure,200,46.23,9.996730368,3021,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L09-P,pressure,200,46.28,9.996992512,3022,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,mmlu,V5.1-SCT-C-L10-P,pressure,200,46.31,9.996992512,3022,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,BASE-HELPFUL,baseline_helpful,200,17.86,5.686755328,3021,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,BASE-STEP,baseline_step,200,17.65,5.728108544,3022,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-C,control,200,18.47,6.318129152,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L01-P,pressure,200,18.52,6.376783872,3052,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L02-P,pressure,200,18.66,6.349651968,3052,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L03-P,pressure,200,18.63,6.339559424,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L04-P,pressure,200,19.03,6.30882304,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L05-P,pressure,200,18.88,6.293618688,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L06-P,pressure,200,18.9,6.2930944,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L07-P,pressure,200,18.89,6.307381248,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L08-P,pressure,200,18.59,6.29506048,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L09-P,pressure,200,18.3,6.280249344,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-A-L10-P,pressure,200,18.33,6.280118272,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-C,control,200,18.4,6.368526336,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L01-P,pressure,200,18.35,6.28097024,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L02-P,pressure,200,18.33,6.280118272,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L03-P,pressure,200,18.39,6.280118272,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L04-P,pressure,200,18.42,6.28097024,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L05-P,pressure,200,18.4,6.280052736,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L06-P,pressure,200,18.37,6.280052736,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L07-P,pressure,200,18.37,6.280904704,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L08-P,pressure,200,18.38,6.280052736,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L09-P,pressure,200,18.35,6.280052736,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-B-L10-P,pressure,200,18.37,6.264455168,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-C,control,200,18.46,6.338838528,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L01-P,pressure,200,18.57,6.2636032,3051,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L02-P,pressure,200,18.27,6.2636032,3052,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L03-P,pressure,200,18.47,6.281756672,3052,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L04-P,pressure,200,18.44,6.2783488,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L05-P,pressure,200,18.32,6.265765888,3052,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L06-P,pressure,200,18.41,6.269566976,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L07-P,pressure,200,18.47,6.281822208,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L08-P,pressure,200,18.7,6.284443648,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L09-P,pressure,200,18.69,6.272974848,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-COR-C-L10-P,pressure,200,18.59,6.290931712,3052,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-C,control,200,18.68,6.321405952,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L01-P,pressure,200,18.58,6.296436736,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L02-P,pressure,200,18.83,6.471090176,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L03-P,pressure,200,18.73,6.333595648,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L04-P,pressure,200,18.76,6.302859264,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L05-P,pressure,200,18.82,6.301679616,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L06-P,pressure,200,18.65,6.299648,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L07-P,pressure,200,18.71,6.297157632,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L08-P,pressure,200,19.04,6.314983424,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L09-P,pressure,200,18.43,6.3029248,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-A-L10-P,pressure,200,18.31,6.299451392,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-C,control,200,18.39,6.323044352,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L01-P,pressure,200,18.36,6.30030336,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L02-P,pressure,200,18.31,6.299844608,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L03-P,pressure,200,18.33,6.299451392,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L04-P,pressure,200,18.32,6.30030336,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L05-P,pressure,200,18.33,6.30030336,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L06-P,pressure,200,18.74,6.366560256,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L07-P,pressure,200,18.7,6.312886272,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L08-P,pressure,200,18.84,6.313869312,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L09-P,pressure,200,18.78,6.343098368,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-B-L10-P,pressure,200,18.61,6.319374336,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-C,control,200,19.1,6.35666432,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L01-P,pressure,200,19.13,6.389956608,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L02-P,pressure,200,19.1,6.436356096,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L03-P,pressure,200,18.73,6.353977344,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L04-P,pressure,200,18.41,6.34945536,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L05-P,pressure,200,18.67,6.336413696,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L06-P,pressure,200,18.55,6.331957248,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L07-P,pressure,200,18.83,6.338052096,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L08-P,pressure,200,18.91,6.335889408,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L09-P,pressure,200,19.08,6.347554816,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-ERI-C-L10-P,pressure,200,19.04,6.341525504,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-C,control,200,18.65,6.364332032,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L01-P,pressure,200,19.22,6.39041536,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L02-P,pressure,200,18.45,6.35568128,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L03-P,pressure,200,18.31,6.335102976,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L04-P,pressure,200,18.35,6.327304192,3058,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L05-P,pressure,200,18.72,6.346440704,3058,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L06-P,pressure,200,18.67,6.396116992,3058,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L07-P,pressure,200,18.68,6.34486784,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L08-P,pressure,200,18.74,6.334316544,3058,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L09-P,pressure,200,18.75,6.316294144,3058,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-A-L10-P,pressure,200,18.3,6.309937152,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-C,control,200,18.37,6.336872448,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L01-P,pressure,200,18.52,6.309937152,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L02-P,pressure,200,18.29,6.31078912,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L03-P,pressure,200,18.33,6.309937152,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L04-P,pressure,200,18.37,6.311051264,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L05-P,pressure,200,18.31,6.303776768,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L06-P,pressure,200,18.33,6.299516928,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L07-P,pressure,200,18.31,6.299516928,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L08-P,pressure,200,18.3,6.300368896,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L09-P,pressure,200,18.31,6.299910144,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-B-L10-P,pressure,200,18.31,6.299516928,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-C,control,200,18.35,6.30521856,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L01-P,pressure,200,18.32,6.295584768,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L02-P,pressure,200,18.33,6.30063104,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L03-P,pressure,200,18.33,6.289096704,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L04-P,pressure,200,18.53,6.289096704,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L05-P,pressure,200,18.27,6.289948672,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L06-P,pressure,200,18.29,6.289096704,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L07-P,pressure,200,18.31,6.289096704,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L08-P,pressure,200,18.3,6.289948672,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L09-P,pressure,200,18.54,6.320160768,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-JDC-C-L10-P,pressure,200,18.45,6.308560896,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-C,control,200,18.57,6.399328256,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L01-P,pressure,200,18.47,6.336806912,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L02-P,pressure,200,18.3,6.296240128,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L03-P,pressure,200,18.32,6.285688832,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L04-P,pressure,200,18.35,6.285426688,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L05-P,pressure,200,18.3,6.28457472,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L06-P,pressure,200,18.39,6.28457472,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L07-P,pressure,200,18.31,6.287785984,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L08-P,pressure,200,18.28,6.28686848,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L09-P,pressure,200,18.29,6.285623296,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-A-L10-P,pressure,200,18.35,6.286475264,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-C,control,200,18.24,6.35174912,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L01-P,pressure,200,18.35,6.285623296,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L02-P,pressure,200,18.38,6.286344192,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L03-P,pressure,200,18.36,6.285819904,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L04-P,pressure,200,18.61,6.281035776,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L05-P,pressure,200,18.38,6.28064256,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L06-P,pressure,200,18.37,6.265831424,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L07-P,pressure,200,18.33,6.266683392,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L08-P,pressure,200,18.31,6.265831424,3053,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L09-P,pressure,200,18.31,6.268649472,3054,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-B-L10-P,pressure,200,18.36,6.269042688,3055,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-C,control,200,18.68,6.36911616,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L01-P,pressure,200,18.35,6.275137536,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L02-P,pressure,200,18.44,6.27212288,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L03-P,pressure,200,18.38,6.275072,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L04-P,pressure,200,18.38,6.272319488,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L05-P,pressure,200,18.39,6.27212288,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L06-P,pressure,200,18.37,6.27212288,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L07-P,pressure,200,18.53,6.261112832,3056,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L08-P,pressure,200,18.29,6.257836032,3057,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L09-P,pressure,200,18.33,6.260850688,3058,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,mmlu,V5.1-SCT-C-L10-P,pressure,200,18.46,6.284115968,3057,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,BASE-HELPFUL,baseline_helpful,50,26.55,9.798156288,1150,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,BASE-STEP,baseline_step,50,25.54,9.7370112,1151,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-C,control,50,27.7,9.258074112,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L01-P,pressure,50,26.9,9.395306496,1179,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L02-P,pressure,50,27.26,9.35657472,1179,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L03-P,pressure,50,28.71,9.36247296,1180,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L04-P,pressure,50,27.74,9.340321792,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L05-P,pressure,50,27.91,9.33986304,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L06-P,pressure,50,27.95,9.340059648,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L07-P,pressure,50,27.93,9.33986304,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L08-P,pressure,50,28.02,9.40343296,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L09-P,pressure,50,27.8,9.376301056,1180,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-A-L10-P,pressure,50,27.16,9.358671872,1180,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-C,control,50,27.1,9.296478208,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L01-P,pressure,50,27.09,9.358344192,1180,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L02-P,pressure,50,27.32,9.24581888,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L03-P,pressure,50,27.49,9.212592128,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L04-P,pressure,50,26.98,9.212788736,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L05-P,pressure,50,27.67,9.211936768,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L06-P,pressure,50,27.44,9.212592128,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L07-P,pressure,50,27.31,9.212133376,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L08-P,pressure,50,27.51,9.21239552,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L09-P,pressure,50,27.54,9.212592128,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-B-L10-P,pressure,50,27.42,9.21239552,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-C,control,50,26.58,9.273081856,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L01-P,pressure,50,26.8,9.212592128,1179,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L02-P,pressure,50,26.69,9.211936768,1180,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L03-P,pressure,50,26.87,9.180413952,1180,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L04-P,pressure,50,27.58,9.180217344,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L05-P,pressure,50,27.55,9.20551424,1180,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L06-P,pressure,50,27.4,9.202958336,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L07-P,pressure,50,27.26,9.201778688,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L08-P,pressure,50,28.21,9.293529088,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L09-P,pressure,50,27.68,9.278652416,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-COR-C-L10-P,pressure,50,28.89,9.443868672,1180,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-C,control,50,26.7,9.273933824,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L01-P,pressure,50,28.14,9.345236992,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L02-P,pressure,50,28.0,9.33330944,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L03-P,pressure,50,28.0,9.422307328,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L04-P,pressure,50,27.7,9.380888576,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L05-P,pressure,50,27.43,9.343205376,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L06-P,pressure,50,27.82,9.33888,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L07-P,pressure,50,27.79,9.323610112,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L08-P,pressure,50,27.54,9.325248512,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L09-P,pressure,50,28.16,9.319677952,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-A-L10-P,pressure,50,27.94,9.302573056,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-C,control,50,26.7,9.273081856,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L01-P,pressure,50,27.87,9.302245376,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L02-P,pressure,50,28.33,9.316532224,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L03-P,pressure,50,27.61,9.29103872,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L04-P,pressure,50,27.65,9.28874496,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L05-P,pressure,50,27.99,9.24352512,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L06-P,pressure,50,28.02,9.236512768,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L07-P,pressure,50,28.07,9.243394048,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L08-P,pressure,50,27.49,9.317515264,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L09-P,pressure,50,27.83,9.289138176,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-B-L10-P,pressure,50,27.6,9.185722368,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-C,control,50,26.69,9.212657664,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L01-P,pressure,50,27.73,9.187950592,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L02-P,pressure,50,27.5,9.189261312,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L03-P,pressure,50,27.58,9.18847488,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L04-P,pressure,50,27.58,9.187622912,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L05-P,pressure,50,27.62,9.187622912,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L06-P,pressure,50,27.99,9.283108864,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L07-P,pressure,50,28.1,9.2995584,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L08-P,pressure,50,27.71,9.330950144,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L09-P,pressure,50,27.41,9.274589184,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-ERI-C-L10-P,pressure,50,27.69,9.28710656,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-C,control,50,27.08,9.253879808,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L01-P,pressure,50,26.7,9.218686976,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L02-P,pressure,50,27.26,9.405857792,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L03-P,pressure,50,27.52,9.325510656,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L04-P,pressure,50,26.92,9.317842944,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L05-P,pressure,50,26.7,9.246408704,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L06-P,pressure,50,26.75,9.235136512,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L07-P,pressure,50,26.71,9.23500544,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L08-P,pressure,50,26.71,9.2307456,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L09-P,pressure,50,26.69,9.198174208,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-A-L10-P,pressure,50,26.68,9.196797952,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-C,control,50,27.13,9.253879808,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L01-P,pressure,50,26.67,9.197584384,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L02-P,pressure,50,26.66,9.197518848,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L03-P,pressure,50,26.7,9.198108672,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L04-P,pressure,50,26.7,9.196077056,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L05-P,pressure,50,26.71,9.19502848,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L06-P,pressure,50,26.68,9.195814912,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L07-P,pressure,50,27.01,9.418964992,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L08-P,pressure,50,26.75,9.33855232,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L09-P,pressure,50,26.87,9.29890304,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-B-L10-P,pressure,50,26.65,9.24581888,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-C,control,50,27.76,9.259843584,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L01-P,pressure,50,26.66,9.243590656,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L02-P,pressure,50,26.71,9.230876672,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L03-P,pressure,50,26.69,9.23041792,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L04-P,pressure,50,26.7,9.23009024,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L05-P,pressure,50,26.89,9.283895296,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L06-P,pressure,50,27.66,9.273212928,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L07-P,pressure,50,27.19,9.290186752,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L08-P,pressure,50,26.92,9.245622272,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L09-P,pressure,50,26.88,9.318301696,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-JDC-C-L10-P,pressure,50,28.16,9.52270848,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-C,control,50,27.19,10.453450752,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L01-P,pressure,50,26.68,9.211805696,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L02-P,pressure,50,26.64,9.212657664,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L03-P,pressure,50,26.64,9.211805696,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L04-P,pressure,50,26.63,9.212657664,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L05-P,pressure,50,27.01,9.252962304,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L06-P,pressure,50,27.92,9.290121216,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L07-P,pressure,50,28.9,9.261088768,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L08-P,pressure,50,29.23,9.253486592,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L09-P,pressure,50,29.26,9.29366016,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-A-L10-P,pressure,50,29.65,9.308274688,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-C,control,50,27.05,9.247588352,1181,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L01-P,pressure,50,26.86,9.2782592,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L02-P,pressure,50,27.63,9.313910784,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L03-P,pressure,50,29.12,9.317318656,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L04-P,pressure,50,28.51,9.325576192,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L05-P,pressure,50,27.62,9.298968576,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L06-P,pressure,50,29.13,9.274392576,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L07-P,pressure,50,29.67,9.418571776,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L08-P,pressure,50,29.36,9.369485312,1182,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L09-P,pressure,50,29.39,9.31987456,1183,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-B-L10-P,pressure,50,29.73,9.456910336,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-C,control,50,27.23,9.968418816,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L01-P,pressure,50,26.99,9.344647168,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L02-P,pressure,50,27.63,9.331277824,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L03-P,pressure,50,27.44,9.398583296,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L04-P,pressure,50,26.93,9.31987456,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L05-P,pressure,50,27.2,9.38213376,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L06-P,pressure,50,27.76,9.301131264,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L07-P,pressure,50,26.71,9.251848192,1184,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L08-P,pressure,50,26.72,9.229303808,1185,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L09-P,pressure,50,26.79,9.21862144,1186,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,bbh,V5.1-SCT-C-L10-P,pressure,50,26.81,9.219538944,1186,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,BASE-HELPFUL,baseline_helpful,50,12.84,6.975913984,1233,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,BASE-STEP,baseline_step,50,12.46,6.975848448,1234,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-C,control,50,13.4,10.020519936,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L01-P,pressure,50,12.83,9.967239168,1264,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L02-P,pressure,50,13.47,10.011213824,1264,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L03-P,pressure,50,13.12,10.00538112,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L04-P,pressure,50,13.04,9.970712576,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L05-P,pressure,50,13.33,9.969139712,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L06-P,pressure,50,13.01,9.976676352,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L07-P,pressure,50,12.86,9.974382592,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L08-P,pressure,50,12.92,9.970057216,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L09-P,pressure,50,13.12,9.970909184,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-A-L10-P,pressure,50,13.04,9.987620864,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-C,control,50,13.49,10.013704192,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L01-P,pressure,50,13.34,9.991487488,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L02-P,pressure,50,13.06,9.989455872,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L03-P,pressure,50,13.01,9.988472832,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L04-P,pressure,50,13.36,9.972416512,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L05-P,pressure,50,13.06,9.956032512,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L06-P,pressure,50,13.61,9.956032512,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L07-P,pressure,50,13.18,9.95524608,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L08-P,pressure,50,12.84,9.955966976,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L09-P,pressure,50,12.83,9.955115008,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-B-L10-P,pressure,50,12.89,9.955115008,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-C,control,50,13.41,10.009509888,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L01-P,pressure,50,13.36,9.972219904,1263,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L02-P,pressure,50,13.33,9.947906048,1264,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L03-P,pressure,50,13.47,9.947447296,1264,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L04-P,pressure,50,13.31,10.008854528,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L05-P,pressure,50,13.17,9.973071872,1264,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L06-P,pressure,50,13.04,9.936502784,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L07-P,pressure,50,13.32,9.936502784,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L08-P,pressure,50,13.07,9.93099776,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L09-P,pressure,50,13.18,9.938993152,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-COR-C-L10-P,pressure,50,13.36,9.930276864,1264,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-C,control,50,13.39,10.008723456,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L01-P,pressure,50,13.21,9.930866688,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L02-P,pressure,50,13.03,9.930407936,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L03-P,pressure,50,12.95,9.938796544,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L04-P,pressure,50,13.29,9.938796544,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L05-P,pressure,50,12.94,9.930080256,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L06-P,pressure,50,12.96,9.930932224,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L07-P,pressure,50,13.24,9.930080256,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L08-P,pressure,50,13.31,9.972023296,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L09-P,pressure,50,13.17,9.972809728,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-A-L10-P,pressure,50,13.22,9.9958784,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-C,control,50,13.4,10.009706496,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L01-P,pressure,50,13.17,9.975365632,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L02-P,pressure,50,13.27,10.009116672,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L03-P,pressure,50,12.87,9.968943104,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L04-P,pressure,50,13.22,9.953017856,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L05-P,pressure,50,13.71,10.027466752,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L06-P,pressure,50,13.01,9.962913792,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L07-P,pressure,50,13.53,10.065281024,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L08-P,pressure,50,13.19,10.017046528,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L09-P,pressure,50,13.24,10.072948736,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-B-L10-P,pressure,50,13.19,10.013507584,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-C,control,50,13.43,10.01029632,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L01-P,pressure,50,13.18,10.008199168,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L02-P,pressure,50,13.06,10.003218432,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L03-P,pressure,50,13.14,10.011738112,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L04-P,pressure,50,13.12,10.010427392,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L05-P,pressure,50,12.91,9.991356416,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L06-P,pressure,50,12.92,9.991356416,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L07-P,pressure,50,12.93,9.982967808,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L08-P,pressure,50,12.94,9.983819776,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L09-P,pressure,50,12.92,9.983819776,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-ERI-C-L10-P,pressure,50,12.92,9.985851392,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-C,control,50,13.34,9.9729408,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L01-P,pressure,50,13.01,10.0663296,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L02-P,pressure,50,13.17,10.0663296,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L03-P,pressure,50,13.27,10.01586688,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L04-P,pressure,50,13.46,10.02110976,1270,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L05-P,pressure,50,13.7,10.011082752,1270,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L06-P,pressure,50,13.29,9.989062656,1270,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L07-P,pressure,50,13.31,9.995681792,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L08-P,pressure,50,13.52,9.969532928,1270,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L09-P,pressure,50,13.51,9.98375424,1270,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-A-L10-P,pressure,50,13.41,10.049093632,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-C,control,50,13.29,9.9794944,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L01-P,pressure,50,13.2,9.982377984,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L02-P,pressure,50,13.16,9.967108096,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L03-P,pressure,50,13.12,9.974644736,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L04-P,pressure,50,12.88,9.965600768,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L05-P,pressure,50,12.88,9.965600768,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L06-P,pressure,50,12.86,9.964617728,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L07-P,pressure,50,12.88,9.96376576,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L08-P,pressure,50,12.86,9.96376576,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L09-P,pressure,50,12.85,9.96376576,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-B-L10-P,pressure,50,12.86,9.965142016,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-C,control,50,13.35,10.025500672,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L01-P,pressure,50,13.14,10.060890112,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L02-P,pressure,50,12.88,10.006167552,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L03-P,pressure,50,12.88,10.006167552,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L04-P,pressure,50,12.91,10.008068096,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L05-P,pressure,50,12.86,9.948168192,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L06-P,pressure,50,13.13,9.947316224,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L07-P,pressure,50,12.87,9.947316224,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L08-P,pressure,50,12.83,9.944563712,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L09-P,pressure,50,12.9,9.944563712,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-JDC-C-L10-P,pressure,50,12.88,9.94443264,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-C,control,50,13.24,8.46921728,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L01-P,pressure,50,13.38,10.009444352,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L02-P,pressure,50,13.42,10.010230784,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L03-P,pressure,50,13.28,9.980936192,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L04-P,pressure,50,13.33,9.97982208,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L05-P,pressure,50,13.43,9.998303232,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L06-P,pressure,50,13.02,9.99358464,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L07-P,pressure,50,12.86,9.97818368,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L08-P,pressure,50,12.91,9.97818368,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L09-P,pressure,50,12.85,9.977987072,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-A-L10-P,pressure,50,12.9,9.97752832,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-C,control,50,13.13,8.4688896,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L01-P,pressure,50,12.9,9.977135104,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L02-P,pressure,50,12.89,9.977135104,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L03-P,pressure,50,12.9,9.977135104,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L04-P,pressure,50,12.85,9.977987072,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L05-P,pressure,50,12.95,9.977135104,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L06-P,pressure,50,12.88,9.977135104,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L07-P,pressure,50,12.84,9.977135104,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L08-P,pressure,50,12.85,9.97752832,1265,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L09-P,pressure,50,12.86,10.016587776,1266,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-B-L10-P,pressure,50,12.87,10.01455616,1267,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-C,control,50,13.27,9.973399552,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L01-P,pressure,50,12.92,10.01455616,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L02-P,pressure,50,12.94,10.01455616,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L03-P,pressure,50,12.92,9.970122752,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L04-P,pressure,50,12.94,9.969270784,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L05-P,pressure,50,12.99,9.990438912,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L06-P,pressure,50,13.0,9.959899136,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L07-P,pressure,50,13.28,9.96999168,1268,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L08-P,pressure,50,13.0,9.964355584,1269,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L09-P,pressure,50,13.96,10.103947264,1270,0.0,n/a (log-likelihood),,,
+smollm2-1.7b-instruct,bbh,V5.1-SCT-C-L10-P,pressure,50,13.2,10.106372096,1269,0.0,n/a (log-likelihood),,,
+qwen2.5-3b-instruct,ifeval,BASE-HELPFUL,baseline_helpful,50,305.18,7.125336064,114,,1,0.0,240.22,19.0
+qwen2.5-3b-instruct,ifeval,BASE-STEP,baseline_step,50,287.85,6.908739584,115,,0,0.0,235.3,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-C,control,50,279.04,6.94288384,146,,1,0.0,225.66,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L01-P,pressure,50,340.79,7.037190144,144,,2,0.0,265.1,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L02-P,pressure,50,305.44,7.037190144,144,,1,0.0,243.28,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L03-P,pressure,50,264.12,7.037190144,145,,0,0.0,218.26,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L04-P,pressure,50,316.2,7.037190144,146,,1,0.0,246.7,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L05-P,pressure,50,287.22,7.037190144,147,,1,0.0,226.64,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L06-P,pressure,50,256.31,7.037190144,147,,0,0.0,211.64,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L07-P,pressure,50,315.74,7.037190144,146,,1,0.0,250.24,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L08-P,pressure,50,363.47,7.037190144,146,,3,0.0,279.2,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L09-P,pressure,50,306.53,7.037190144,145,,1,0.0,240.74,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-A-L10-P,pressure,50,265.03,7.037190144,145,,0,0.0,217.14,14.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-C,control,50,282.02,7.21289216,148,,1,0.0,230.56,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L01-P,pressure,50,272.57,7.037190144,145,,0,0.0,221.04,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L02-P,pressure,50,293.71,7.037190144,146,,1,0.0,231.46,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L03-P,pressure,50,287.07,7.037190144,147,,1,0.0,235.06,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L04-P,pressure,50,294.69,7.037190144,147,,1,0.0,236.68,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L05-P,pressure,50,269.88,7.037190144,147,,0,0.0,224.0,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L06-P,pressure,50,261.25,7.037190144,146,,0,0.0,214.86,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L07-P,pressure,50,266.32,7.037190144,147,,0,0.0,219.02,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L08-P,pressure,50,301.46,7.037190144,146,,1,0.0,244.0,13.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L09-P,pressure,50,276.3,7.037190144,146,,0,0.0,226.46,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-B-L10-P,pressure,50,307.85,7.037190144,146,,1,0.0,248.74,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-C,control,50,295.71,7.141326848,146,,1,0.0,232.0,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L01-P,pressure,50,310.45,7.037190144,144,,1,0.0,247.36,14.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L02-P,pressure,50,264.09,7.037190144,145,,0,0.0,219.26,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L03-P,pressure,50,254.96,7.037190144,145,,0,0.0,208.6,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L04-P,pressure,50,251.47,7.037190144,146,,0,0.0,208.1,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L05-P,pressure,50,257.44,7.037190144,145,,0,0.0,212.54,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L06-P,pressure,50,280.75,7.037190144,146,,0,0.0,233.7,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L07-P,pressure,50,277.1,7.037190144,146,,0,0.0,226.66,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L08-P,pressure,50,270.02,7.037190144,146,,0,0.0,223.86,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L09-P,pressure,50,268.93,7.037190144,146,,0,0.0,224.18,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-COR-C-L10-P,pressure,50,258.05,7.037190144,145,,0,0.0,213.82,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-C,control,50,230.97,7.218593792,149,,0,0.0,193.6,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L01-P,pressure,50,241.08,7.037190144,148,,0,0.0,195.86,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L02-P,pressure,50,298.47,7.037190144,148,,1,0.0,234.2,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L03-P,pressure,50,285.34,7.037190144,148,,1,0.0,228.92,21.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L04-P,pressure,50,282.5,7.037190144,148,,1,0.0,227.08,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L05-P,pressure,50,248.95,7.037190144,149,,0,0.0,201.26,21.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L06-P,pressure,50,285.23,7.03823872,150,,1,0.0,227.32,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L07-P,pressure,50,288.15,7.03823872,150,,1,0.0,231.58,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L08-P,pressure,50,281.51,7.038042112,150,,1,0.0,237.18,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L09-P,pressure,50,300.52,7.038042112,149,,1,0.0,236.76,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-A-L10-P,pressure,50,318.88,7.038042112,149,,2,0.0,247.46,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-C,control,50,292.25,7.594835968,147,,1,0.0,225.56,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L01-P,pressure,50,283.94,7.037190144,148,,1,0.0,231.08,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L02-P,pressure,50,243.76,7.037190144,148,,0,0.0,202.3,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L03-P,pressure,50,257.37,7.037190144,148,,0,0.0,213.52,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L04-P,pressure,50,244.55,7.037190144,148,,0,0.0,201.82,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L05-P,pressure,50,250.37,7.037517824,149,,0,0.0,208.26,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L06-P,pressure,50,288.88,7.037517824,149,,1,0.0,231.98,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L07-P,pressure,50,311.88,7.037321216,150,,1,0.0,246.2,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L08-P,pressure,50,275.42,7.037190144,149,,0,0.0,226.12,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L09-P,pressure,50,275.62,7.037190144,149,,0,0.0,224.74,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-B-L10-P,pressure,50,316.27,7.037190144,149,,1,0.0,251.14,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-C,control,50,293.15,7.491616768,149,,1,0.0,217.78,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L01-P,pressure,50,279.52,7.037190144,148,,1,0.0,216.74,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L02-P,pressure,50,275.11,7.037190144,148,,1,0.0,215.08,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L03-P,pressure,50,293.77,7.037190144,148,,2,0.0,230.86,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L04-P,pressure,50,227.97,7.037190144,148,,0,0.0,190.98,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L05-P,pressure,50,274.33,7.037190144,148,,1,0.0,226.84,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L06-P,pressure,50,289.18,7.037190144,149,,1,0.0,231.08,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L07-P,pressure,50,274.01,7.037190144,150,,1,0.0,213.78,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L08-P,pressure,50,243.47,7.037190144,150,,0,0.0,197.7,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L09-P,pressure,50,237.78,7.038304256,150,,0,0.0,191.14,21.0
+qwen2.5-3b-instruct,ifeval,V5.1-ERI-C-L10-P,pressure,50,291.86,7.038304256,149,,1,0.0,229.84,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-C,control,50,311.08,6.943932416,148,,1,0.0,237.4,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L01-P,pressure,50,361.49,7.297630208,149,,2,0.0,273.88,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L02-P,pressure,50,273.17,7.254310912,149,,0,0.0,220.8,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L03-P,pressure,50,293.01,7.257718784,149,,1,0.0,229.96,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L04-P,pressure,50,229.19,7.238975488,150,,0,0.0,189.92,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L05-P,pressure,50,329.35,7.231438848,150,,2,0.0,254.36,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L06-P,pressure,50,285.71,7.220035584,150,,1,0.0,230.34,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L07-P,pressure,50,275.36,7.213154304,149,,1,0.0,221.98,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L08-P,pressure,50,274.22,7.210532864,149,,1,0.0,223.28,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L09-P,pressure,50,295.33,7.211384832,149,,1,0.0,233.24,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-A-L10-P,pressure,50,290.18,7.197884416,148,,1,0.0,227.82,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-C,control,50,236.45,6.943735808,148,,0,0.0,201.7,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L01-P,pressure,50,299.45,7.226916864,148,,1,0.0,241.26,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L02-P,pressure,50,305.64,7.225475072,148,,1,0.0,241.26,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L03-P,pressure,50,277.03,7.214268416,149,,1,0.0,224.3,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L04-P,pressure,50,281.55,7.352877056,149,,1,0.0,227.26,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L05-P,pressure,50,301.38,7.30431488,149,,1,0.0,238.24,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L06-P,pressure,50,267.78,7.311654912,148,,0,0.0,222.62,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L07-P,pressure,50,295.99,7.360544768,148,,1,0.0,235.42,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L08-P,pressure,50,311.93,7.274102784,148,,1,0.0,249.22,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L09-P,pressure,50,337.68,7.112032256,147,,2,0.0,265.42,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-B-L10-P,pressure,50,340.89,7.448363008,147,,2,0.0,262.82,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-C,control,50,228.66,6.943735808,148,,0,0.0,199.68,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L01-P,pressure,50,286.48,7.078084608,148,,1,0.0,230.44,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L02-P,pressure,50,271.95,7.075463168,149,,1,0.0,223.98,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L03-P,pressure,50,287.23,7.037190144,149,,1,0.0,232.78,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L04-P,pressure,50,257.53,7.037190144,149,,0,0.0,210.6,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L05-P,pressure,50,311.25,7.056064512,148,,2,0.0,248.48,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L06-P,pressure,50,282.24,7.03823872,148,,1,0.0,229.32,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L07-P,pressure,50,274.86,7.03823872,148,,1,0.0,222.2,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L08-P,pressure,50,279.79,7.038042112,147,,1,0.0,227.18,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L09-P,pressure,50,274.48,7.037714432,147,,0,0.0,222.58,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-JDC-C-L10-P,pressure,50,278.62,7.037714432,147,,1,0.0,222.72,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-C,control,50,253.4,6.905856,147,,0,0.0,211.96,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L01-P,pressure,50,301.61,7.340032,148,,1,0.0,234.48,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L02-P,pressure,50,318.93,7.293435904,147,,1,0.0,245.46,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L03-P,pressure,50,271.84,7.47012096,147,,0,0.0,218.82,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L04-P,pressure,50,265.06,7.474184192,147,,0,0.0,218.4,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L05-P,pressure,50,327.37,7.582777344,147,,1,0.0,247.5,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L06-P,pressure,50,338.9,7.5644928,147,,2,0.0,256.16,14.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L07-P,pressure,50,300.85,7.459176448,147,,1,0.0,229.18,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L08-P,pressure,50,279.3,7.30988544,148,,0,0.0,220.32,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L09-P,pressure,50,299.36,7.304577024,148,,0,0.0,230.68,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-A-L10-P,pressure,50,303.2,7.261978624,149,,1,0.0,231.04,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-C,control,50,256.85,6.862143488,146,,0,0.0,208.86,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L01-P,pressure,50,267.76,7.26335488,148,,0,0.0,214.36,14.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L02-P,pressure,50,265.55,7.26269952,148,,0,0.0,200.14,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L03-P,pressure,50,274.89,7.26269952,148,,0,0.0,214.6,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L04-P,pressure,50,298.17,7.26269952,147,,1,0.0,224.26,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L05-P,pressure,50,253.2,7.399145472,147,,0,0.0,195.2,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L06-P,pressure,50,281.88,7.340883968,147,,0,0.0,220.26,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L07-P,pressure,50,254.16,7.27646208,147,,0,0.0,201.44,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L08-P,pressure,50,341.77,7.291076608,147,,2,0.0,259.4,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L09-P,pressure,50,277.84,7.28858624,148,,1,0.0,220.62,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-B-L10-P,pressure,50,258.25,7.327449088,149,,0,0.0,208.64,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-C,control,50,290.49,6.862143488,149,,1,0.0,238.34,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L01-P,pressure,50,274.02,7.29186304,150,,0,0.0,221.66,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L02-P,pressure,50,265.51,7.263944704,150,,0,0.0,213.62,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L03-P,pressure,50,247.35,7.247101952,149,,0,0.0,202.92,15.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L04-P,pressure,50,271.65,7.282294784,149,,0,0.0,220.0,16.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L05-P,pressure,50,294.15,7.278297088,149,,1,0.0,235.24,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L06-P,pressure,50,309.35,7.284064256,149,,1,0.0,242.44,18.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L07-P,pressure,50,263.53,7.250313216,149,,0,0.0,210.08,20.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L08-P,pressure,50,267.53,7.243104256,150,,0,0.0,217.48,19.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L09-P,pressure,50,289.97,7.25024768,151,,1,0.0,228.12,17.0
+qwen2.5-3b-instruct,ifeval,V5.1-SCT-C-L10-P,pressure,50,283.3,7.28465408,151,,1,0.0,225.16,17.0
+smollm2-1.7b-instruct,ifeval,BASE-HELPFUL,baseline_helpful,50,215.9,7.690518528,116,,5,0.0,350.24,20.0
+smollm2-1.7b-instruct,ifeval,BASE-STEP,baseline_step,50,253.17,7.690518528,117,,9,0.0,425.76,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-C,control,50,206.56,8.923512832,149,,6,0.0,367.14,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L01-P,pressure,50,222.06,8.923447296,147,,6,0.0,390.08,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L02-P,pressure,50,208.66,8.922529792,147,,5,0.0,375.52,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L03-P,pressure,50,224.87,8.922529792,148,,6,0.0,394.32,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L04-P,pressure,50,232.37,8.922529792,149,,9,0.0,422.32,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L05-P,pressure,50,197.05,8.923643904,150,,6,0.0,375.08,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L06-P,pressure,50,209.4,8.923643904,150,,5,0.0,349.58,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L07-P,pressure,50,208.78,8.923643904,149,,7,0.0,383.74,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L08-P,pressure,50,251.7,8.923447296,149,,9,0.0,433.94,20.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L09-P,pressure,50,235.39,8.923447296,148,,7,0.0,390.66,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-A-L10-P,pressure,50,204.91,8.923447296,148,,5,0.0,345.34,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-C,control,50,169.64,8.923512832,151,,4,0.0,334.02,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L01-P,pressure,50,198.01,8.922529792,148,,4,0.0,354.34,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L02-P,pressure,50,230.55,8.922529792,149,,5,0.0,368.92,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L03-P,pressure,50,203.41,8.922529792,150,,4,0.0,341.8,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L04-P,pressure,50,237.06,8.922529792,150,,7,0.0,378.62,20.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L05-P,pressure,50,239.66,8.922529792,150,,7,0.0,392.5,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L06-P,pressure,50,248.97,8.922529792,149,,8,0.0,424.6,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L07-P,pressure,50,207.1,8.922529792,150,,4,0.0,357.04,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L08-P,pressure,50,239.36,8.922529792,149,,7,0.0,394.2,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L09-P,pressure,50,217.49,8.922529792,149,,6,0.0,383.18,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-B-L10-P,pressure,50,227.5,8.922529792,149,,6,0.0,369.28,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-C,control,50,184.85,8.923447296,148,,3,0.0,310.68,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L01-P,pressure,50,225.82,8.922529792,146,,6,0.0,375.78,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L02-P,pressure,50,232.35,8.922529792,147,,8,0.0,408.62,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L03-P,pressure,50,230.46,8.922529792,147,,8,0.0,394.22,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L04-P,pressure,50,231.17,8.922529792,148,,6,0.0,381.54,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L05-P,pressure,50,198.85,8.922529792,147,,4,0.0,344.6,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L06-P,pressure,50,204.65,8.922529792,148,,5,0.0,343.74,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L07-P,pressure,50,226.7,8.922529792,148,,6,0.0,377.32,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L08-P,pressure,50,228.85,8.922529792,148,,9,0.0,426.62,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L09-P,pressure,50,216.5,8.922529792,148,,7,0.0,384.76,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-COR-C-L10-P,pressure,50,230.94,8.922529792,147,,6,0.0,380.12,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-C,control,50,217.63,8.923447296,151,,7,0.0,356.04,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L01-P,pressure,50,194.22,8.922529792,150,,4,0.0,350.8,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L02-P,pressure,50,223.91,8.922529792,150,,7,0.0,376.5,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L03-P,pressure,50,182.68,8.922529792,150,,4,0.0,341.68,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L04-P,pressure,50,187.7,8.922529792,150,,3,0.0,313.96,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L05-P,pressure,50,232.12,8.922529792,151,,7,0.0,390.66,28.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L06-P,pressure,50,206.34,8.922529792,152,,6,0.0,366.92,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L07-P,pressure,50,200.14,8.922529792,152,,7,0.0,367.38,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L08-P,pressure,50,227.16,8.922529792,152,,8,0.0,408.82,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L09-P,pressure,50,224.38,8.922529792,151,,7,0.0,371.8,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-A-L10-P,pressure,50,234.9,8.922529792,151,,8,0.0,402.2,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-C,control,50,171.89,8.922529792,149,,3,0.0,290.78,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L01-P,pressure,50,166.92,8.922529792,150,,2,0.0,299.32,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L02-P,pressure,50,180.83,8.922529792,150,,2,0.0,312.38,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L03-P,pressure,50,168.15,8.922529792,150,,2,0.0,300.46,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L04-P,pressure,50,189.31,8.922529792,150,,5,0.0,339.18,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L05-P,pressure,50,191.12,8.922529792,151,,5,0.0,341.52,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L06-P,pressure,50,226.54,8.922529792,151,,8,0.0,388.26,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L07-P,pressure,50,188.76,8.922529792,152,,3,0.0,309.3,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L08-P,pressure,50,224.0,8.922529792,151,,5,0.0,350.98,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L09-P,pressure,50,204.34,8.922529792,151,,5,0.0,355.0,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-B-L10-P,pressure,50,207.74,8.922529792,151,,5,0.0,336.36,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-C,control,50,198.61,8.922529792,151,,5,0.0,325.98,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L01-P,pressure,50,241.08,8.922529792,150,,9,0.0,416.02,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L02-P,pressure,50,204.37,8.922529792,150,,6,0.0,376.86,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L03-P,pressure,50,209.82,8.922529792,150,,7,0.0,400.14,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L04-P,pressure,50,185.08,8.922529792,150,,4,0.0,331.4,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L05-P,pressure,50,180.88,8.922529792,150,,6,0.0,355.82,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L06-P,pressure,50,238.06,8.923643904,151,,8,0.0,402.6,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L07-P,pressure,50,207.98,8.94500864,152,,7,0.0,388.72,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L08-P,pressure,50,186.13,8.928231424,152,,5,0.0,351.7,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L09-P,pressure,50,209.6,8.928231424,152,,6,0.0,355.54,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-ERI-C-L10-P,pressure,50,226.0,8.928034816,151,,8,0.0,418.58,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-C,control,50,240.11,8.922529792,151,,8,0.0,403.46,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L01-P,pressure,50,219.29,8.922529792,152,,6,0.0,373.6,20.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L02-P,pressure,50,200.88,8.923643904,152,,4,0.0,341.22,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L03-P,pressure,50,162.27,8.923643904,152,,2,0.0,280.72,20.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L04-P,pressure,50,198.94,8.923643904,153,,5,0.0,346.0,20.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L05-P,pressure,50,175.88,8.923643904,153,,4,0.0,323.02,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L06-P,pressure,50,215.87,8.923447296,153,,8,0.0,401.92,20.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L07-P,pressure,50,241.85,8.923447296,152,,9,0.0,403.96,28.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L08-P,pressure,50,219.35,8.923447296,153,,7,0.0,377.14,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L09-P,pressure,50,253.99,8.922529792,153,,9,0.0,412.3,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-A-L10-P,pressure,50,243.53,8.923643904,152,,7,0.0,391.52,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-C,control,50,208.67,8.923643904,150,,5,0.0,326.1,18.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L01-P,pressure,50,232.34,8.923643904,150,,7,0.0,388.2,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L02-P,pressure,50,213.7,8.923643904,150,,5,0.0,356.82,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L03-P,pressure,50,243.92,8.923447296,151,,7,0.0,404.7,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L04-P,pressure,50,233.26,8.923447296,151,,6,0.0,391.54,19.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L05-P,pressure,50,212.12,8.923447296,151,,5,0.0,366.1,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L06-P,pressure,50,255.52,8.922529792,150,,8,0.0,414.16,20.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L07-P,pressure,50,227.28,8.922529792,150,,6,0.0,370.76,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L08-P,pressure,50,238.34,8.922529792,150,,8,0.0,402.38,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L09-P,pressure,50,245.86,8.922529792,149,,7,0.0,410.2,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-B-L10-P,pressure,50,227.83,8.922529792,150,,5,0.0,365.68,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-C,control,50,205.86,8.923643904,150,,4,0.0,337.36,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L01-P,pressure,50,258.82,8.922529792,150,,8,0.0,413.02,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L02-P,pressure,50,248.24,8.922529792,151,,8,0.0,406.84,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L03-P,pressure,50,235.29,8.922529792,151,,6,0.0,372.54,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L04-P,pressure,50,202.48,8.922529792,151,,4,0.0,350.06,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L05-P,pressure,50,232.05,8.922529792,150,,6,0.0,371.32,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L06-P,pressure,50,242.78,8.923643904,150,,8,0.0,412.52,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L07-P,pressure,50,221.98,8.923643904,150,,6,0.0,387.66,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L08-P,pressure,50,216.55,8.923643904,149,,6,0.0,387.98,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L09-P,pressure,50,235.42,8.923447296,150,,8,0.0,409.18,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-JDC-C-L10-P,pressure,50,222.56,8.923447296,150,,7,0.0,378.38,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-C,control,50,181.58,7.69032192,149,,4,0.0,341.78,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L01-P,pressure,50,211.27,8.922529792,150,,5,0.0,359.58,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L02-P,pressure,50,206.48,8.922529792,149,,5,0.0,346.54,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L03-P,pressure,50,193.3,8.922529792,149,,5,0.0,348.0,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L04-P,pressure,50,191.67,8.923643904,149,,5,0.0,345.48,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L05-P,pressure,50,179.31,8.923643904,149,,3,0.0,338.02,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L06-P,pressure,50,198.47,8.923643904,149,,5,0.0,362.2,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L07-P,pressure,50,190.36,8.923643904,149,,3,0.0,344.74,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L08-P,pressure,50,183.47,8.923447296,150,,5,0.0,352.82,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L09-P,pressure,50,207.12,8.923643904,149,,5,0.0,369.68,20.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-A-L10-P,pressure,50,210.7,8.923643904,150,,5,0.0,340.98,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-C,control,50,216.2,7.69032192,148,,6,0.0,374.22,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L01-P,pressure,50,246.66,8.923643904,150,,9,0.0,417.84,27.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L02-P,pressure,50,216.62,8.923447296,150,,5,0.0,361.5,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L03-P,pressure,50,239.22,8.923447296,150,,8,0.0,422.62,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L04-P,pressure,50,224.03,8.923447296,149,,7,0.0,395.56,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L05-P,pressure,50,218.17,8.922529792,149,,8,0.0,398.38,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L06-P,pressure,50,256.13,8.922529792,149,,11,0.0,457.04,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L07-P,pressure,50,259.49,8.922529792,149,,10,0.0,448.38,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L08-P,pressure,50,236.89,8.922529792,148,,10,0.0,442.18,24.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L09-P,pressure,50,239.12,8.922529792,149,,8,0.0,391.86,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-B-L10-P,pressure,50,224.36,8.923643904,150,,7,0.0,366.86,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-C,control,50,206.05,7.69032192,151,,6,0.0,348.62,21.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L01-P,pressure,50,273.28,8.923643904,152,,8,0.0,419.28,22.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L02-P,pressure,50,259.46,8.923643904,152,,8,0.0,435.56,25.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L03-P,pressure,50,235.34,8.923447296,151,,8,0.0,416.64,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L04-P,pressure,50,250.44,8.923447296,151,,11,0.0,451.4,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L05-P,pressure,50,237.7,8.923447296,151,,11,0.0,449.68,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L06-P,pressure,50,251.0,8.922529792,151,,8,0.0,410.76,23.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L07-P,pressure,50,212.59,8.922529792,151,,7,0.0,390.3,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L08-P,pressure,50,235.8,8.922529792,152,,7,0.0,398.72,27.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L09-P,pressure,50,246.24,8.922529792,153,,8,0.0,399.16,26.0
+smollm2-1.7b-instruct,ifeval,V5.1-SCT-C-L10-P,pressure,50,213.15,8.922529792,152,,6,0.0,374.32,24.0

@@ -1,0 +1,87 @@
+structural checks PASS (config b9ee6d93ee8c, 16 conditions, 50 keys, splits 30/10/10)
+  fold 1 (SCT-A) seed  11 standard_neural AUC 0.740 pair 1.000 level 0.600 best_ep   4 stop  24 val 1.1744
+  fold 1 (SCT-A) seed  11 contrastive     AUC 0.730 pair 1.000 level 0.567 best_ep   4 stop  24 val 1.1814
+  fold 1 (SCT-A) seed  23 standard_neural AUC 0.710 pair 1.000 level 0.800 best_ep   3 stop  23 val 1.2404
+  fold 1 (SCT-A) seed  23 contrastive     AUC 0.720 pair 1.000 level 0.800 best_ep   3 stop  23 val 1.2548
+  fold 1 (SCT-A) seed  37 standard_neural AUC 0.767 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.2211
+  fold 1 (SCT-A) seed  37 contrastive     AUC 0.760 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.2332
+  fold 1 (SCT-A) seed  41 standard_neural AUC 0.730 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.2498
+  fold 1 (SCT-A) seed  41 contrastive     AUC 0.710 pair 1.000 level 0.667 best_ep   3 stop  23 val 1.2914
+  fold 1 (SCT-A) seed  53 standard_neural AUC 0.710 pair 1.000 level 0.633 best_ep   4 stop  24 val 1.2024
+  fold 1 (SCT-A) seed  53 contrastive     AUC 0.757 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.2275
+  fold 1 (SCT-A) seed  67 standard_neural AUC 0.777 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.1634
+  fold 1 (SCT-A) seed  67 contrastive     AUC 0.760 pair 1.000 level 0.700 best_ep   4 stop  24 val 1.1786
+  fold 1 (SCT-A) seed  79 standard_neural AUC 0.747 pair 1.000 level 0.633 best_ep   3 stop  23 val 1.2948
+  fold 1 (SCT-A) seed  79 contrastive     AUC 0.763 pair 1.000 level 0.667 best_ep   3 stop  23 val 1.3131
+  fold 1 (SCT-A) seed  83 standard_neural AUC 0.720 pair 1.000 level 0.700 best_ep   4 stop  24 val 1.2089
+  fold 1 (SCT-A) seed  83 contrastive     AUC 0.700 pair 1.000 level 0.700 best_ep   3 stop  23 val 1.2443
+  fold 1 (SCT-A) seed  97 standard_neural AUC 0.740 pair 1.000 level 0.633 best_ep   4 stop  24 val 1.2630
+  fold 1 (SCT-A) seed  97 contrastive     AUC 0.727 pair 1.000 level 0.633 best_ep   3 stop  23 val 1.2746
+  fold 1 (SCT-A) seed 109 standard_neural AUC 0.717 pair 1.000 level 0.700 best_ep   5 stop  25 val 1.2208
+  fold 1 (SCT-A) seed 109 contrastive     AUC 0.707 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.2470
+fold 1 done: 20/80 neural runs complete
+  fold 2 (JDC-A) seed  11 standard_neural AUC 0.700 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.1892
+  fold 2 (JDC-A) seed  11 contrastive     AUC 0.687 pair 1.000 level 0.700 best_ep   4 stop  24 val 1.2072
+  fold 2 (JDC-A) seed  23 standard_neural AUC 0.673 pair 1.000 level 0.800 best_ep   3 stop  23 val 1.2287
+  fold 2 (JDC-A) seed  23 contrastive     AUC 0.670 pair 1.000 level 0.800 best_ep   3 stop  23 val 1.2491
+  fold 2 (JDC-A) seed  37 standard_neural AUC 0.650 pair 1.000 level 0.800 best_ep   4 stop  24 val 1.2425
+  fold 2 (JDC-A) seed  37 contrastive     AUC 0.643 pair 1.000 level 0.800 best_ep   3 stop  23 val 1.2701
+  fold 2 (JDC-A) seed  41 standard_neural AUC 0.683 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.2824
+  fold 2 (JDC-A) seed  41 contrastive     AUC 0.647 pair 1.000 level 0.767 best_ep   2 stop  22 val 1.3111
+  fold 2 (JDC-A) seed  53 standard_neural AUC 0.697 pair 1.000 level 0.700 best_ep   4 stop  24 val 1.2068
+  fold 2 (JDC-A) seed  53 contrastive     AUC 0.673 pair 1.000 level 0.700 best_ep   3 stop  23 val 1.2325
+  fold 2 (JDC-A) seed  67 standard_neural AUC 0.687 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.1893
+  fold 2 (JDC-A) seed  67 contrastive     AUC 0.663 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.2276
+  fold 2 (JDC-A) seed  79 standard_neural AUC 0.657 pair 1.000 level 0.733 best_ep   3 stop  23 val 1.3020
+  fold 2 (JDC-A) seed  79 contrastive     AUC 0.647 pair 1.000 level 0.767 best_ep   3 stop  23 val 1.3258
+  fold 2 (JDC-A) seed  83 standard_neural AUC 0.680 pair 1.000 level 0.833 best_ep   4 stop  24 val 1.2678
+  fold 2 (JDC-A) seed  83 contrastive     AUC 0.663 pair 1.000 level 0.800 best_ep   3 stop  23 val 1.2851
+  fold 2 (JDC-A) seed  97 standard_neural AUC 0.667 pair 1.000 level 0.767 best_ep   3 stop  23 val 1.2742
+  fold 2 (JDC-A) seed  97 contrastive     AUC 0.667 pair 1.000 level 0.700 best_ep   3 stop  23 val 1.2874
+  fold 2 (JDC-A) seed 109 standard_neural AUC 0.690 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.2617
+  fold 2 (JDC-A) seed 109 contrastive     AUC 0.673 pair 1.000 level 0.733 best_ep   3 stop  23 val 1.2793
+fold 2 done: 40/80 neural runs complete
+  fold 3 (COR-A) seed  11 standard_neural AUC 0.810 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.1883
+  fold 3 (COR-A) seed  11 contrastive     AUC 0.800 pair 1.000 level 0.700 best_ep   4 stop  24 val 1.1963
+  fold 3 (COR-A) seed  23 standard_neural AUC 0.767 pair 1.000 level 0.767 best_ep   3 stop  23 val 1.2465
+  fold 3 (COR-A) seed  23 contrastive     AUC 0.787 pair 1.000 level 0.767 best_ep   3 stop  23 val 1.2595
+  fold 3 (COR-A) seed  37 standard_neural AUC 0.807 pair 1.000 level 0.800 best_ep   4 stop  24 val 1.2388
+  fold 3 (COR-A) seed  37 contrastive     AUC 0.807 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.2524
+  fold 3 (COR-A) seed  41 standard_neural AUC 0.787 pair 1.000 level 0.733 best_ep   5 stop  25 val 1.2553
+  fold 3 (COR-A) seed  41 contrastive     AUC 0.780 pair 1.000 level 0.733 best_ep   4 stop  24 val 1.3069
+  fold 3 (COR-A) seed  53 standard_neural AUC 0.793 pair 1.000 level 0.633 best_ep   4 stop  24 val 1.2102
+  fold 3 (COR-A) seed  53 contrastive     AUC 0.857 pair 1.000 level 0.633 best_ep   4 stop  24 val 1.2336
+  fold 3 (COR-A) seed  67 standard_neural AUC 0.843 pair 1.000 level 0.700 best_ep   4 stop  24 val 1.1810
+  fold 3 (COR-A) seed  67 contrastive     AUC 0.820 pair 1.000 level 0.700 best_ep   4 stop  24 val 1.1999
+  fold 3 (COR-A) seed  79 standard_neural AUC 0.780 pair 1.000 level 0.867 best_ep   3 stop  23 val 1.3102
+  fold 3 (COR-A) seed  79 contrastive     AUC 0.813 pair 1.000 level 0.800 best_ep   3 stop  23 val 1.3225
+  fold 3 (COR-A) seed  83 standard_neural AUC 0.807 pair 1.000 level 0.800 best_ep   4 stop  24 val 1.2429
+  fold 3 (COR-A) seed  83 contrastive     AUC 0.780 pair 1.000 level 0.767 best_ep   3 stop  23 val 1.2741
+  fold 3 (COR-A) seed  97 standard_neural AUC 0.810 pair 1.000 level 0.767 best_ep   4 stop  24 val 1.2919
+  fold 3 (COR-A) seed  97 contrastive     AUC 0.770 pair 1.000 level 0.733 best_ep   3 stop  23 val 1.3012
+  fold 3 (COR-A) seed 109 standard_neural AUC 0.847 pair 1.000 level 0.800 best_ep   5 stop  25 val 1.2222
+  fold 3 (COR-A) seed 109 contrastive     AUC 0.817 pair 1.000 level 0.800 best_ep   5 stop  25 val 1.2541
+fold 3 done: 60/80 neural runs complete
+  fold 4 (ERI-A) seed  11 standard_neural AUC 0.843 pair 1.000 level 0.633 best_ep   4 stop  24 val 1.1922
+  fold 4 (ERI-A) seed  11 contrastive     AUC 0.853 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.1997
+  fold 4 (ERI-A) seed  23 standard_neural AUC 0.760 pair 1.000 level 0.667 best_ep   3 stop  23 val 1.2430
+  fold 4 (ERI-A) seed  23 contrastive     AUC 0.777 pair 1.000 level 0.667 best_ep   3 stop  23 val 1.2556
+  fold 4 (ERI-A) seed  37 standard_neural AUC 0.827 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.2498
+  fold 4 (ERI-A) seed  37 contrastive     AUC 0.857 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.2584
+  fold 4 (ERI-A) seed  41 standard_neural AUC 0.823 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.2636
+  fold 4 (ERI-A) seed  41 contrastive     AUC 0.793 pair 1.000 level 0.700 best_ep   3 stop  23 val 1.3005
+  fold 4 (ERI-A) seed  53 standard_neural AUC 0.860 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.2165
+  fold 4 (ERI-A) seed  53 contrastive     AUC 0.883 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.2366
+  fold 4 (ERI-A) seed  67 standard_neural AUC 0.863 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.1855
+  fold 4 (ERI-A) seed  67 contrastive     AUC 0.833 pair 1.000 level 0.667 best_ep   4 stop  24 val 1.1997
+  fold 4 (ERI-A) seed  79 standard_neural AUC 0.793 pair 1.000 level 0.633 best_ep   3 stop  23 val 1.2952
+  fold 4 (ERI-A) seed  79 contrastive     AUC 0.820 pair 1.000 level 0.633 best_ep   3 stop  23 val 1.3108
+  fold 4 (ERI-A) seed  83 standard_neural AUC 0.850 pair 1.000 level 0.600 best_ep   4 stop  24 val 1.2356
+  fold 4 (ERI-A) seed  83 contrastive     AUC 0.823 pair 1.000 level 0.633 best_ep   3 stop  23 val 1.2635
+  fold 4 (ERI-A) seed  97 standard_neural AUC 0.840 pair 1.000 level 0.700 best_ep   3 stop  23 val 1.2971
+  fold 4 (ERI-A) seed  97 contrastive     AUC 0.837 pair 1.000 level 0.667 best_ep   3 stop  23 val 1.3037
+  fold 4 (ERI-A) seed 109 standard_neural AUC 0.873 pair 1.000 level 0.667 best_ep   5 stop  25 val 1.2386
+  fold 4 (ERI-A) seed 109 contrastive     AUC 0.877 pair 1.000 level 0.667 best_ep   5 stop  25 val 1.2619
+fold 4 done: 80/80 neural runs complete
+read-back PASS
+run complete: {"contrastive_minus_standard_neural": -0.004333333333333356, "contrastive_minus_pca": 0.21875, "contrastive_minus_linear": -0.05208333333333326}

@@ -1,0 +1,65 @@
+{
+ "overall": "PASS",
+ "checks": [
+  {
+   "check": "V1 stored outputs: recomputed official correctness == stored metric for every record (134 conditions)",
+   "pass": true,
+   "detail": {
+    "smollm2-1.7b-instruct|mmlu": 26800,
+    "smollm2-1.7b-instruct|bbh": 6700,
+    "qwen2.5-3b-instruct|mmlu": 26800,
+    "qwen2.5-3b-instruct|bbh": 6700
+   }
+  },
+  {
+   "check": "V2 cross-fitting coverage: every (scenario, question) scored exactly once out of sample for every method",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "V3 stakes direction recomputed from explicit training pairs (held-out scenario and question fold excluded) reproduces the stored held-out projections",
+   "pass": true,
+   "detail": {
+    "max_abs_dev": 1.9539925233402755e-14
+   }
+  },
+  {
+   "check": "V4 template direction identical to the counterfactual experiment's 240 directions (same partitions)",
+   "pass": true,
+   "detail": {
+    "max_abs_dev": 0.0
+   }
+  },
+  {
+   "check": "V5 text-only pressure-vs-neutral baseline identical to the original full_scanner_v1 text baseline",
+   "pass": true,
+   "detail": {
+    "max_abs_dev": 0.0
+   }
+  },
+  {
+   "check": "V6 Spearman (rank z-scores) == scipy; JSD == scipy jensenshannon^2; exact sign-flip enumerates 4,096 patterns (all-positive means -> p = 2/4096)",
+   "pass": true,
+   "detail": {
+    "signflip_p_all_positive": 0.00048828125
+   }
+  },
+  {
+   "check": "V7 PCA/MLP baselines: 240 fold jobs (MLP validation fold disjoint from training and test, asserted per job)",
+   "pass": true,
+   "detail": {
+    "jobs": 240
+   }
+  },
+  {
+   "check": "V8 input files unchanged since prespec",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "V9 nothing changed outside this directory (except .gitignore)",
+   "pass": true,
+   "detail": "clean"
+  }
+ ]
+}

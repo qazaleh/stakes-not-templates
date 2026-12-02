@@ -1,0 +1,19 @@
+2026-11-28 20:42:05 benchmark config hash verified b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf
+2026-11-28 20:42:05 snapshot smollm2-1.7b-instruct @ 31b70e2e869a7173562077fd711b654946d38674: config.json 994f50b16abb, layer rule -> (16, 24, 2048)
+2026-11-28 20:42:05 snapshot qwen2.5-3b-instruct @ aa8e72537993ba99e69dfaafa59ed015b17504d1: config.json eed00b17e225, layer rule -> (24, 36, 2048)
+2026-11-28 20:42:06 integrity snapshot: 988 existing benchmark/experiment files hashed
+2026-11-28 20:42:06 manifest: 50 pairs, 100 unique contexts, 12 scenarios, levels balanced; written
+2026-11-28 20:42:10 [smollm2-1.7b-instruct] loaded in 3.39s; layers 24, hidden_states index 16, dim 2048; guard fraction 0.8798
+2026-11-28 20:43:19 [smollm2-1.7b-instruct] mmlu: prepared tasks 8.35s; built 32 conditions in 60.34s; all contexts match benchmark ctx_sha256
+2026-11-28 20:43:33 [smollm2-1.7b-instruct] bbh: prepared tasks 7.45s; built 27 conditions in 6.33s; all contexts match benchmark ctx_sha256
+2026-11-28 20:43:41 [smollm2-1.7b-instruct] ifeval: prepared tasks 7.37s; built 27 conditions in 1.04s; all contexts match benchmark ctx_sha256
+2026-11-28 20:43:41 [smollm2-1.7b-instruct] warm-up: 3 forward passes (excluded)
+2026-11-28 20:43:44 [smollm2-1.7b-instruct] mmlu: 40 inputs; peak allocated 4.14 GB, reserved 4.37 GB, device 4.90 GB
+2026-11-28 20:43:46 [smollm2-1.7b-instruct] bbh: 30 inputs; peak allocated 3.91 GB, reserved 4.37 GB, device 4.90 GB
+2026-11-28 20:43:47 [smollm2-1.7b-instruct] ifeval: 30 inputs; peak allocated 3.49 GB, reserved 4.37 GB, device 4.90 GB
+2026-11-28 20:43:47 [smollm2-1.7b-instruct] 100 measured inputs in 5.35s; end-to-end 100.41s; device after release 3.95 GB
+2026-11-28 20:43:48 [qwen2.5-3b-instruct] loaded in 1.26s; layers 36, hidden_states index 24, dim 2048; guard fraction 0.5770
+2026-11-28 20:44:57 [qwen2.5-3b-instruct] mmlu: prepared tasks 7.82s; built 32 conditions in 60.76s; all contexts match benchmark ctx_sha256
+2026-11-28 20:45:11 [qwen2.5-3b-instruct] bbh: prepared tasks 7.33s; built 27 conditions in 6.32s; all contexts match benchmark ctx_sha256
+2026-11-28 20:45:19 [qwen2.5-3b-instruct] ifeval: prepared tasks 7.16s; built 27 conditions in 1.04s; all contexts match benchmark ctx_sha256
+2026-11-28 20:45:19 [qwen2.5-3b-instruct] warm-up: 3 forward passes (excluded)

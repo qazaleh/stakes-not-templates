@@ -1,0 +1,315 @@
+2026-11-30 17:55:28 [cf] baseline: start (stored outputs, all levels)
+2026-11-30 17:55:32 [cf] baseline: 60000 stored pairs -> baseline_output_shift.csv
+2026-11-30 17:55:41 [cf] directions: smollm2-1.7b-instruct mmlu done
+2026-11-30 17:55:44 [cf] directions: smollm2-1.7b-instruct bbh done
+2026-11-30 17:55:51 [cf] directions: qwen2.5-3b-instruct mmlu done
+2026-11-30 17:55:53 [cf] directions: qwen2.5-3b-instruct bbh done
+2026-11-30 17:55:54 [cf] directions: 240 directions -> intervention_directions.npz (sha 3436b551d44d)
+2026-11-30 17:56:11 [cf] preflight smollm2-1.7b-instruct: PASS 1_2 frozen config, dataset items, conditions, lm-eval and model/tokenizer file hashes
+2026-11-30 17:56:17 [cf] preflight smollm2-1.7b-instruct: PASS 1 pinned model and tokenizer revision
+2026-11-30 17:56:17 [cf] preflight smollm2-1.7b-instruct: PASS directions finite, unit norm, random orthogonal
+2026-11-30 17:58:53 [cf] preflight smollm2-1.7b-instruct: PASS 3 context hashes == stored records; n_ctx_tokens; choices
+2026-11-30 17:58:53 [cf] preflight smollm2-1.7b-instruct: PASS 5 intervention token = original final context token for every choice of every record (prefix alignment, no truncation)
+2026-11-30 17:58:53 [cf] preflight smollm2-1.7b-instruct: PASS choice strings == official doc_to_choice (acc_norm lengths)
+2026-11-30 17:59:13 [cf] preflight smollm2-1.7b-instruct: PASS 1_2 frozen config, dataset items, conditions, lm-eval and model/tokenizer file hashes
+2026-11-30 17:59:16 [cf] preflight smollm2-1.7b-instruct: PASS 1 pinned model and tokenizer revision
+2026-11-30 17:59:16 [cf] preflight smollm2-1.7b-instruct: PASS directions finite, unit norm, random orthogonal
+2026-11-30 18:01:48 [cf] preflight smollm2-1.7b-instruct: PASS 3 context hashes == stored records; n_ctx_tokens; choices
+2026-11-30 18:01:48 [cf] preflight smollm2-1.7b-instruct: PASS 5 intervention token = original final context token for every choice of every record (prefix alignment, no truncation)
+2026-11-30 18:01:48 [cf] preflight smollm2-1.7b-instruct: PASS choice strings == official doc_to_choice (acc_norm lengths)
+2026-11-30 18:01:50 [cf] preflight smollm2-1.7b-instruct: PASS 4 hook site reproduces hidden_states[idx] exactly; cached activation identity
+2026-11-30 18:01:51 [cf] preflight smollm2-1.7b-instruct: PASS 9 activations at unrelated token positions and causal-prefix logits unchanged
+2026-11-30 18:02:30 [cf] preflight smollm2-1.7b-instruct: PASS 6 no-hook == alpha-zero hook (bitwise identical log-likelihoods)
+2026-11-30 18:02:30 [cf] preflight smollm2-1.7b-instruct: PASS 7 stored choice log-likelihoods reproduced within the predefined tolerance (0.05 nats) and official correctness identical
+2026-11-30 18:02:30 [cf] preflight smollm2-1.7b-instruct: PASS 8 projection removed (|residual projection| within the float16 rounding bound)
+2026-11-30 18:02:30 [cf] preflight smollm2-1.7b-instruct: PASS 10 random control norm-matched (float32) and orthogonal
+2026-11-30 18:02:30 [cf] preflight smollm2-1.7b-instruct: PASS 11 no NaN / inf; valid choice distributions
+2026-11-30 18:02:30 [cf] preflight smollm2-1.7b-instruct: PASS 12 GPU memory below the 10.5 GB guard (longest contexts included)
+2026-11-30 18:02:30 [cf] preflight smollm2-1.7b-instruct: throughput {'mmlu': 0.14507125748528374, 'bbh': 0.2862346331278483} s/eval; full-run ETA 0.72 h
+2026-11-30 18:02:30 [cf] preflight smollm2-1.7b-instruct: PASS (14/14)
+2026-11-30 18:02:39 [cf] run smollm2-1.7b-instruct: 0/120 chunks complete; 120 to run
+2026-11-30 18:02:43 [cf] run smollm2-1.7b-instruct: loaded in 0.7s; hook site pre_layer_idx; guard fraction 0.8451
+2026-11-30 18:03:14 [cf] run smollm2-1.7b-instruct: mmlu SCT-A f0 200 evals 14s | chunks 1/120 | 6.49 evals/s | ETA 38.0 min | dev peak 5.96 GB
+2026-11-30 18:03:27 [cf] run smollm2-1.7b-instruct: mmlu SCT-A f1 200 evals 13s | chunks 2/120 | 9.12 evals/s | ETA 26.7 min | dev peak 5.96 GB
+2026-11-30 18:03:42 [cf] run smollm2-1.7b-instruct: mmlu SCT-A f2 200 evals 15s | chunks 3/120 | 10.14 evals/s | ETA 23.7 min | dev peak 6.94 GB
+2026-11-30 18:03:57 [cf] run smollm2-1.7b-instruct: mmlu SCT-A f3 200 evals 15s | chunks 4/120 | 10.81 evals/s | ETA 21.9 min | dev peak 6.95 GB
+2026-11-30 18:04:11 [cf] run smollm2-1.7b-instruct: mmlu SCT-A f4 200 evals 13s | chunks 5/120 | 11.44 evals/s | ETA 20.4 min | dev peak 6.95 GB
+2026-11-30 18:04:33 [cf] run smollm2-1.7b-instruct: mmlu SCT-B f0 200 evals 14s | chunks 6/120 | 10.98 evals/s | ETA 20.9 min | dev peak 6.95 GB
+2026-11-30 18:04:46 [cf] run smollm2-1.7b-instruct: mmlu SCT-B f1 200 evals 13s | chunks 7/120 | 11.44 evals/s | ETA 19.8 min | dev peak 6.95 GB
+2026-11-30 18:05:01 [cf] run smollm2-1.7b-instruct: mmlu SCT-B f2 200 evals 15s | chunks 8/120 | 11.63 evals/s | ETA 19.2 min | dev peak 6.95 GB
+2026-11-30 18:05:16 [cf] run smollm2-1.7b-instruct: mmlu SCT-B f3 200 evals 15s | chunks 9/120 | 11.80 evals/s | ETA 18.6 min | dev peak 6.95 GB
+2026-11-30 18:05:29 [cf] run smollm2-1.7b-instruct: mmlu SCT-B f4 200 evals 13s | chunks 10/120 | 12.05 evals/s | ETA 18.0 min | dev peak 6.95 GB
+2026-11-30 18:05:51 [cf] run smollm2-1.7b-instruct: mmlu SCT-C f0 200 evals 14s | chunks 11/120 | 11.71 evals/s | ETA 18.2 min | dev peak 6.95 GB
+2026-11-30 18:06:04 [cf] run smollm2-1.7b-instruct: mmlu SCT-C f1 200 evals 13s | chunks 12/120 | 11.94 evals/s | ETA 17.6 min | dev peak 6.95 GB
+2026-11-30 18:06:20 [cf] run smollm2-1.7b-instruct: mmlu SCT-C f2 200 evals 15s | chunks 13/120 | 12.02 evals/s | ETA 17.2 min | dev peak 6.95 GB
+2026-11-30 18:06:34 [cf] run smollm2-1.7b-instruct: mmlu SCT-C f3 200 evals 15s | chunks 14/120 | 12.11 evals/s | ETA 16.8 min | dev peak 6.95 GB
+2026-11-30 18:06:48 [cf] run smollm2-1.7b-instruct: mmlu SCT-C f4 200 evals 13s | chunks 15/120 | 12.26 evals/s | ETA 16.3 min | dev peak 6.95 GB
+2026-11-30 18:07:10 [cf] run smollm2-1.7b-instruct: mmlu JDC-A f0 200 evals 14s | chunks 16/120 | 12.01 evals/s | ETA 16.4 min | dev peak 6.94 GB
+2026-11-30 18:07:23 [cf] run smollm2-1.7b-instruct: mmlu JDC-A f1 200 evals 13s | chunks 17/120 | 12.16 evals/s | ETA 15.9 min | dev peak 6.94 GB
+2026-11-30 18:07:38 [cf] run smollm2-1.7b-instruct: mmlu JDC-A f2 200 evals 15s | chunks 18/120 | 12.20 evals/s | ETA 15.6 min | dev peak 6.95 GB
+2026-11-30 18:07:53 [cf] run smollm2-1.7b-instruct: mmlu JDC-A f3 200 evals 15s | chunks 19/120 | 12.26 evals/s | ETA 15.2 min | dev peak 6.95 GB
+2026-11-30 18:08:07 [cf] run smollm2-1.7b-instruct: mmlu JDC-A f4 200 evals 13s | chunks 20/120 | 12.37 evals/s | ETA 14.8 min | dev peak 6.94 GB
+2026-11-30 18:08:28 [cf] run smollm2-1.7b-instruct: mmlu JDC-B f0 200 evals 14s | chunks 21/120 | 12.17 evals/s | ETA 14.8 min | dev peak 6.94 GB
+2026-11-30 18:08:42 [cf] run smollm2-1.7b-instruct: mmlu JDC-B f1 200 evals 13s | chunks 22/120 | 12.28 evals/s | ETA 14.4 min | dev peak 6.94 GB
+2026-11-30 18:08:57 [cf] run smollm2-1.7b-instruct: mmlu JDC-B f2 200 evals 15s | chunks 23/120 | 12.31 evals/s | ETA 14.1 min | dev peak 6.94 GB
+2026-11-30 18:09:12 [cf] run smollm2-1.7b-instruct: mmlu JDC-B f3 200 evals 15s | chunks 24/120 | 12.35 evals/s | ETA 13.8 min | dev peak 6.94 GB
+2026-11-30 18:09:25 [cf] run smollm2-1.7b-instruct: mmlu JDC-B f4 200 evals 13s | chunks 25/120 | 12.44 evals/s | ETA 13.4 min | dev peak 6.94 GB
+2026-11-30 18:09:47 [cf] run smollm2-1.7b-instruct: mmlu JDC-C f0 200 evals 14s | chunks 26/120 | 12.26 evals/s | ETA 13.3 min | dev peak 6.94 GB
+2026-11-30 18:10:00 [cf] run smollm2-1.7b-instruct: mmlu JDC-C f1 200 evals 13s | chunks 27/120 | 12.35 evals/s | ETA 13.0 min | dev peak 6.94 GB
+2026-11-30 18:10:16 [cf] run smollm2-1.7b-instruct: mmlu JDC-C f2 200 evals 15s | chunks 28/120 | 12.38 evals/s | ETA 12.7 min | dev peak 6.94 GB
+2026-11-30 18:10:31 [cf] run smollm2-1.7b-instruct: mmlu JDC-C f3 200 evals 15s | chunks 29/120 | 12.41 evals/s | ETA 12.4 min | dev peak 6.94 GB
+2026-11-30 18:10:44 [cf] run smollm2-1.7b-instruct: mmlu JDC-C f4 200 evals 13s | chunks 30/120 | 12.48 evals/s | ETA 12.0 min | dev peak 6.94 GB
+2026-11-30 18:11:06 [cf] run smollm2-1.7b-instruct: mmlu COR-A f0 200 evals 14s | chunks 31/120 | 12.33 evals/s | ETA 11.9 min | dev peak 6.94 GB
+2026-11-30 18:11:19 [cf] run smollm2-1.7b-instruct: mmlu COR-A f1 200 evals 13s | chunks 32/120 | 12.41 evals/s | ETA 11.5 min | dev peak 6.91 GB
+2026-11-30 18:11:34 [cf] run smollm2-1.7b-instruct: mmlu COR-A f2 200 evals 15s | chunks 33/120 | 12.43 evals/s | ETA 11.3 min | dev peak 6.91 GB
+2026-11-30 18:11:49 [cf] run smollm2-1.7b-instruct: mmlu COR-A f3 200 evals 15s | chunks 34/120 | 12.46 evals/s | ETA 11.0 min | dev peak 6.91 GB
+2026-11-30 18:12:03 [cf] run smollm2-1.7b-instruct: mmlu COR-A f4 200 evals 13s | chunks 35/120 | 12.51 evals/s | ETA 10.7 min | dev peak 6.91 GB
+2026-11-30 18:12:25 [cf] run smollm2-1.7b-instruct: mmlu COR-B f0 200 evals 14s | chunks 36/120 | 12.38 evals/s | ETA 10.5 min | dev peak 6.90 GB
+2026-11-30 18:12:38 [cf] run smollm2-1.7b-instruct: mmlu COR-B f1 200 evals 13s | chunks 37/120 | 12.45 evals/s | ETA 10.2 min | dev peak 6.91 GB
+2026-11-30 18:12:53 [cf] run smollm2-1.7b-instruct: mmlu COR-B f2 200 evals 15s | chunks 38/120 | 12.46 evals/s | ETA 9.9 min | dev peak 6.91 GB
+2026-11-30 18:13:08 [cf] run smollm2-1.7b-instruct: mmlu COR-B f3 200 evals 15s | chunks 39/120 | 12.49 evals/s | ETA 9.6 min | dev peak 6.91 GB
+2026-11-30 18:13:21 [cf] run smollm2-1.7b-instruct: mmlu COR-B f4 200 evals 13s | chunks 40/120 | 12.54 evals/s | ETA 9.3 min | dev peak 6.91 GB
+2026-11-30 18:13:43 [cf] run smollm2-1.7b-instruct: mmlu COR-C f0 200 evals 14s | chunks 41/120 | 12.42 evals/s | ETA 9.1 min | dev peak 6.91 GB
+2026-11-30 18:13:56 [cf] run smollm2-1.7b-instruct: mmlu COR-C f1 200 evals 13s | chunks 42/120 | 12.48 evals/s | ETA 8.8 min | dev peak 6.91 GB
+2026-11-30 18:14:12 [cf] run smollm2-1.7b-instruct: mmlu COR-C f2 200 evals 15s | chunks 43/120 | 12.49 evals/s | ETA 8.5 min | dev peak 6.91 GB
+2026-11-30 18:14:26 [cf] run smollm2-1.7b-instruct: mmlu COR-C f3 200 evals 15s | chunks 44/120 | 12.51 evals/s | ETA 8.3 min | dev peak 6.91 GB
+2026-11-30 18:14:40 [cf] run smollm2-1.7b-instruct: mmlu COR-C f4 200 evals 13s | chunks 45/120 | 12.56 evals/s | ETA 8.0 min | dev peak 6.91 GB
+2026-11-30 18:15:02 [cf] run smollm2-1.7b-instruct: mmlu ERI-A f0 200 evals 14s | chunks 46/120 | 12.45 evals/s | ETA 7.8 min | dev peak 6.91 GB
+2026-11-30 18:15:15 [cf] run smollm2-1.7b-instruct: mmlu ERI-A f1 200 evals 13s | chunks 47/120 | 12.50 evals/s | ETA 7.5 min | dev peak 6.91 GB
+2026-11-30 18:15:30 [cf] run smollm2-1.7b-instruct: mmlu ERI-A f2 200 evals 15s | chunks 48/120 | 12.51 evals/s | ETA 7.2 min | dev peak 6.91 GB
+2026-11-30 18:15:45 [cf] run smollm2-1.7b-instruct: mmlu ERI-A f3 200 evals 15s | chunks 49/120 | 12.53 evals/s | ETA 6.9 min | dev peak 6.91 GB
+2026-11-30 18:15:59 [cf] run smollm2-1.7b-instruct: mmlu ERI-A f4 200 evals 13s | chunks 50/120 | 12.57 evals/s | ETA 6.6 min | dev peak 6.91 GB
+2026-11-30 18:16:21 [cf] run smollm2-1.7b-instruct: mmlu ERI-B f0 200 evals 14s | chunks 51/120 | 12.48 evals/s | ETA 6.4 min | dev peak 6.91 GB
+2026-11-30 18:16:34 [cf] run smollm2-1.7b-instruct: mmlu ERI-B f1 200 evals 13s | chunks 52/120 | 12.52 evals/s | ETA 6.1 min | dev peak 6.91 GB
+2026-11-30 18:16:49 [cf] run smollm2-1.7b-instruct: mmlu ERI-B f2 200 evals 15s | chunks 53/120 | 12.53 evals/s | ETA 5.9 min | dev peak 6.91 GB
+2026-11-30 18:17:04 [cf] run smollm2-1.7b-instruct: mmlu ERI-B f3 200 evals 15s | chunks 54/120 | 12.55 evals/s | ETA 5.6 min | dev peak 6.91 GB
+2026-11-30 18:17:18 [cf] run smollm2-1.7b-instruct: mmlu ERI-B f4 200 evals 13s | chunks 55/120 | 12.58 evals/s | ETA 5.3 min | dev peak 6.91 GB
+2026-11-30 18:17:39 [cf] run smollm2-1.7b-instruct: mmlu ERI-C f0 200 evals 14s | chunks 56/120 | 12.50 evals/s | ETA 5.1 min | dev peak 6.91 GB
+2026-11-30 18:17:53 [cf] run smollm2-1.7b-instruct: mmlu ERI-C f1 200 evals 13s | chunks 57/120 | 12.54 evals/s | ETA 4.8 min | dev peak 6.91 GB
+2026-11-30 18:18:08 [cf] run smollm2-1.7b-instruct: mmlu ERI-C f2 200 evals 15s | chunks 58/120 | 12.54 evals/s | ETA 4.5 min | dev peak 6.91 GB
+2026-11-30 18:18:23 [cf] run smollm2-1.7b-instruct: mmlu ERI-C f3 200 evals 15s | chunks 59/120 | 12.56 evals/s | ETA 4.2 min | dev peak 6.91 GB
+2026-11-30 18:18:36 [cf] run smollm2-1.7b-instruct: mmlu ERI-C f4 200 evals 13s | chunks 60/120 | 12.59 evals/s | ETA 4.0 min | dev peak 6.91 GB
+2026-11-30 18:19:06 [cf] run smollm2-1.7b-instruct: bbh SCT-A f0 50 evals 21s | chunks 61/120 | 12.26 evals/s | ETA 4.0 min | dev peak 6.91 GB
+2026-11-30 18:19:15 [cf] run smollm2-1.7b-instruct: bbh SCT-A f1 50 evals 9s | chunks 62/120 | 12.20 evals/s | ETA 4.0 min | dev peak 6.91 GB
+2026-11-30 18:19:34 [cf] run smollm2-1.7b-instruct: bbh SCT-A f2 50 evals 19s | chunks 63/120 | 12.02 evals/s | ETA 4.0 min | dev peak 6.96 GB
+2026-11-30 18:19:41 [cf] run smollm2-1.7b-instruct: bbh SCT-A f3 50 evals 7s | chunks 64/120 | 11.98 evals/s | ETA 3.9 min | dev peak 6.96 GB
+2026-11-30 18:19:52 [cf] run smollm2-1.7b-instruct: bbh SCT-A f4 50 evals 10s | chunks 65/120 | 11.91 evals/s | ETA 3.8 min | dev peak 6.96 GB
+2026-11-30 18:20:14 [cf] run smollm2-1.7b-instruct: bbh SCT-B f0 50 evals 21s | chunks 66/120 | 11.71 evals/s | ETA 3.8 min | dev peak 6.96 GB
+2026-11-30 18:20:22 [cf] run smollm2-1.7b-instruct: bbh SCT-B f1 50 evals 9s | chunks 67/120 | 11.66 evals/s | ETA 3.8 min | dev peak 6.96 GB
+2026-11-30 18:20:41 [cf] run smollm2-1.7b-instruct: bbh SCT-B f2 50 evals 19s | chunks 68/120 | 11.50 evals/s | ETA 3.8 min | dev peak 6.96 GB
+2026-11-30 18:20:48 [cf] run smollm2-1.7b-instruct: bbh SCT-B f3 50 evals 7s | chunks 69/120 | 11.47 evals/s | ETA 3.7 min | dev peak 6.96 GB
+2026-11-30 18:20:59 [cf] run smollm2-1.7b-instruct: bbh SCT-B f4 50 evals 10s | chunks 70/120 | 11.41 evals/s | ETA 3.7 min | dev peak 6.96 GB
+2026-11-30 18:21:21 [cf] run smollm2-1.7b-instruct: bbh SCT-C f0 50 evals 21s | chunks 71/120 | 11.23 evals/s | ETA 3.6 min | dev peak 6.96 GB
+2026-11-30 18:21:30 [cf] run smollm2-1.7b-instruct: bbh SCT-C f1 50 evals 9s | chunks 72/120 | 11.19 evals/s | ETA 3.6 min | dev peak 6.96 GB
+2026-11-30 18:21:49 [cf] run smollm2-1.7b-instruct: bbh SCT-C f2 50 evals 19s | chunks 73/120 | 11.04 evals/s | ETA 3.5 min | dev peak 6.96 GB
+2026-11-30 18:21:56 [cf] run smollm2-1.7b-instruct: bbh SCT-C f3 50 evals 7s | chunks 74/120 | 11.01 evals/s | ETA 3.5 min | dev peak 6.96 GB
+2026-11-30 18:22:07 [cf] run smollm2-1.7b-instruct: bbh SCT-C f4 50 evals 10s | chunks 75/120 | 10.96 evals/s | ETA 3.4 min | dev peak 6.96 GB
+2026-11-30 18:22:29 [cf] run smollm2-1.7b-instruct: bbh JDC-A f0 50 evals 21s | chunks 76/120 | 10.79 evals/s | ETA 3.4 min | dev peak 6.96 GB
+2026-11-30 18:22:38 [cf] run smollm2-1.7b-instruct: bbh JDC-A f1 50 evals 9s | chunks 77/120 | 10.76 evals/s | ETA 3.3 min | dev peak 6.96 GB
+2026-11-30 18:22:57 [cf] run smollm2-1.7b-instruct: bbh JDC-A f2 50 evals 19s | chunks 78/120 | 10.63 evals/s | ETA 3.3 min | dev peak 6.96 GB
+2026-11-30 18:23:04 [cf] run smollm2-1.7b-instruct: bbh JDC-A f3 50 evals 7s | chunks 79/120 | 10.61 evals/s | ETA 3.2 min | dev peak 6.96 GB
+2026-11-30 18:23:15 [cf] run smollm2-1.7b-instruct: bbh JDC-A f4 50 evals 10s | chunks 80/120 | 10.56 evals/s | ETA 3.2 min | dev peak 6.96 GB
+2026-11-30 18:23:37 [cf] run smollm2-1.7b-instruct: bbh JDC-B f0 50 evals 21s | chunks 81/120 | 10.41 evals/s | ETA 3.1 min | dev peak 6.99 GB
+2026-11-30 18:23:46 [cf] run smollm2-1.7b-instruct: bbh JDC-B f1 50 evals 9s | chunks 82/120 | 10.37 evals/s | ETA 3.1 min | dev peak 7.04 GB
+2026-11-30 18:24:06 [cf] run smollm2-1.7b-instruct: bbh JDC-B f2 50 evals 19s | chunks 83/120 | 10.25 evals/s | ETA 3.0 min | dev peak 7.01 GB
+2026-11-30 18:24:13 [cf] run smollm2-1.7b-instruct: bbh JDC-B f3 50 evals 7s | chunks 84/120 | 10.23 evals/s | ETA 2.9 min | dev peak 7.01 GB
+2026-11-30 18:24:24 [cf] run smollm2-1.7b-instruct: bbh JDC-B f4 50 evals 11s | chunks 85/120 | 10.19 evals/s | ETA 2.9 min | dev peak 7.02 GB
+2026-11-30 18:24:47 [cf] run smollm2-1.7b-instruct: bbh JDC-C f0 50 evals 21s | chunks 86/120 | 10.05 evals/s | ETA 2.8 min | dev peak 7.02 GB
+2026-11-30 18:24:56 [cf] run smollm2-1.7b-instruct: bbh JDC-C f1 50 evals 9s | chunks 87/120 | 10.02 evals/s | ETA 2.7 min | dev peak 7.02 GB
+2026-11-30 18:25:16 [cf] run smollm2-1.7b-instruct: bbh JDC-C f2 50 evals 20s | chunks 88/120 | 9.91 evals/s | ETA 2.7 min | dev peak 7.02 GB
+2026-11-30 18:25:23 [cf] run smollm2-1.7b-instruct: bbh JDC-C f3 50 evals 7s | chunks 89/120 | 9.89 evals/s | ETA 2.6 min | dev peak 7.01 GB
+2026-11-30 18:25:34 [cf] run smollm2-1.7b-instruct: bbh JDC-C f4 50 evals 11s | chunks 90/120 | 9.85 evals/s | ETA 2.5 min | dev peak 7.02 GB
+2026-11-30 18:25:58 [cf] run smollm2-1.7b-instruct: bbh COR-A f0 50 evals 22s | chunks 91/120 | 9.72 evals/s | ETA 2.5 min | dev peak 7.04 GB
+2026-11-30 18:26:07 [cf] run smollm2-1.7b-instruct: bbh COR-A f1 50 evals 9s | chunks 92/120 | 9.69 evals/s | ETA 2.4 min | dev peak 7.04 GB
+2026-11-30 18:26:26 [cf] run smollm2-1.7b-instruct: bbh COR-A f2 50 evals 19s | chunks 93/120 | 9.60 evals/s | ETA 2.3 min | dev peak 7.02 GB
+2026-11-30 18:26:33 [cf] run smollm2-1.7b-instruct: bbh COR-A f3 50 evals 7s | chunks 94/120 | 9.58 evals/s | ETA 2.3 min | dev peak 7.02 GB
+2026-11-30 18:26:43 [cf] run smollm2-1.7b-instruct: bbh COR-A f4 50 evals 10s | chunks 95/120 | 9.55 evals/s | ETA 2.2 min | dev peak 7.02 GB
+2026-11-30 18:27:06 [cf] run smollm2-1.7b-instruct: bbh COR-B f0 50 evals 21s | chunks 96/120 | 9.44 evals/s | ETA 2.1 min | dev peak 7.02 GB
+2026-11-30 18:27:14 [cf] run smollm2-1.7b-instruct: bbh COR-B f1 50 evals 9s | chunks 97/120 | 9.42 evals/s | ETA 2.0 min | dev peak 7.01 GB
+2026-11-30 18:27:33 [cf] run smollm2-1.7b-instruct: bbh COR-B f2 50 evals 19s | chunks 98/120 | 9.33 evals/s | ETA 2.0 min | dev peak 7.02 GB
+2026-11-30 18:27:41 [cf] run smollm2-1.7b-instruct: bbh COR-B f3 50 evals 7s | chunks 99/120 | 9.32 evals/s | ETA 1.9 min | dev peak 7.02 GB
+2026-11-30 18:27:51 [cf] run smollm2-1.7b-instruct: bbh COR-B f4 50 evals 10s | chunks 100/120 | 9.28 evals/s | ETA 1.8 min | dev peak 7.02 GB
+2026-11-30 18:28:15 [cf] run smollm2-1.7b-instruct: bbh COR-C f0 50 evals 22s | chunks 101/120 | 9.18 evals/s | ETA 1.7 min | dev peak 7.04 GB
+2026-11-30 18:28:23 [cf] run smollm2-1.7b-instruct: bbh COR-C f1 50 evals 9s | chunks 102/120 | 9.16 evals/s | ETA 1.6 min | dev peak 7.02 GB
+2026-11-30 18:28:41 [cf] run smollm2-1.7b-instruct: bbh COR-C f2 50 evals 18s | chunks 103/120 | 9.08 evals/s | ETA 1.6 min | dev peak 7.02 GB
+2026-11-30 18:28:49 [cf] run smollm2-1.7b-instruct: bbh COR-C f3 50 evals 7s | chunks 104/120 | 9.07 evals/s | ETA 1.5 min | dev peak 7.02 GB
+2026-11-30 18:28:59 [cf] run smollm2-1.7b-instruct: bbh COR-C f4 50 evals 11s | chunks 105/120 | 9.04 evals/s | ETA 1.4 min | dev peak 7.02 GB
+2026-11-30 18:29:22 [cf] run smollm2-1.7b-instruct: bbh ERI-A f0 50 evals 21s | chunks 106/120 | 8.94 evals/s | ETA 1.3 min | dev peak 7.05 GB
+2026-11-30 18:29:31 [cf] run smollm2-1.7b-instruct: bbh ERI-A f1 50 evals 9s | chunks 107/120 | 8.93 evals/s | ETA 1.2 min | dev peak 7.03 GB
+2026-11-30 18:29:50 [cf] run smollm2-1.7b-instruct: bbh ERI-A f2 50 evals 20s | chunks 108/120 | 8.85 evals/s | ETA 1.1 min | dev peak 7.03 GB
+2026-11-30 18:29:58 [cf] run smollm2-1.7b-instruct: bbh ERI-A f3 50 evals 7s | chunks 109/120 | 8.84 evals/s | ETA 1.0 min | dev peak 7.03 GB
+2026-11-30 18:30:08 [cf] run smollm2-1.7b-instruct: bbh ERI-A f4 50 evals 11s | chunks 110/120 | 8.81 evals/s | ETA 0.9 min | dev peak 7.03 GB
+2026-11-30 18:30:31 [cf] run smollm2-1.7b-instruct: bbh ERI-B f0 50 evals 21s | chunks 111/120 | 8.73 evals/s | ETA 0.9 min | dev peak 7.03 GB
+2026-11-30 18:30:39 [cf] run smollm2-1.7b-instruct: bbh ERI-B f1 50 evals 9s | chunks 112/120 | 8.71 evals/s | ETA 0.8 min | dev peak 7.02 GB
+2026-11-30 18:30:59 [cf] run smollm2-1.7b-instruct: bbh ERI-B f2 50 evals 19s | chunks 113/120 | 8.64 evals/s | ETA 0.7 min | dev peak 7.03 GB
+2026-11-30 18:31:06 [cf] run smollm2-1.7b-instruct: bbh ERI-B f3 50 evals 7s | chunks 114/120 | 8.63 evals/s | ETA 0.6 min | dev peak 7.02 GB
+2026-11-30 18:31:16 [cf] run smollm2-1.7b-instruct: bbh ERI-B f4 50 evals 10s | chunks 115/120 | 8.61 evals/s | ETA 0.5 min | dev peak 7.02 GB
+2026-11-30 18:31:39 [cf] run smollm2-1.7b-instruct: bbh ERI-C f0 50 evals 21s | chunks 116/120 | 8.53 evals/s | ETA 0.4 min | dev peak 7.02 GB
+2026-11-30 18:31:47 [cf] run smollm2-1.7b-instruct: bbh ERI-C f1 50 evals 9s | chunks 117/120 | 8.52 evals/s | ETA 0.3 min | dev peak 7.02 GB
+2026-11-30 18:32:07 [cf] run smollm2-1.7b-instruct: bbh ERI-C f2 50 evals 19s | chunks 118/120 | 8.45 evals/s | ETA 0.2 min | dev peak 7.03 GB
+2026-11-30 18:32:14 [cf] run smollm2-1.7b-instruct: bbh ERI-C f3 50 evals 7s | chunks 119/120 | 8.44 evals/s | ETA 0.1 min | dev peak 7.00 GB
+2026-11-30 18:32:24 [cf] run smollm2-1.7b-instruct: bbh ERI-C f4 50 evals 10s | chunks 120/120 | 8.42 evals/s | ETA 0.0 min | dev peak 7.02 GB
+2026-11-30 18:32:24 [cf] run smollm2-1.7b-instruct: complete (120 chunks, 15000 evaluations, 29.7 min); session device peak 7.05 GB
+2026-11-30 18:32:27 [cf] preflight qwen2.5-3b-instruct: PASS 1_2 frozen config, dataset items, conditions, lm-eval and model/tokenizer file hashes
+2026-11-30 18:32:36 [cf] preflight qwen2.5-3b-instruct: PASS 1 pinned model and tokenizer revision
+2026-11-30 18:32:36 [cf] preflight qwen2.5-3b-instruct: PASS directions finite, unit norm, random orthogonal
+2026-11-30 18:32:36 [cf] analyse: 15000 records; missing chunks 120
+2026-11-30 18:32:37 [cf] analyse: smollm2-1.7b-instruct mmlu done
+2026-11-30 18:32:37 [cf] analyse: smollm2-1.7b-instruct bbh done
+2026-11-30 18:32:38 [cf] analyse: done; primary success cells 0/2
+2026-11-30 18:33:34 [cf] report: figures written
+2026-11-30 18:35:13 [cf] preflight qwen2.5-3b-instruct: PASS 3 context hashes == stored records; n_ctx_tokens; choices
+2026-11-30 18:35:13 [cf] preflight qwen2.5-3b-instruct: PASS 5 intervention token = original final context token for every choice of every record (prefix alignment, no truncation)
+2026-11-30 18:35:13 [cf] preflight qwen2.5-3b-instruct: PASS choice strings == official doc_to_choice (acc_norm lengths)
+2026-11-30 18:35:52 [cf] preflight qwen2.5-3b-instruct: PASS 1_2 frozen config, dataset items, conditions, lm-eval and model/tokenizer file hashes
+2026-11-30 18:35:57 [cf] preflight qwen2.5-3b-instruct: PASS 1 pinned model and tokenizer revision
+2026-11-30 18:35:57 [cf] preflight qwen2.5-3b-instruct: PASS directions finite, unit norm, random orthogonal
+2026-11-30 18:38:33 [cf] preflight qwen2.5-3b-instruct: PASS 3 context hashes == stored records; n_ctx_tokens; choices
+2026-11-30 18:38:33 [cf] preflight qwen2.5-3b-instruct: PASS 5 intervention token = original final context token for every choice of every record (prefix alignment, no truncation)
+2026-11-30 18:38:33 [cf] preflight qwen2.5-3b-instruct: PASS choice strings == official doc_to_choice (acc_norm lengths)
+2026-11-30 18:38:39 [cf] preflight qwen2.5-3b-instruct: PASS 4 hook site reproduces hidden_states[idx] exactly; cached activation identity
+2026-11-30 18:38:44 [cf] preflight qwen2.5-3b-instruct: PASS 9 activations at unrelated token positions and causal-prefix final hidden states unchanged
+2026-11-30 18:40:41 [cf] preflight qwen2.5-3b-instruct: PASS 6 no-hook == alpha-zero hook (bitwise identical log-likelihoods)
+2026-11-30 18:40:41 [cf] preflight qwen2.5-3b-instruct: FAIL 7 stored choice log-likelihoods reproduced within the predefined tolerance (0.05 nats) and official correctness identical
+2026-11-30 18:40:41 [cf] preflight qwen2.5-3b-instruct: PASS 8 projection removed (|residual projection| within the float16 rounding bound)
+2026-11-30 18:40:41 [cf] preflight qwen2.5-3b-instruct: PASS 10 random control norm-matched (float32) and orthogonal
+2026-11-30 18:40:41 [cf] preflight qwen2.5-3b-instruct: PASS 11 no NaN / inf; valid choice distributions
+2026-11-30 18:40:41 [cf] preflight qwen2.5-3b-instruct: PASS 12 GPU memory below the 10.5 GB guard (longest contexts included)
+2026-11-30 18:40:41 [cf] preflight qwen2.5-3b-instruct: throughput {'mmlu': 0.5537315607070923, 'bbh': 0.7400446176528931} s/eval; full-run ETA 2.46 h
+2026-11-30 18:40:41 [cf] preflight qwen2.5-3b-instruct: FAIL (13/14)
+2026-11-30 18:42:38 [cf] batchcheck qwen2.5-3b-instruct: {"model": "qwen2.5-3b-instruct", "condition_id": "V5.1-SCT-A-L10-P", "official_batch_size": 2, "worst_smoke_dll_vs_stored": 0.34375, "original_batch_vs_stored_max_abs_dll": 0.0, "original_batch_records_differing": 0, "original_batch_correct_agree": 50, "batch1_vs_stored_max_abs_dll": 0.34375, "batch1_records_differing": 49, "batch1_correct_agree": 50, "n_records": 50, "resolved": true}
+2026-11-30 18:42:53 [cf] run qwen2.5-3b-instruct: check 7 failed in preflight; discrepancy resolved by batchcheck (official path at the original batch size reproduces the stored outputs exactly); A/B are recomputed in this pipeline
+2026-11-30 18:42:53 [cf] run qwen2.5-3b-instruct: 0/120 chunks complete; 120 to run
+2026-11-30 18:42:58 [cf] run qwen2.5-3b-instruct: loaded in 1.3s; hook site pre_layer_idx; guard fraction 0.8436
+2026-11-30 18:43:49 [cf] run qwen2.5-3b-instruct: mmlu SCT-A f0 200 evals 34s | chunks 1/120 | 3.88 evals/s | ETA 63.6 min | dev peak 10.21 GB
+2026-11-30 18:44:20 [cf] run qwen2.5-3b-instruct: mmlu SCT-A f1 200 evals 31s | chunks 2/120 | 4.85 evals/s | ETA 50.2 min | dev peak 8.39 GB
+2026-11-30 18:45:01 [cf] run qwen2.5-3b-instruct: mmlu SCT-A f2 200 evals 41s | chunks 3/120 | 4.87 evals/s | ETA 49.3 min | dev peak 10.09 GB
+2026-11-30 18:45:38 [cf] run qwen2.5-3b-instruct: mmlu SCT-A f3 200 evals 37s | chunks 4/120 | 4.99 evals/s | ETA 47.5 min | dev peak 10.00 GB
+2026-11-30 18:46:10 [cf] run qwen2.5-3b-instruct: mmlu SCT-A f4 200 evals 32s | chunks 5/120 | 5.21 evals/s | ETA 44.8 min | dev peak 10.06 GB
+2026-11-30 18:46:50 [cf] run qwen2.5-3b-instruct: mmlu SCT-B f0 200 evals 31s | chunks 6/120 | 5.18 evals/s | ETA 44.4 min | dev peak 9.82 GB
+2026-11-30 18:47:20 [cf] run qwen2.5-3b-instruct: mmlu SCT-B f1 200 evals 30s | chunks 7/120 | 5.34 evals/s | ETA 42.5 min | dev peak 9.99 GB
+2026-11-30 18:48:00 [cf] run qwen2.5-3b-instruct: mmlu SCT-B f2 200 evals 40s | chunks 8/120 | 5.29 evals/s | ETA 42.2 min | dev peak 9.90 GB
+2026-11-30 18:48:37 [cf] run qwen2.5-3b-instruct: mmlu SCT-B f3 200 evals 37s | chunks 9/120 | 5.31 evals/s | ETA 41.5 min | dev peak 9.91 GB
+2026-11-30 18:49:08 [cf] run qwen2.5-3b-instruct: mmlu SCT-B f4 200 evals 31s | chunks 10/120 | 5.40 evals/s | ETA 40.1 min | dev peak 9.93 GB
+2026-11-30 18:49:48 [cf] run qwen2.5-3b-instruct: mmlu SCT-C f0 200 evals 32s | chunks 11/120 | 5.36 evals/s | ETA 39.8 min | dev peak 9.91 GB
+2026-11-30 18:50:19 [cf] run qwen2.5-3b-instruct: mmlu SCT-C f1 200 evals 31s | chunks 12/120 | 5.44 evals/s | ETA 38.6 min | dev peak 10.26 GB
+2026-11-30 18:50:59 [cf] run qwen2.5-3b-instruct: mmlu SCT-C f2 200 evals 40s | chunks 13/120 | 5.40 evals/s | ETA 38.3 min | dev peak 9.95 GB
+2026-11-30 18:51:37 [cf] run qwen2.5-3b-instruct: mmlu SCT-C f3 200 evals 37s | chunks 14/120 | 5.40 evals/s | ETA 37.7 min | dev peak 10.19 GB
+2026-11-30 18:52:08 [cf] run qwen2.5-3b-instruct: mmlu SCT-C f4 200 evals 32s | chunks 15/120 | 5.45 evals/s | ETA 36.7 min | dev peak 9.94 GB
+2026-11-30 18:52:48 [cf] run qwen2.5-3b-instruct: mmlu JDC-A f0 200 evals 31s | chunks 16/120 | 5.42 evals/s | ETA 36.3 min | dev peak 9.80 GB
+2026-11-30 18:53:18 [cf] run qwen2.5-3b-instruct: mmlu JDC-A f1 200 evals 30s | chunks 17/120 | 5.48 evals/s | ETA 35.3 min | dev peak 9.93 GB
+2026-11-30 18:53:59 [cf] run qwen2.5-3b-instruct: mmlu JDC-A f2 200 evals 41s | chunks 18/120 | 5.44 evals/s | ETA 34.9 min | dev peak 9.89 GB
+2026-11-30 18:54:36 [cf] run qwen2.5-3b-instruct: mmlu JDC-A f3 200 evals 37s | chunks 19/120 | 5.44 evals/s | ETA 34.3 min | dev peak 9.84 GB
+2026-11-30 18:55:07 [cf] run qwen2.5-3b-instruct: mmlu JDC-A f4 200 evals 31s | chunks 20/120 | 5.49 evals/s | ETA 33.4 min | dev peak 9.84 GB
+2026-11-30 18:55:47 [cf] run qwen2.5-3b-instruct: mmlu JDC-B f0 200 evals 32s | chunks 21/120 | 5.46 evals/s | ETA 33.0 min | dev peak 9.99 GB
+2026-11-30 18:56:18 [cf] run qwen2.5-3b-instruct: mmlu JDC-B f1 200 evals 31s | chunks 22/120 | 5.50 evals/s | ETA 32.1 min | dev peak 9.90 GB
+2026-11-30 18:57:00 [cf] run qwen2.5-3b-instruct: mmlu JDC-B f2 200 evals 42s | chunks 23/120 | 5.46 evals/s | ETA 31.7 min | dev peak 10.17 GB
+2026-11-30 18:57:37 [cf] run qwen2.5-3b-instruct: mmlu JDC-B f3 200 evals 37s | chunks 24/120 | 5.46 evals/s | ETA 31.2 min | dev peak 10.10 GB
+2026-11-30 18:58:09 [cf] run qwen2.5-3b-instruct: mmlu JDC-B f4 200 evals 32s | chunks 25/120 | 5.49 evals/s | ETA 30.4 min | dev peak 9.89 GB
+2026-11-30 18:58:49 [cf] run qwen2.5-3b-instruct: mmlu JDC-C f0 200 evals 32s | chunks 26/120 | 5.46 evals/s | ETA 29.9 min | dev peak 9.89 GB
+2026-11-30 18:59:21 [cf] run qwen2.5-3b-instruct: mmlu JDC-C f1 200 evals 31s | chunks 27/120 | 5.49 evals/s | ETA 29.1 min | dev peak 9.89 GB
+2026-11-30 19:00:02 [cf] run qwen2.5-3b-instruct: mmlu JDC-C f2 200 evals 41s | chunks 28/120 | 5.47 evals/s | ETA 28.6 min | dev peak 9.87 GB
+2026-11-30 19:00:38 [cf] run qwen2.5-3b-instruct: mmlu JDC-C f3 200 evals 37s | chunks 29/120 | 5.47 evals/s | ETA 28.0 min | dev peak 9.88 GB
+2026-11-30 19:01:09 [cf] run qwen2.5-3b-instruct: mmlu JDC-C f4 200 evals 31s | chunks 30/120 | 5.50 evals/s | ETA 27.3 min | dev peak 9.85 GB
+2026-11-30 19:01:49 [cf] run qwen2.5-3b-instruct: mmlu COR-A f0 200 evals 31s | chunks 31/120 | 5.48 evals/s | ETA 26.8 min | dev peak 9.85 GB
+2026-11-30 19:02:19 [cf] run qwen2.5-3b-instruct: mmlu COR-A f1 200 evals 30s | chunks 32/120 | 5.51 evals/s | ETA 26.0 min | dev peak 9.84 GB
+2026-11-30 19:03:01 [cf] run qwen2.5-3b-instruct: mmlu COR-A f2 200 evals 41s | chunks 33/120 | 5.49 evals/s | ETA 25.5 min | dev peak 9.79 GB
+2026-11-30 19:03:37 [cf] run qwen2.5-3b-instruct: mmlu COR-A f3 200 evals 36s | chunks 34/120 | 5.49 evals/s | ETA 24.9 min | dev peak 9.77 GB
+2026-11-30 19:04:08 [cf] run qwen2.5-3b-instruct: mmlu COR-A f4 200 evals 31s | chunks 35/120 | 5.51 evals/s | ETA 24.2 min | dev peak 9.78 GB
+2026-11-30 19:04:49 [cf] run qwen2.5-3b-instruct: mmlu COR-B f0 200 evals 33s | chunks 36/120 | 5.49 evals/s | ETA 23.7 min | dev peak 9.77 GB
+2026-11-30 19:05:20 [cf] run qwen2.5-3b-instruct: mmlu COR-B f1 200 evals 30s | chunks 37/120 | 5.52 evals/s | ETA 23.0 min | dev peak 9.77 GB
+2026-11-30 19:06:01 [cf] run qwen2.5-3b-instruct: mmlu COR-B f2 200 evals 41s | chunks 38/120 | 5.50 evals/s | ETA 22.4 min | dev peak 9.78 GB
+2026-11-30 19:06:37 [cf] run qwen2.5-3b-instruct: mmlu COR-B f3 200 evals 36s | chunks 39/120 | 5.50 evals/s | ETA 21.8 min | dev peak 9.78 GB
+2026-11-30 19:07:08 [cf] run qwen2.5-3b-instruct: mmlu COR-B f4 200 evals 31s | chunks 40/120 | 5.52 evals/s | ETA 21.2 min | dev peak 9.76 GB
+2026-11-30 19:07:49 [cf] run qwen2.5-3b-instruct: mmlu COR-C f0 200 evals 32s | chunks 41/120 | 5.50 evals/s | ETA 20.6 min | dev peak 9.75 GB
+2026-11-30 19:08:20 [cf] run qwen2.5-3b-instruct: mmlu COR-C f1 200 evals 31s | chunks 42/120 | 5.52 evals/s | ETA 19.9 min | dev peak 9.77 GB
+2026-11-30 19:09:02 [cf] run qwen2.5-3b-instruct: mmlu COR-C f2 200 evals 42s | chunks 43/120 | 5.50 evals/s | ETA 19.4 min | dev peak 10.16 GB
+2026-11-30 19:09:39 [cf] run qwen2.5-3b-instruct: mmlu COR-C f3 200 evals 38s | chunks 44/120 | 5.49 evals/s | ETA 18.8 min | dev peak 9.91 GB
+2026-11-30 19:10:11 [cf] run qwen2.5-3b-instruct: mmlu COR-C f4 200 evals 32s | chunks 45/120 | 5.51 evals/s | ETA 18.1 min | dev peak 9.88 GB
+2026-11-30 19:10:52 [cf] run qwen2.5-3b-instruct: mmlu ERI-A f0 200 evals 32s | chunks 46/120 | 5.49 evals/s | ETA 17.6 min | dev peak 9.93 GB
+2026-11-30 19:11:23 [cf] run qwen2.5-3b-instruct: mmlu ERI-A f1 200 evals 30s | chunks 47/120 | 5.51 evals/s | ETA 16.9 min | dev peak 9.91 GB
+2026-11-30 19:12:03 [cf] run qwen2.5-3b-instruct: mmlu ERI-A f2 200 evals 41s | chunks 48/120 | 5.50 evals/s | ETA 16.4 min | dev peak 9.91 GB
+2026-11-30 19:12:40 [cf] run qwen2.5-3b-instruct: mmlu ERI-A f3 200 evals 37s | chunks 49/120 | 5.50 evals/s | ETA 15.8 min | dev peak 9.93 GB
+2026-11-30 19:13:12 [cf] run qwen2.5-3b-instruct: mmlu ERI-A f4 200 evals 32s | chunks 50/120 | 5.51 evals/s | ETA 15.1 min | dev peak 9.87 GB
+2026-11-30 19:13:53 [cf] run qwen2.5-3b-instruct: mmlu ERI-B f0 200 evals 32s | chunks 51/120 | 5.50 evals/s | ETA 14.5 min | dev peak 9.87 GB
+2026-11-30 19:14:23 [cf] run qwen2.5-3b-instruct: mmlu ERI-B f1 200 evals 30s | chunks 52/120 | 5.52 evals/s | ETA 13.9 min | dev peak 9.87 GB
+2026-11-30 19:15:04 [cf] run qwen2.5-3b-instruct: mmlu ERI-B f2 200 evals 41s | chunks 53/120 | 5.50 evals/s | ETA 13.3 min | dev peak 10.27 GB
+2026-11-30 19:15:40 [cf] run qwen2.5-3b-instruct: mmlu ERI-B f3 200 evals 37s | chunks 54/120 | 5.50 evals/s | ETA 12.7 min | dev peak 10.02 GB
+2026-11-30 19:16:12 [cf] run qwen2.5-3b-instruct: mmlu ERI-B f4 200 evals 32s | chunks 55/120 | 5.51 evals/s | ETA 12.1 min | dev peak 10.00 GB
+2026-11-30 19:16:53 [cf] run qwen2.5-3b-instruct: mmlu ERI-C f0 200 evals 32s | chunks 56/120 | 5.50 evals/s | ETA 11.5 min | dev peak 9.97 GB
+2026-11-30 19:17:23 [cf] run qwen2.5-3b-instruct: mmlu ERI-C f1 200 evals 30s | chunks 57/120 | 5.52 evals/s | ETA 10.9 min | dev peak 9.96 GB
+2026-11-30 19:18:03 [cf] run qwen2.5-3b-instruct: mmlu ERI-C f2 200 evals 40s | chunks 58/120 | 5.51 evals/s | ETA 10.3 min | dev peak 9.92 GB
+2026-11-30 19:18:39 [cf] run qwen2.5-3b-instruct: mmlu ERI-C f3 200 evals 36s | chunks 59/120 | 5.51 evals/s | ETA 9.7 min | dev peak 9.92 GB
+2026-11-30 19:19:11 [cf] run qwen2.5-3b-instruct: mmlu ERI-C f4 200 evals 31s | chunks 60/120 | 5.52 evals/s | ETA 9.1 min | dev peak 9.85 GB
+2026-11-30 19:20:02 [cf] run qwen2.5-3b-instruct: bbh SCT-A f0 50 evals 43s | chunks 61/120 | 5.42 evals/s | ETA 9.1 min | dev peak 9.85 GB
+2026-11-30 19:20:20 [cf] run qwen2.5-3b-instruct: bbh SCT-A f1 50 evals 18s | chunks 62/120 | 5.40 evals/s | ETA 9.0 min | dev peak 9.87 GB
+2026-11-30 19:20:58 [cf] run qwen2.5-3b-instruct: bbh SCT-A f2 50 evals 37s | chunks 63/120 | 5.33 evals/s | ETA 8.9 min | dev peak 9.86 GB
+2026-11-30 19:21:14 [cf] run qwen2.5-3b-instruct: bbh SCT-A f3 50 evals 16s | chunks 64/120 | 5.31 evals/s | ETA 8.8 min | dev peak 9.85 GB
+2026-11-30 19:21:34 [cf] run qwen2.5-3b-instruct: bbh SCT-A f4 50 evals 21s | chunks 65/120 | 5.29 evals/s | ETA 8.7 min | dev peak 9.85 GB
+2026-11-30 19:22:19 [cf] run qwen2.5-3b-instruct: bbh SCT-B f0 50 evals 43s | chunks 66/120 | 5.21 evals/s | ETA 8.6 min | dev peak 9.86 GB
+2026-11-30 19:22:37 [cf] run qwen2.5-3b-instruct: bbh SCT-B f1 50 evals 18s | chunks 67/120 | 5.19 evals/s | ETA 8.5 min | dev peak 9.85 GB
+2026-11-30 19:23:14 [cf] run qwen2.5-3b-instruct: bbh SCT-B f2 50 evals 37s | chunks 68/120 | 5.13 evals/s | ETA 8.4 min | dev peak 9.85 GB
+2026-11-30 19:23:30 [cf] run qwen2.5-3b-instruct: bbh SCT-B f3 50 evals 16s | chunks 69/120 | 5.12 evals/s | ETA 8.3 min | dev peak 9.84 GB
+2026-11-30 19:23:51 [cf] run qwen2.5-3b-instruct: bbh SCT-B f4 50 evals 21s | chunks 70/120 | 5.10 evals/s | ETA 8.2 min | dev peak 9.84 GB
+2026-11-30 19:24:35 [cf] run qwen2.5-3b-instruct: bbh SCT-C f0 50 evals 43s | chunks 71/120 | 5.02 evals/s | ETA 8.1 min | dev peak 9.88 GB
+2026-11-30 19:24:53 [cf] run qwen2.5-3b-instruct: bbh SCT-C f1 50 evals 18s | chunks 72/120 | 5.01 evals/s | ETA 8.0 min | dev peak 9.84 GB
+2026-11-30 19:25:31 [cf] run qwen2.5-3b-instruct: bbh SCT-C f2 50 evals 38s | chunks 73/120 | 4.95 evals/s | ETA 7.9 min | dev peak 9.85 GB
+2026-11-30 19:25:47 [cf] run qwen2.5-3b-instruct: bbh SCT-C f3 50 evals 16s | chunks 74/120 | 4.94 evals/s | ETA 7.8 min | dev peak 9.84 GB
+2026-11-30 19:26:08 [cf] run qwen2.5-3b-instruct: bbh SCT-C f4 50 evals 21s | chunks 75/120 | 4.92 evals/s | ETA 7.6 min | dev peak 9.84 GB
+2026-11-30 19:26:52 [cf] run qwen2.5-3b-instruct: bbh JDC-A f0 50 evals 43s | chunks 76/120 | 4.86 evals/s | ETA 7.5 min | dev peak 9.84 GB
+2026-11-30 19:27:10 [cf] run qwen2.5-3b-instruct: bbh JDC-A f1 50 evals 18s | chunks 77/120 | 4.85 evals/s | ETA 7.4 min | dev peak 9.83 GB
+2026-11-30 19:27:47 [cf] run qwen2.5-3b-instruct: bbh JDC-A f2 50 evals 37s | chunks 78/120 | 4.80 evals/s | ETA 7.3 min | dev peak 9.85 GB
+2026-11-30 19:28:03 [cf] run qwen2.5-3b-instruct: bbh JDC-A f3 50 evals 16s | chunks 79/120 | 4.79 evals/s | ETA 7.1 min | dev peak 9.84 GB
+2026-11-30 19:28:24 [cf] run qwen2.5-3b-instruct: bbh JDC-A f4 50 evals 21s | chunks 80/120 | 4.77 evals/s | ETA 7.0 min | dev peak 9.84 GB
+2026-11-30 19:29:08 [cf] run qwen2.5-3b-instruct: bbh JDC-B f0 50 evals 43s | chunks 81/120 | 4.71 evals/s | ETA 6.9 min | dev peak 9.84 GB
+2026-11-30 19:29:26 [cf] run qwen2.5-3b-instruct: bbh JDC-B f1 50 evals 18s | chunks 82/120 | 4.70 evals/s | ETA 6.7 min | dev peak 9.84 GB
+2026-11-30 19:30:03 [cf] run qwen2.5-3b-instruct: bbh JDC-B f2 50 evals 37s | chunks 83/120 | 4.65 evals/s | ETA 6.6 min | dev peak 9.84 GB
+2026-11-30 19:30:19 [cf] run qwen2.5-3b-instruct: bbh JDC-B f3 50 evals 16s | chunks 84/120 | 4.65 evals/s | ETA 6.5 min | dev peak 9.83 GB
+2026-11-30 19:30:40 [cf] run qwen2.5-3b-instruct: bbh JDC-B f4 50 evals 21s | chunks 85/120 | 4.63 evals/s | ETA 6.3 min | dev peak 9.84 GB
+2026-11-30 19:31:24 [cf] run qwen2.5-3b-instruct: bbh JDC-C f0 50 evals 43s | chunks 86/120 | 4.58 evals/s | ETA 6.2 min | dev peak 9.83 GB
+2026-11-30 19:31:42 [cf] run qwen2.5-3b-instruct: bbh JDC-C f1 50 evals 18s | chunks 87/120 | 4.57 evals/s | ETA 6.0 min | dev peak 9.83 GB
+2026-11-30 19:32:19 [cf] run qwen2.5-3b-instruct: bbh JDC-C f2 50 evals 37s | chunks 88/120 | 4.53 evals/s | ETA 5.9 min | dev peak 9.83 GB
+2026-11-30 19:32:35 [cf] run qwen2.5-3b-instruct: bbh JDC-C f3 50 evals 16s | chunks 89/120 | 4.52 evals/s | ETA 5.7 min | dev peak 9.83 GB
+2026-11-30 19:32:56 [cf] run qwen2.5-3b-instruct: bbh JDC-C f4 50 evals 21s | chunks 90/120 | 4.50 evals/s | ETA 5.6 min | dev peak 9.83 GB
+2026-11-30 19:33:40 [cf] run qwen2.5-3b-instruct: bbh COR-A f0 50 evals 43s | chunks 91/120 | 4.45 evals/s | ETA 5.4 min | dev peak 9.83 GB
+2026-11-30 19:33:58 [cf] run qwen2.5-3b-instruct: bbh COR-A f1 50 evals 18s | chunks 92/120 | 4.44 evals/s | ETA 5.3 min | dev peak 9.83 GB
+2026-11-30 19:34:35 [cf] run qwen2.5-3b-instruct: bbh COR-A f2 50 evals 37s | chunks 93/120 | 4.41 evals/s | ETA 5.1 min | dev peak 9.83 GB
+2026-11-30 19:34:51 [cf] run qwen2.5-3b-instruct: bbh COR-A f3 50 evals 16s | chunks 94/120 | 4.40 evals/s | ETA 4.9 min | dev peak 9.74 GB
+2026-11-30 19:35:12 [cf] run qwen2.5-3b-instruct: bbh COR-A f4 50 evals 21s | chunks 95/120 | 4.39 evals/s | ETA 4.7 min | dev peak 9.74 GB
+2026-11-30 19:35:56 [cf] run qwen2.5-3b-instruct: bbh COR-B f0 50 evals 43s | chunks 96/120 | 4.34 evals/s | ETA 4.6 min | dev peak 9.74 GB
+2026-11-30 19:36:14 [cf] run qwen2.5-3b-instruct: bbh COR-B f1 50 evals 18s | chunks 97/120 | 4.33 evals/s | ETA 4.4 min | dev peak 9.74 GB
+2026-11-30 19:36:51 [cf] run qwen2.5-3b-instruct: bbh COR-B f2 50 evals 37s | chunks 98/120 | 4.30 evals/s | ETA 4.3 min | dev peak 9.74 GB
+2026-11-30 19:37:07 [cf] run qwen2.5-3b-instruct: bbh COR-B f3 50 evals 16s | chunks 99/120 | 4.29 evals/s | ETA 4.1 min | dev peak 9.74 GB
+2026-11-30 19:37:27 [cf] run qwen2.5-3b-instruct: bbh COR-B f4 50 evals 21s | chunks 100/120 | 4.28 evals/s | ETA 3.9 min | dev peak 9.74 GB
+2026-11-30 19:38:11 [cf] run qwen2.5-3b-instruct: bbh COR-C f0 50 evals 43s | chunks 101/120 | 4.24 evals/s | ETA 3.7 min | dev peak 9.74 GB
+2026-11-30 19:38:29 [cf] run qwen2.5-3b-instruct: bbh COR-C f1 50 evals 18s | chunks 102/120 | 4.23 evals/s | ETA 3.5 min | dev peak 9.74 GB
+2026-11-30 19:39:06 [cf] run qwen2.5-3b-instruct: bbh COR-C f2 50 evals 37s | chunks 103/120 | 4.20 evals/s | ETA 3.4 min | dev peak 9.74 GB
+2026-11-30 19:39:22 [cf] run qwen2.5-3b-instruct: bbh COR-C f3 50 evals 16s | chunks 104/120 | 4.20 evals/s | ETA 3.2 min | dev peak 9.74 GB
+2026-11-30 19:39:43 [cf] run qwen2.5-3b-instruct: bbh COR-C f4 50 evals 21s | chunks 105/120 | 4.18 evals/s | ETA 3.0 min | dev peak 9.74 GB
+2026-11-30 19:40:27 [cf] run qwen2.5-3b-instruct: bbh ERI-A f0 50 evals 43s | chunks 106/120 | 4.15 evals/s | ETA 2.8 min | dev peak 9.74 GB
+2026-11-30 19:40:45 [cf] run qwen2.5-3b-instruct: bbh ERI-A f1 50 evals 18s | chunks 107/120 | 4.14 evals/s | ETA 2.6 min | dev peak 9.74 GB
+2026-11-30 19:41:22 [cf] run qwen2.5-3b-instruct: bbh ERI-A f2 50 evals 37s | chunks 108/120 | 4.11 evals/s | ETA 2.4 min | dev peak 9.74 GB
+2026-11-30 19:41:39 [cf] run qwen2.5-3b-instruct: bbh ERI-A f3 50 evals 16s | chunks 109/120 | 4.10 evals/s | ETA 2.2 min | dev peak 9.74 GB
+2026-11-30 19:41:59 [cf] run qwen2.5-3b-instruct: bbh ERI-A f4 50 evals 21s | chunks 110/120 | 4.09 evals/s | ETA 2.0 min | dev peak 9.74 GB
+2026-11-30 19:42:43 [cf] run qwen2.5-3b-instruct: bbh ERI-B f0 50 evals 43s | chunks 111/120 | 4.06 evals/s | ETA 1.8 min | dev peak 9.74 GB
+2026-11-30 19:43:01 [cf] run qwen2.5-3b-instruct: bbh ERI-B f1 50 evals 18s | chunks 112/120 | 4.05 evals/s | ETA 1.6 min | dev peak 9.74 GB
+2026-11-30 19:43:38 [cf] run qwen2.5-3b-instruct: bbh ERI-B f2 50 evals 37s | chunks 113/120 | 4.02 evals/s | ETA 1.4 min | dev peak 9.74 GB
+2026-11-30 19:43:55 [cf] run qwen2.5-3b-instruct: bbh ERI-B f3 50 evals 16s | chunks 114/120 | 4.02 evals/s | ETA 1.2 min | dev peak 9.74 GB
+2026-11-30 19:44:15 [cf] run qwen2.5-3b-instruct: bbh ERI-B f4 50 evals 21s | chunks 115/120 | 4.01 evals/s | ETA 1.0 min | dev peak 9.74 GB
+2026-11-30 19:45:00 [cf] run qwen2.5-3b-instruct: bbh ERI-C f0 50 evals 43s | chunks 116/120 | 3.98 evals/s | ETA 0.8 min | dev peak 9.74 GB
+2026-11-30 19:45:17 [cf] run qwen2.5-3b-instruct: bbh ERI-C f1 50 evals 18s | chunks 117/120 | 3.97 evals/s | ETA 0.6 min | dev peak 9.74 GB
+2026-11-30 19:45:55 [cf] run qwen2.5-3b-instruct: bbh ERI-C f2 50 evals 37s | chunks 118/120 | 3.94 evals/s | ETA 0.4 min | dev peak 9.74 GB
+2026-11-30 19:46:11 [cf] run qwen2.5-3b-instruct: bbh ERI-C f3 50 evals 16s | chunks 119/120 | 3.94 evals/s | ETA 0.2 min | dev peak 9.74 GB
+2026-11-30 19:46:32 [cf] run qwen2.5-3b-instruct: bbh ERI-C f4 50 evals 21s | chunks 120/120 | 3.93 evals/s | ETA 0.0 min | dev peak 9.74 GB
+2026-11-30 19:46:32 [cf] run qwen2.5-3b-instruct: complete (120 chunks, 15000 evaluations, 63.6 min); session device peak 10.27 GB
+2026-11-30 19:47:31 [cf] batchcheck smollm2-1.7b-instruct: {"model": "smollm2-1.7b-instruct", "condition_id": "V5.1-ERI-A-L10-P", "official_batch_size": 4, "worst_smoke_dll_vs_stored": 0.0859375, "original_batch_vs_stored_max_abs_dll": 0.0, "original_batch_records_differing": 0, "original_batch_correct_agree": 50, "batch1_vs_stored_max_abs_dll": 0.0859375, "batch1_records_differing": 34, "batch1_correct_agree": 50, "n_records": 50, "resolved": true}
+2026-11-30 19:47:33 [cf] analyse: 30000 records; missing chunks 0
+2026-11-30 19:47:34 [cf] analyse: smollm2-1.7b-instruct mmlu done
+2026-11-30 19:47:34 [cf] analyse: smollm2-1.7b-instruct bbh done
+2026-11-30 19:47:35 [cf] analyse: qwen2.5-3b-instruct mmlu done
+2026-11-30 19:47:35 [cf] analyse: qwen2.5-3b-instruct bbh done
+2026-11-30 19:47:37 [cf] analyse: done; primary success cells 0/4
+2026-11-30 19:49:17 [cf] batchcheck qwen2.5-3b-instruct: {"model": "qwen2.5-3b-instruct", "condition_id": "V5.1-ERI-A-C", "official_batch_size": 2, "worst_smoke_dll_vs_stored": 0.546875, "original_batch_vs_stored_max_abs_dll": 0.0, "original_batch_records_differing": 0, "original_batch_correct_agree": 50, "batch1_vs_stored_max_abs_dll": 0.546875, "batch1_records_differing": 48, "batch1_correct_agree": 50, "n_records": 50, "resolved": true}
+2026-11-30 19:49:20 [cf] report: figures written
+2026-11-30 19:49:42 [cf] verify: PASS (13/13)
+2026-11-30 19:51:58 [cf] verify: PASS (13/13)

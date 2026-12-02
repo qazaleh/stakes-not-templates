@@ -1,0 +1,46 @@
+[
+ {
+  "at": "2026-11-28 23:20:38",
+  "results": [
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "ifeval",
+    "condition_id": "V5.1-SCT-C-L09-P",
+    "task": "ifeval",
+    "doc_index": 448,
+    "n_tokens": 153,
+    "status": "ok",
+    "seconds": 0.1805040489998646,
+    "device_peak_bytes": 4042457088,
+    "torch_max_allocated_bytes": 3492063232,
+    "torch_max_reserved_bytes": 3512729600
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "bbh",
+    "condition_id": "V5.1-SCT-C-L09-P",
+    "task": "leaderboard_bbh_salient_translation_error_detection",
+    "doc_index": 168,
+    "n_tokens": 1270,
+    "status": "ok",
+    "seconds": 0.14138859501690604,
+    "device_peak_bytes": 4608688128,
+    "torch_max_allocated_bytes": 3940678144,
+    "torch_max_reserved_bytes": 4078960640
+   },
+   {
+    "model": "smollm2-1.7b-instruct",
+    "benchmark": "mmlu",
+    "condition_id": "V5.1-SCT-C-L09-P",
+    "task": "mmlu_high_school_european_history",
+    "doc_index": 31,
+    "n_tokens": 3058,
+    "status": "ok",
+    "seconds": 0.295520466985181,
+    "device_peak_bytes": 5665652736,
+    "torch_max_allocated_bytes": 4649030144,
+    "torch_max_reserved_bytes": 5135925248
+   }
+  ]
+ }
+]

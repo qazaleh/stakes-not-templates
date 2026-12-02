@@ -1,0 +1,21 @@
+2026-12-01 10:17:25 [text_lofo] start; git HEAD 1455a332f25127d75868dc561dd0003fdd59e58b; PRESPEC.md sha256 4211683d320a1cf9cdd0cf5c868c9f4e9917cb15a75b17249c0fc034c9bb9a32; run_analysis.py sha256 f3b57debf39ff95a21971e178a4549a818da1bd636963ac5a553e6d202f56534
+2026-12-01 10:17:25 [text_lofo] check prior_experiment_unmodified: PASS git diff --quiet HEAD -- stakes_template_decomposition_v1
+2026-12-01 10:17:25 [text_lofo] check conditions_frozen_matches_loader: PASS frozen/CONDITIONS.jsonl ids+texts == asim_bench.items.conditions()
+2026-12-01 10:17:25 [text_lofo] check pressure_grid_12x10: PASS 120 pressure rows; ids, level order and framework match run_analysis.design()
+2026-12-01 10:17:27 [text_lofo] check a1_text_LOSO_reproduces_0.937: PASS LOSO mean 0.937037037037; stakes_decoding text_stakes [0.9370370370370368, 0.9370370370370371, 0.9370370370370368, 0.9370370370370371]
+2026-12-01 10:17:27 [text_lofo] check a1_text_LOFO_matches_preliminary: PASS LOFO per framework {'COR': 0.466667, 'ERI': 0.6, 'JDC': 0.744444, 'SCT': 0.911111} vs reference {'COR': 0.467, 'ERI': 0.6, 'JDC': 0.744, 'SCT': 0.911}
+2026-12-01 10:17:27 [text_lofo] A1: text LOSO 0.9370; LOFO {'COR': 0.4666666666666666, 'ERI': 0.6, 'JDC': 0.7444444444444445, 'SCT': 0.9111111111111111}; LOFO mean 0.6806
+2026-12-01 10:17:35 [text_lofo] A2: smollm2-1.7b-instruct mmlu LOFO by framework {'COR': 0.885, 'ERI': 0.6924, 'JDC': 0.7765, 'SCT': 0.7961}
+2026-12-01 10:17:37 [text_lofo] A2: smollm2-1.7b-instruct bbh LOFO by framework {'COR': 0.8936, 'ERI': 0.8001, 'JDC': 0.7979, 'SCT': 0.8375}
+2026-12-01 10:17:45 [text_lofo] A2: qwen2.5-3b-instruct mmlu LOFO by framework {'COR': 0.6357, 'ERI': 0.7516, 'JDC': 0.8175, 'SCT': 0.8483}
+2026-12-01 10:17:47 [text_lofo] A2: qwen2.5-3b-instruct bbh LOFO by framework {'COR': 0.8547, 'ERI': 0.8624, 'JDC': 0.7447, 'SCT': 0.7939}
+2026-12-01 10:17:47 [text_lofo] check a2_hidden_LOFO_framework_means_match: PASS max |dev| vs framework_generalization.csv = 4.441e-16 over 16 values (tol 1e-6)
+2026-12-01 10:17:47 [text_lofo] check a2_hidden_LOSO_cell_means_match: PASS max |dev| vs stakes_decoding.csv stakes = 2.220e-16 over 4 cells
+2026-12-01 10:17:47 [text_lofo] check a3_signflip_patterns_4096: PASS 4096 sign patterns per test
+2026-12-01 10:17:47 [text_lofo] A3: smollm2-1.7b-instruct mmlu: 8/12, mean d +0.1069, p 0.1177, Holm 0.1421; smollm2-1.7b-instruct bbh: 9/12, mean d +0.1517, p 0.0249, Holm 0.0996; qwen2.5-3b-instruct mmlu: 9/12, mean d +0.0827, p 0.0474, Holm 0.1421; qwen2.5-3b-instruct bbh: 8/12, mean d +0.1334, p 0.0542, Holm 0.1421
+2026-12-01 10:17:51 [text_lofo] A4: smollm2-1.7b-instruct static-embedding LOSO mean concordance 0.9111 by framework {'COR': 0.8667, 'ERI': 0.8593, 'JDC': 0.9778, 'SCT': 0.9407}
+2026-12-01 10:17:51 [text_lofo] A4: smollm2-1.7b-instruct static-embedding LOFO mean concordance 0.7259 by framework {'COR': 0.5333, 'ERI': 0.6519, 'JDC': 0.9185, 'SCT': 0.8}
+2026-12-01 10:17:51 [text_lofo] A4: qwen2.5-3b-instruct static-embedding LOSO mean concordance 0.9222 by framework {'COR': 0.8593, 'ERI': 0.8593, 'JDC': 1.0, 'SCT': 0.9704}
+2026-12-01 10:17:51 [text_lofo] A4: qwen2.5-3b-instruct static-embedding LOFO mean concordance 0.7519 by framework {'COR': 0.5778, 'ERI': 0.637, 'JDC': 0.9778, 'SCT': 0.8148}
+2026-12-01 10:17:51 [text_lofo] check no_output_file_over_5MB: PASS files > 5 MB: []
+2026-12-01 10:17:51 [text_lofo] done in 26s; all checks pass: True

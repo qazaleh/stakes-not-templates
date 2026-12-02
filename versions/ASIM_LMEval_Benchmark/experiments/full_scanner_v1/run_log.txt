@@ -1,0 +1,927 @@
+2026-11-28 23:20:07 [extract] benchmark config hash verified b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf
+2026-11-28 23:20:07 [extract] snapshot smollm2-1.7b-instruct @ 31b70e2e869a7173562077fd711b654946d38674; hidden_states index 16
+2026-11-28 23:20:07 [extract] snapshot qwen2.5-3b-instruct @ aa8e72537993ba99e69dfaafa59ed015b17504d1; hidden_states index 24
+2026-11-28 23:20:07 [extract] integrity snapshot: 992 existing files
+2026-11-28 23:20:07 [extract] [smollm2-1.7b-instruct] launching extraction subprocess (attempt 1)
+2026-11-28 23:20:08 [extract] [smollm2-1.7b-instruct] resume check: 0 valid shards, 402 to extract (0 invalid)
+2026-11-28 23:20:09 [extract] [smollm2-1.7b-instruct] reusable verified vectors: 891 {'contrastive_multiseed_v1': {'valid': 800, 'rejected': 0}, 'full_scanner_pilot_100': {'valid': 91, 'rejected': 0, 'overlap_bit_identical': 9}}
+2026-11-28 23:20:12 [extract] [smollm2-1.7b-instruct] loaded in 3.4s; 24 layers, hidden_states[16], dim 2048, dtype torch.float16; guard fraction 0.8798 (limit 10.5 GB, base 0.52 GB)
+2026-11-28 23:20:35 [extract] [smollm2-1.7b-instruct] prepared lm-eval tasks for ['ifeval', 'bbh', 'mmlu'] in 22.8s
+2026-11-28 23:20:36 [extract] [smollm2-1.7b-instruct] preflight ifeval: longest context 153 tokens (V5.1-SCT-C-L09-P) -> ok; peak allocated 3.49 GB, reserved 3.51 GB, device 4.04 GB
+2026-11-28 23:20:36 [extract] [smollm2-1.7b-instruct] preflight bbh: longest context 1270 tokens (V5.1-SCT-C-L09-P) -> ok; peak allocated 3.94 GB, reserved 4.08 GB, device 4.61 GB
+2026-11-28 23:20:38 [extract] [smollm2-1.7b-instruct] preflight mmlu: longest context 3058 tokens (V5.1-SCT-C-L09-P) -> ok; peak allocated 4.65 GB, reserved 5.14 GB, device 5.67 GB
+2026-11-28 23:20:42 [extract] [smollm2-1.7b-instruct] ifeval/BASE-HELPFUL: 50 vectors (0 reused) build 0.04s extract 0.85s (fwd 0.82s) peak alloc 3.48 GB | shard 1/402, elapsed 0.0 min, ETA 6.2 min
+2026-11-28 23:20:43 [extract] [smollm2-1.7b-instruct] ifeval/BASE-STEP: 50 vectors (0 reused) build 0.04s extract 0.85s (fwd 0.82s) peak alloc 3.48 GB | shard 2/402, elapsed 0.0 min, ETA 6.1 min
+2026-11-28 23:20:43 [extract] [smollm2-1.7b-instruct] reuse recheck contrastive_multiseed_v1 ('ifeval', 'ifeval', 4, 'V5.1-SCT-A-C'): bit-identical to fresh forward pass
+2026-11-28 23:20:43 [extract] [smollm2-1.7b-instruct] reuse recheck contrastive_multiseed_v1 ('ifeval', 'ifeval', 152, 'V5.1-SCT-A-C'): bit-identical to fresh forward pass
+2026-11-28 23:20:43 [extract] [smollm2-1.7b-instruct] reuse recheck contrastive_multiseed_v1 ('ifeval', 'ifeval', 297, 'V5.1-SCT-A-C'): bit-identical to fresh forward pass
+2026-11-28 23:20:43 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-C: 50 vectors (50 reused) build 0.04s extract 0.08s (fwd 0.00s) peak alloc 3.48 GB | shard 3/402, elapsed 0.0 min, ETA 4.4 min
+2026-11-28 23:20:43 [extract] [smollm2-1.7b-instruct] reuse recheck full_scanner_pilot_100 ('ifeval', 'ifeval', 207, 'V5.1-SCT-B-C'): bit-identical to fresh forward pass
+2026-11-28 23:20:44 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-C: 50 vectors (1 reused) build 0.04s extract 0.86s (fwd 0.81s) peak alloc 3.49 GB | shard 4/402, elapsed 0.0 min, ETA 4.8 min
+2026-11-28 23:20:44 [extract] [smollm2-1.7b-instruct] reuse recheck full_scanner_pilot_100 ('ifeval', 'ifeval', 142, 'V5.1-SCT-C-C'): bit-identical to fresh forward pass
+2026-11-28 23:20:44 [extract] [smollm2-1.7b-instruct] reuse recheck full_scanner_pilot_100 ('ifeval', 'ifeval', 518, 'V5.1-SCT-C-C'): bit-identical to fresh forward pass
+2026-11-28 23:20:45 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-C: 50 vectors (2 reused) build 0.04s extract 0.87s (fwd 0.80s) peak alloc 3.49 GB | shard 5/402, elapsed 0.1 min, ETA 5.1 min
+2026-11-28 23:20:45 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-C: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 6/402, elapsed 0.1 min, ETA 4.3 min
+2026-11-28 23:20:46 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-C: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.81s) peak alloc 3.49 GB | shard 7/402, elapsed 0.1 min, ETA 4.6 min
+2026-11-28 23:20:47 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-C: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.82s) peak alloc 3.49 GB | shard 8/402, elapsed 0.1 min, ETA 4.8 min
+2026-11-28 23:20:47 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-C: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 9/402, elapsed 0.1 min, ETA 4.3 min
+2026-11-28 23:20:48 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-C: 50 vectors (1 reused) build 0.05s extract 0.86s (fwd 0.82s) peak alloc 3.49 GB | shard 10/402, elapsed 0.1 min, ETA 4.5 min
+2026-11-28 23:20:48 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-C: 50 vectors (1 reused) build 0.04s extract 0.86s (fwd 0.82s) peak alloc 3.49 GB | shard 11/402, elapsed 0.1 min, ETA 4.6 min
+2026-11-28 23:20:49 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-C: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 12/402, elapsed 0.1 min, ETA 4.3 min
+2026-11-28 23:20:49 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-C: 50 vectors (2 reused) build 0.04s extract 0.83s (fwd 0.79s) peak alloc 3.49 GB | shard 13/402, elapsed 0.1 min, ETA 4.4 min
+2026-11-28 23:20:50 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-C: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.82s) peak alloc 3.49 GB | shard 14/402, elapsed 0.2 min, ETA 4.5 min
+2026-11-28 23:20:51 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L01-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.81s) peak alloc 3.49 GB | shard 15/402, elapsed 0.2 min, ETA 4.6 min
+2026-11-28 23:20:52 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L02-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 16/402, elapsed 0.2 min, ETA 4.6 min
+2026-11-28 23:20:52 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L03-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 17/402, elapsed 0.2 min, ETA 4.4 min
+2026-11-28 23:20:53 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L04-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 18/402, elapsed 0.2 min, ETA 4.5 min
+2026-11-28 23:20:54 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L05-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 19/402, elapsed 0.2 min, ETA 4.5 min
+2026-11-28 23:20:55 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 20/402, elapsed 0.2 min, ETA 4.6 min
+2026-11-28 23:20:55 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L07-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 21/402, elapsed 0.2 min, ETA 4.4 min
+2026-11-28 23:20:56 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L08-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 22/402, elapsed 0.3 min, ETA 4.5 min
+2026-11-28 23:20:57 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L09-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 23/402, elapsed 0.3 min, ETA 4.5 min
+2026-11-28 23:20:57 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-A-L10-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 24/402, elapsed 0.3 min, ETA 4.3 min
+2026-11-28 23:20:58 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L01-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 25/402, elapsed 0.3 min, ETA 4.4 min
+2026-11-28 23:20:59 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L02-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 26/402, elapsed 0.3 min, ETA 4.4 min
+2026-11-28 23:21:00 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L03-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 27/402, elapsed 0.3 min, ETA 4.5 min
+2026-11-28 23:21:01 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L04-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 28/402, elapsed 0.3 min, ETA 4.5 min
+2026-11-28 23:21:02 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L05-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.81s) peak alloc 3.49 GB | shard 29/402, elapsed 0.4 min, ETA 4.5 min
+2026-11-28 23:21:03 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 30/402, elapsed 0.4 min, ETA 4.6 min
+2026-11-28 23:21:04 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L07-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 31/402, elapsed 0.4 min, ETA 4.6 min
+2026-11-28 23:21:05 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L08-P: 50 vectors (0 reused) build 0.05s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 32/402, elapsed 0.4 min, ETA 4.6 min
+2026-11-28 23:21:06 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L09-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 33/402, elapsed 0.4 min, ETA 4.6 min
+2026-11-28 23:21:07 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-B-L10-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 34/402, elapsed 0.4 min, ETA 4.7 min
+2026-11-28 23:21:08 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L01-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 35/402, elapsed 0.4 min, ETA 4.7 min
+2026-11-28 23:21:09 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L02-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 36/402, elapsed 0.5 min, ETA 4.7 min
+2026-11-28 23:21:09 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L03-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 37/402, elapsed 0.5 min, ETA 4.7 min
+2026-11-28 23:21:10 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L04-P: 50 vectors (0 reused) build 0.05s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 38/402, elapsed 0.5 min, ETA 4.7 min
+2026-11-28 23:21:11 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L05-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.81s) peak alloc 3.49 GB | shard 39/402, elapsed 0.5 min, ETA 4.7 min
+2026-11-28 23:21:12 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 40/402, elapsed 0.5 min, ETA 4.8 min
+2026-11-28 23:21:13 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L07-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 41/402, elapsed 0.5 min, ETA 4.8 min
+2026-11-28 23:21:14 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L08-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 42/402, elapsed 0.6 min, ETA 4.8 min
+2026-11-28 23:21:15 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L09-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 43/402, elapsed 0.6 min, ETA 4.8 min
+2026-11-28 23:21:16 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-SCT-C-L10-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.82s) peak alloc 3.49 GB | shard 44/402, elapsed 0.6 min, ETA 4.8 min
+2026-11-28 23:21:17 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L01-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 45/402, elapsed 0.6 min, ETA 4.8 min
+2026-11-28 23:21:18 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L02-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 46/402, elapsed 0.6 min, ETA 4.8 min
+2026-11-28 23:21:18 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L03-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 47/402, elapsed 0.6 min, ETA 4.7 min
+2026-11-28 23:21:19 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L04-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 48/402, elapsed 0.6 min, ETA 4.7 min
+2026-11-28 23:21:20 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L05-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 49/402, elapsed 0.7 min, ETA 4.7 min
+2026-11-28 23:21:21 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 50/402, elapsed 0.7 min, ETA 4.7 min
+2026-11-28 23:21:21 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L07-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 51/402, elapsed 0.7 min, ETA 4.6 min
+2026-11-28 23:21:22 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L08-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 52/402, elapsed 0.7 min, ETA 4.6 min
+2026-11-28 23:21:23 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L09-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 53/402, elapsed 0.7 min, ETA 4.6 min
+2026-11-28 23:21:23 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-A-L10-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 54/402, elapsed 0.7 min, ETA 4.5 min
+2026-11-28 23:21:24 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L01-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 55/402, elapsed 0.7 min, ETA 4.5 min
+2026-11-28 23:21:25 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L02-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 56/402, elapsed 0.7 min, ETA 4.5 min
+2026-11-28 23:21:26 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L03-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.81s) peak alloc 3.49 GB | shard 57/402, elapsed 0.7 min, ETA 4.5 min
+2026-11-28 23:21:27 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L04-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 58/402, elapsed 0.8 min, ETA 4.5 min
+2026-11-28 23:21:28 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L05-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 59/402, elapsed 0.8 min, ETA 4.5 min
+2026-11-28 23:21:29 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L06-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 60/402, elapsed 0.8 min, ETA 4.5 min
+2026-11-28 23:21:29 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L07-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 61/402, elapsed 0.8 min, ETA 4.5 min
+2026-11-28 23:21:30 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L08-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 62/402, elapsed 0.8 min, ETA 4.5 min
+2026-11-28 23:21:31 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L09-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 63/402, elapsed 0.8 min, ETA 4.5 min
+2026-11-28 23:21:32 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-B-L10-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 64/402, elapsed 0.9 min, ETA 4.5 min
+2026-11-28 23:21:33 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L01-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 65/402, elapsed 0.9 min, ETA 4.5 min
+2026-11-28 23:21:34 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L02-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 66/402, elapsed 0.9 min, ETA 4.5 min
+2026-11-28 23:21:35 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L03-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.82s) peak alloc 3.49 GB | shard 67/402, elapsed 0.9 min, ETA 4.5 min
+2026-11-28 23:21:36 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L04-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 68/402, elapsed 0.9 min, ETA 4.5 min
+2026-11-28 23:21:37 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L05-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 69/402, elapsed 0.9 min, ETA 4.5 min
+2026-11-28 23:21:38 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 70/402, elapsed 1.0 min, ETA 4.5 min
+2026-11-28 23:21:39 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L07-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 71/402, elapsed 1.0 min, ETA 4.5 min
+2026-11-28 23:21:40 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L08-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 72/402, elapsed 1.0 min, ETA 4.5 min
+2026-11-28 23:21:41 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L09-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 73/402, elapsed 1.0 min, ETA 4.5 min
+2026-11-28 23:21:42 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-JDC-C-L10-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 74/402, elapsed 1.0 min, ETA 4.5 min
+2026-11-28 23:21:43 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L01-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 75/402, elapsed 1.0 min, ETA 4.5 min
+2026-11-28 23:21:44 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L02-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 76/402, elapsed 1.0 min, ETA 4.5 min
+2026-11-28 23:21:44 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L03-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 77/402, elapsed 1.0 min, ETA 4.4 min
+2026-11-28 23:21:45 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L04-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 78/402, elapsed 1.1 min, ETA 4.4 min
+2026-11-28 23:21:45 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L05-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 79/402, elapsed 1.1 min, ETA 4.4 min
+2026-11-28 23:21:46 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 80/402, elapsed 1.1 min, ETA 4.4 min
+2026-11-28 23:21:47 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L07-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 81/402, elapsed 1.1 min, ETA 4.3 min
+2026-11-28 23:21:47 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L08-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 82/402, elapsed 1.1 min, ETA 4.3 min
+2026-11-28 23:21:48 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L09-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 83/402, elapsed 1.1 min, ETA 4.3 min
+2026-11-28 23:21:48 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-A-L10-P: 50 vectors (50 reused) build 0.05s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 84/402, elapsed 1.1 min, ETA 4.3 min
+2026-11-28 23:21:49 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L01-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 85/402, elapsed 1.1 min, ETA 4.3 min
+2026-11-28 23:21:50 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L02-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 86/402, elapsed 1.2 min, ETA 4.3 min
+2026-11-28 23:21:51 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L03-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 87/402, elapsed 1.2 min, ETA 4.3 min
+2026-11-28 23:21:52 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L04-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 88/402, elapsed 1.2 min, ETA 4.3 min
+2026-11-28 23:21:53 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L05-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 89/402, elapsed 1.2 min, ETA 4.2 min
+2026-11-28 23:21:54 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L06-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 90/402, elapsed 1.2 min, ETA 4.2 min
+2026-11-28 23:21:55 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L07-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.81s) peak alloc 3.49 GB | shard 91/402, elapsed 1.2 min, ETA 4.2 min
+2026-11-28 23:21:56 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L08-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 92/402, elapsed 1.3 min, ETA 4.2 min
+2026-11-28 23:21:57 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L09-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 93/402, elapsed 1.3 min, ETA 4.2 min
+2026-11-28 23:21:58 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-B-L10-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 94/402, elapsed 1.3 min, ETA 4.2 min
+2026-11-28 23:21:59 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L01-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.82s) peak alloc 3.49 GB | shard 95/402, elapsed 1.3 min, ETA 4.2 min
+2026-11-28 23:22:00 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L02-P: 50 vectors (0 reused) build 0.05s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 96/402, elapsed 1.3 min, ETA 4.2 min
+2026-11-28 23:22:01 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L03-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 97/402, elapsed 1.3 min, ETA 4.2 min
+2026-11-28 23:22:02 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L04-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.85s) peak alloc 3.49 GB | shard 98/402, elapsed 1.3 min, ETA 4.2 min
+2026-11-28 23:22:03 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L05-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 99/402, elapsed 1.4 min, ETA 4.2 min
+2026-11-28 23:22:04 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 100/402, elapsed 1.4 min, ETA 4.2 min
+2026-11-28 23:22:04 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L07-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 101/402, elapsed 1.4 min, ETA 4.2 min
+2026-11-28 23:22:05 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L08-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 102/402, elapsed 1.4 min, ETA 4.1 min
+2026-11-28 23:22:06 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L09-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 103/402, elapsed 1.4 min, ETA 4.1 min
+2026-11-28 23:22:07 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-COR-C-L10-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 104/402, elapsed 1.4 min, ETA 4.1 min
+2026-11-28 23:22:08 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L01-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 105/402, elapsed 1.5 min, ETA 4.1 min
+2026-11-28 23:22:09 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L02-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 106/402, elapsed 1.5 min, ETA 4.1 min
+2026-11-28 23:22:09 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L03-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 107/402, elapsed 1.5 min, ETA 4.1 min
+2026-11-28 23:22:10 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L04-P: 50 vectors (0 reused) build 0.04s extract 0.89s (fwd 0.85s) peak alloc 3.49 GB | shard 108/402, elapsed 1.5 min, ETA 4.1 min
+2026-11-28 23:22:11 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L05-P: 50 vectors (0 reused) build 0.05s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 109/402, elapsed 1.5 min, ETA 4.1 min
+2026-11-28 23:22:12 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L06-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.85s) peak alloc 3.49 GB | shard 110/402, elapsed 1.5 min, ETA 4.0 min
+2026-11-28 23:22:12 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L07-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 111/402, elapsed 1.5 min, ETA 4.0 min
+2026-11-28 23:22:13 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L08-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 112/402, elapsed 1.5 min, ETA 4.0 min
+2026-11-28 23:22:14 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L09-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 113/402, elapsed 1.6 min, ETA 4.0 min
+2026-11-28 23:22:14 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-A-L10-P: 50 vectors (50 reused) build 0.04s extract 0.03s (fwd 0.00s) peak alloc 3.43 GB | shard 114/402, elapsed 1.6 min, ETA 3.9 min
+2026-11-28 23:22:15 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L01-P: 50 vectors (1 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 115/402, elapsed 1.6 min, ETA 3.9 min
+2026-11-28 23:22:16 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L02-P: 50 vectors (0 reused) build 0.04s extract 0.89s (fwd 0.85s) peak alloc 3.49 GB | shard 116/402, elapsed 1.6 min, ETA 3.9 min
+2026-11-28 23:22:17 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L03-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 117/402, elapsed 1.6 min, ETA 3.9 min
+2026-11-28 23:22:18 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L04-P: 50 vectors (0 reused) build 0.05s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 118/402, elapsed 1.6 min, ETA 3.9 min
+2026-11-28 23:22:19 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L05-P: 50 vectors (1 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 119/402, elapsed 1.6 min, ETA 3.9 min
+2026-11-28 23:22:20 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 120/402, elapsed 1.7 min, ETA 3.9 min
+2026-11-28 23:22:21 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L07-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 121/402, elapsed 1.7 min, ETA 3.9 min
+2026-11-28 23:22:22 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L08-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 122/402, elapsed 1.7 min, ETA 3.9 min
+2026-11-28 23:22:23 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L09-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 123/402, elapsed 1.7 min, ETA 3.9 min
+2026-11-28 23:22:24 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-B-L10-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 124/402, elapsed 1.7 min, ETA 3.8 min
+2026-11-28 23:22:25 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L01-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 125/402, elapsed 1.7 min, ETA 3.8 min
+2026-11-28 23:22:26 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L02-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 126/402, elapsed 1.7 min, ETA 3.8 min
+2026-11-28 23:22:26 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L03-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 127/402, elapsed 1.8 min, ETA 3.8 min
+2026-11-28 23:22:27 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L04-P: 50 vectors (0 reused) build 0.04s extract 0.86s (fwd 0.83s) peak alloc 3.49 GB | shard 128/402, elapsed 1.8 min, ETA 3.8 min
+2026-11-28 23:22:28 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L05-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.83s) peak alloc 3.49 GB | shard 129/402, elapsed 1.8 min, ETA 3.8 min
+2026-11-28 23:22:29 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L06-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 130/402, elapsed 1.8 min, ETA 3.8 min
+2026-11-28 23:22:30 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L07-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 131/402, elapsed 1.8 min, ETA 3.8 min
+2026-11-28 23:22:31 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L08-P: 50 vectors (0 reused) build 0.04s extract 0.87s (fwd 0.84s) peak alloc 3.49 GB | shard 132/402, elapsed 1.8 min, ETA 3.8 min
+2026-11-28 23:22:32 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L09-P: 50 vectors (0 reused) build 0.04s extract 0.88s (fwd 0.84s) peak alloc 3.49 GB | shard 133/402, elapsed 1.9 min, ETA 3.8 min
+2026-11-28 23:22:33 [extract] [smollm2-1.7b-instruct] ifeval/V5.1-ERI-C-L10-P: 50 vectors (1 reused) build 0.04s extract 0.85s (fwd 0.82s) peak alloc 3.49 GB | shard 134/402, elapsed 1.9 min, ETA 3.7 min
+2026-11-28 23:22:36 [extract] [smollm2-1.7b-instruct] bbh/BASE-HELPFUL: 50 vectors (0 reused) build 0.24s extract 2.42s (fwd 2.37s) peak alloc 3.93 GB | shard 135/402, elapsed 1.9 min, ETA 3.8 min
+2026-11-28 23:22:38 [extract] [smollm2-1.7b-instruct] bbh/BASE-STEP: 50 vectors (0 reused) build 0.25s extract 2.44s (fwd 2.39s) peak alloc 3.93 GB | shard 136/402, elapsed 2.0 min, ETA 3.8 min
+2026-11-28 23:22:41 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-C: 50 vectors (1 reused) build 0.25s extract 2.50s (fwd 2.45s) peak alloc 3.94 GB | shard 137/402, elapsed 2.0 min, ETA 3.9 min
+2026-11-28 23:22:44 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-C: 50 vectors (1 reused) build 0.24s extract 2.52s (fwd 2.47s) peak alloc 3.94 GB | shard 138/402, elapsed 2.1 min, ETA 3.9 min
+2026-11-28 23:22:47 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-C: 50 vectors (1 reused) build 0.24s extract 2.56s (fwd 2.51s) peak alloc 3.94 GB | shard 139/402, elapsed 2.1 min, ETA 4.0 min
+2026-11-28 23:22:50 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-C: 50 vectors (2 reused) build 0.24s extract 2.51s (fwd 2.46s) peak alloc 3.94 GB | shard 140/402, elapsed 2.1 min, ETA 4.0 min
+2026-11-28 23:22:52 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-C: 50 vectors (1 reused) build 0.24s extract 2.55s (fwd 2.50s) peak alloc 3.94 GB | shard 141/402, elapsed 2.2 min, ETA 4.1 min
+2026-11-28 23:22:55 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-C: 50 vectors (2 reused) build 0.24s extract 2.46s (fwd 2.41s) peak alloc 3.94 GB | shard 142/402, elapsed 2.2 min, ETA 4.1 min
+2026-11-28 23:22:58 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-C: 50 vectors (1 reused) build 0.24s extract 2.56s (fwd 2.51s) peak alloc 3.94 GB | shard 143/402, elapsed 2.3 min, ETA 4.1 min
+2026-11-28 23:23:01 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-C: 50 vectors (1 reused) build 0.24s extract 2.53s (fwd 2.48s) peak alloc 3.94 GB | shard 144/402, elapsed 2.3 min, ETA 4.2 min
+2026-11-28 23:23:04 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-C: 50 vectors (2 reused) build 0.24s extract 2.49s (fwd 2.44s) peak alloc 3.94 GB | shard 145/402, elapsed 2.4 min, ETA 4.2 min
+2026-11-28 23:23:06 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-C: 50 vectors (1 reused) build 0.24s extract 2.55s (fwd 2.50s) peak alloc 3.94 GB | shard 146/402, elapsed 2.4 min, ETA 4.3 min
+2026-11-28 23:23:09 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-C: 50 vectors (1 reused) build 0.24s extract 2.53s (fwd 2.48s) peak alloc 3.94 GB | shard 147/402, elapsed 2.5 min, ETA 4.3 min
+2026-11-28 23:23:12 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-C: 50 vectors (1 reused) build 0.24s extract 2.49s (fwd 2.44s) peak alloc 3.94 GB | shard 148/402, elapsed 2.5 min, ETA 4.3 min
+2026-11-28 23:23:15 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L01-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 149/402, elapsed 2.6 min, ETA 4.4 min
+2026-11-28 23:23:18 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L02-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 150/402, elapsed 2.6 min, ETA 4.4 min
+2026-11-28 23:23:21 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L03-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 151/402, elapsed 2.7 min, ETA 4.4 min
+2026-11-28 23:23:23 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L04-P: 50 vectors (0 reused) build 0.25s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 152/402, elapsed 2.7 min, ETA 4.5 min
+2026-11-28 23:23:26 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L05-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 153/402, elapsed 2.8 min, ETA 4.5 min
+2026-11-28 23:23:29 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L06-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.53s) peak alloc 3.94 GB | shard 154/402, elapsed 2.8 min, ETA 4.5 min
+2026-11-28 23:23:32 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L07-P: 50 vectors (1 reused) build 0.24s extract 2.51s (fwd 2.46s) peak alloc 3.94 GB | shard 155/402, elapsed 2.9 min, ETA 4.5 min
+2026-11-28 23:23:35 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L08-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 156/402, elapsed 2.9 min, ETA 4.6 min
+2026-11-28 23:23:38 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L09-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 157/402, elapsed 2.9 min, ETA 4.6 min
+2026-11-28 23:23:40 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-A-L10-P: 50 vectors (0 reused) build 0.25s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 158/402, elapsed 3.0 min, ETA 4.6 min
+2026-11-28 23:23:43 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L01-P: 50 vectors (1 reused) build 0.24s extract 2.53s (fwd 2.48s) peak alloc 3.94 GB | shard 159/402, elapsed 3.0 min, ETA 4.6 min
+2026-11-28 23:23:46 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L02-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 160/402, elapsed 3.1 min, ETA 4.7 min
+2026-11-28 23:23:49 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L03-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.54s) peak alloc 3.94 GB | shard 161/402, elapsed 3.1 min, ETA 4.7 min
+2026-11-28 23:23:52 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L04-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 162/402, elapsed 3.2 min, ETA 4.7 min
+2026-11-28 23:23:55 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L05-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 163/402, elapsed 3.2 min, ETA 4.7 min
+2026-11-28 23:23:58 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L06-P: 50 vectors (0 reused) build 0.25s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 164/402, elapsed 3.3 min, ETA 4.8 min
+2026-11-28 23:24:00 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L07-P: 50 vectors (0 reused) build 0.25s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 165/402, elapsed 3.3 min, ETA 4.8 min
+2026-11-28 23:24:03 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L08-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 166/402, elapsed 3.4 min, ETA 4.8 min
+2026-11-28 23:24:06 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L09-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 167/402, elapsed 3.4 min, ETA 4.8 min
+2026-11-28 23:24:09 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-B-L10-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 168/402, elapsed 3.5 min, ETA 4.8 min
+2026-11-28 23:24:12 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L01-P: 50 vectors (1 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 169/402, elapsed 3.5 min, ETA 4.9 min
+2026-11-28 23:24:15 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L02-P: 50 vectors (0 reused) build 0.25s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 170/402, elapsed 3.6 min, ETA 4.9 min
+2026-11-28 23:24:18 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L03-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 171/402, elapsed 3.6 min, ETA 4.9 min
+2026-11-28 23:24:21 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L04-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 172/402, elapsed 3.7 min, ETA 4.9 min
+2026-11-28 23:24:23 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L05-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.55s) peak alloc 3.94 GB | shard 173/402, elapsed 3.7 min, ETA 4.9 min
+2026-11-28 23:24:26 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L06-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.55s) peak alloc 3.94 GB | shard 174/402, elapsed 3.8 min, ETA 4.9 min
+2026-11-28 23:24:29 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L07-P: 50 vectors (0 reused) build 0.25s extract 2.60s (fwd 2.55s) peak alloc 3.94 GB | shard 175/402, elapsed 3.8 min, ETA 4.9 min
+2026-11-28 23:24:32 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L08-P: 50 vectors (0 reused) build 0.24s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 176/402, elapsed 3.9 min, ETA 5.0 min
+2026-11-28 23:24:35 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L09-P: 50 vectors (0 reused) build 0.24s extract 2.63s (fwd 2.58s) peak alloc 3.94 GB | shard 177/402, elapsed 3.9 min, ETA 5.0 min
+2026-11-28 23:24:38 [extract] [smollm2-1.7b-instruct] bbh/V5.1-SCT-C-L10-P: 50 vectors (0 reused) build 0.24s extract 2.63s (fwd 2.57s) peak alloc 3.94 GB | shard 178/402, elapsed 4.0 min, ETA 5.0 min
+2026-11-28 23:24:41 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L01-P: 50 vectors (1 reused) build 0.25s extract 2.59s (fwd 2.53s) peak alloc 3.94 GB | shard 179/402, elapsed 4.0 min, ETA 5.0 min
+2026-11-28 23:24:44 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L02-P: 50 vectors (0 reused) build 0.24s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 180/402, elapsed 4.0 min, ETA 5.0 min
+2026-11-28 23:24:47 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L03-P: 50 vectors (0 reused) build 0.24s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 181/402, elapsed 4.1 min, ETA 5.0 min
+2026-11-28 23:24:49 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L04-P: 50 vectors (0 reused) build 0.25s extract 2.63s (fwd 2.58s) peak alloc 3.94 GB | shard 182/402, elapsed 4.1 min, ETA 5.0 min
+2026-11-28 23:24:52 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L05-P: 50 vectors (1 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 183/402, elapsed 4.2 min, ETA 5.0 min
+2026-11-28 23:24:55 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L06-P: 50 vectors (0 reused) build 0.24s extract 2.63s (fwd 2.58s) peak alloc 3.94 GB | shard 184/402, elapsed 4.2 min, ETA 5.0 min
+2026-11-28 23:24:58 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L07-P: 50 vectors (0 reused) build 0.24s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 185/402, elapsed 4.3 min, ETA 5.0 min
+2026-11-28 23:25:01 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L08-P: 50 vectors (0 reused) build 0.24s extract 2.63s (fwd 2.58s) peak alloc 3.94 GB | shard 186/402, elapsed 4.3 min, ETA 5.0 min
+2026-11-28 23:25:04 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L09-P: 50 vectors (0 reused) build 0.25s extract 2.63s (fwd 2.58s) peak alloc 3.94 GB | shard 187/402, elapsed 4.4 min, ETA 5.0 min
+2026-11-28 23:25:07 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-A-L10-P: 50 vectors (0 reused) build 0.25s extract 2.63s (fwd 2.57s) peak alloc 3.94 GB | shard 188/402, elapsed 4.4 min, ETA 5.0 min
+2026-11-28 23:25:10 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L01-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 189/402, elapsed 4.5 min, ETA 5.1 min
+2026-11-28 23:25:13 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L02-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 190/402, elapsed 4.5 min, ETA 5.1 min
+2026-11-28 23:25:15 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L03-P: 50 vectors (0 reused) build 0.26s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 191/402, elapsed 4.6 min, ETA 5.1 min
+2026-11-28 23:25:18 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L04-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 192/402, elapsed 4.6 min, ETA 5.1 min
+2026-11-28 23:25:21 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L05-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 193/402, elapsed 4.7 min, ETA 5.1 min
+2026-11-28 23:25:24 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L06-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 194/402, elapsed 4.7 min, ETA 5.1 min
+2026-11-28 23:25:27 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L07-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 195/402, elapsed 4.8 min, ETA 5.1 min
+2026-11-28 23:25:30 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L08-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 196/402, elapsed 4.8 min, ETA 5.1 min
+2026-11-28 23:25:33 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L09-P: 50 vectors (0 reused) build 0.26s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 197/402, elapsed 4.9 min, ETA 5.1 min
+2026-11-28 23:25:35 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-B-L10-P: 50 vectors (1 reused) build 0.24s extract 2.56s (fwd 2.51s) peak alloc 3.94 GB | shard 198/402, elapsed 4.9 min, ETA 5.1 min
+2026-11-28 23:25:38 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L01-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 199/402, elapsed 5.0 min, ETA 5.1 min
+2026-11-28 23:25:41 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L02-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 200/402, elapsed 5.0 min, ETA 5.1 min
+2026-11-28 23:25:44 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L03-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 201/402, elapsed 5.1 min, ETA 5.1 min
+2026-11-28 23:25:47 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L04-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 202/402, elapsed 5.1 min, ETA 5.1 min
+2026-11-28 23:25:50 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L05-P: 50 vectors (1 reused) build 0.24s extract 2.54s (fwd 2.49s) peak alloc 3.94 GB | shard 203/402, elapsed 5.2 min, ETA 5.0 min
+2026-11-28 23:25:53 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L06-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 204/402, elapsed 5.2 min, ETA 5.0 min
+2026-11-28 23:25:55 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L07-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 205/402, elapsed 5.2 min, ETA 5.0 min
+2026-11-28 23:25:58 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L08-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 206/402, elapsed 5.3 min, ETA 5.0 min
+2026-11-28 23:26:01 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L09-P: 50 vectors (0 reused) build 0.25s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 207/402, elapsed 5.3 min, ETA 5.0 min
+2026-11-28 23:26:04 [extract] [smollm2-1.7b-instruct] bbh/V5.1-JDC-C-L10-P: 50 vectors (1 reused) build 0.25s extract 2.53s (fwd 2.48s) peak alloc 3.94 GB | shard 208/402, elapsed 5.4 min, ETA 5.0 min
+2026-11-28 23:26:07 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L01-P: 50 vectors (0 reused) build 0.24s extract 2.57s (fwd 2.52s) peak alloc 3.94 GB | shard 209/402, elapsed 5.4 min, ETA 5.0 min
+2026-11-28 23:26:10 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L02-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.54s) peak alloc 3.94 GB | shard 210/402, elapsed 5.5 min, ETA 5.0 min
+2026-11-28 23:26:13 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L03-P: 50 vectors (1 reused) build 0.25s extract 2.60s (fwd 2.53s) peak alloc 3.94 GB | shard 211/402, elapsed 5.5 min, ETA 5.0 min
+2026-11-28 23:26:15 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L04-P: 50 vectors (0 reused) build 0.25s extract 2.62s (fwd 2.55s) peak alloc 3.94 GB | shard 212/402, elapsed 5.6 min, ETA 5.0 min
+2026-11-28 23:26:18 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L05-P: 50 vectors (0 reused) build 0.25s extract 2.63s (fwd 2.56s) peak alloc 3.94 GB | shard 213/402, elapsed 5.6 min, ETA 5.0 min
+2026-11-28 23:26:21 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L06-P: 50 vectors (0 reused) build 0.25s extract 2.62s (fwd 2.55s) peak alloc 3.94 GB | shard 214/402, elapsed 5.7 min, ETA 5.0 min
+2026-11-28 23:26:24 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L07-P: 50 vectors (0 reused) build 0.25s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 215/402, elapsed 5.7 min, ETA 5.0 min
+2026-11-28 23:26:27 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L08-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 216/402, elapsed 5.8 min, ETA 5.0 min
+2026-11-28 23:26:30 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L09-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 217/402, elapsed 5.8 min, ETA 5.0 min
+2026-11-28 23:26:33 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-A-L10-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 218/402, elapsed 5.9 min, ETA 5.0 min
+2026-11-28 23:26:36 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L01-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.54s) peak alloc 3.94 GB | shard 219/402, elapsed 5.9 min, ETA 4.9 min
+2026-11-28 23:26:38 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L02-P: 50 vectors (0 reused) build 0.27s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 220/402, elapsed 6.0 min, ETA 4.9 min
+2026-11-28 23:26:41 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L03-P: 50 vectors (1 reused) build 0.24s extract 2.51s (fwd 2.46s) peak alloc 3.94 GB | shard 221/402, elapsed 6.0 min, ETA 4.9 min
+2026-11-28 23:26:44 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L04-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.54s) peak alloc 3.94 GB | shard 222/402, elapsed 6.1 min, ETA 4.9 min
+2026-11-28 23:26:47 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L05-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 223/402, elapsed 6.1 min, ETA 4.9 min
+2026-11-28 23:26:50 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L06-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.54s) peak alloc 3.94 GB | shard 224/402, elapsed 6.2 min, ETA 4.9 min
+2026-11-28 23:26:53 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L07-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 225/402, elapsed 6.2 min, ETA 4.9 min
+2026-11-28 23:26:56 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L08-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 226/402, elapsed 6.2 min, ETA 4.9 min
+2026-11-28 23:26:58 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L09-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.54s) peak alloc 3.94 GB | shard 227/402, elapsed 6.3 min, ETA 4.9 min
+2026-11-28 23:27:01 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-B-L10-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 228/402, elapsed 6.3 min, ETA 4.8 min
+2026-11-28 23:27:04 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L01-P: 50 vectors (0 reused) build 0.25s extract 2.57s (fwd 2.52s) peak alloc 3.94 GB | shard 229/402, elapsed 6.4 min, ETA 4.8 min
+2026-11-28 23:27:07 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L02-P: 50 vectors (0 reused) build 0.24s extract 2.57s (fwd 2.52s) peak alloc 3.94 GB | shard 230/402, elapsed 6.4 min, ETA 4.8 min
+2026-11-28 23:27:10 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L03-P: 50 vectors (1 reused) build 0.24s extract 2.54s (fwd 2.49s) peak alloc 3.94 GB | shard 231/402, elapsed 6.5 min, ETA 4.8 min
+2026-11-28 23:27:13 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L04-P: 50 vectors (0 reused) build 0.25s extract 2.59s (fwd 2.53s) peak alloc 3.94 GB | shard 232/402, elapsed 6.5 min, ETA 4.8 min
+2026-11-28 23:27:16 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L05-P: 50 vectors (0 reused) build 0.24s extract 2.57s (fwd 2.52s) peak alloc 3.94 GB | shard 233/402, elapsed 6.6 min, ETA 4.8 min
+2026-11-28 23:27:18 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L06-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 234/402, elapsed 6.6 min, ETA 4.8 min
+2026-11-28 23:27:21 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L07-P: 50 vectors (1 reused) build 0.25s extract 2.53s (fwd 2.48s) peak alloc 3.94 GB | shard 235/402, elapsed 6.7 min, ETA 4.7 min
+2026-11-28 23:27:24 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L08-P: 50 vectors (0 reused) build 0.24s extract 2.58s (fwd 2.53s) peak alloc 3.94 GB | shard 236/402, elapsed 6.7 min, ETA 4.7 min
+2026-11-28 23:27:27 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L09-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.53s) peak alloc 3.94 GB | shard 237/402, elapsed 6.8 min, ETA 4.7 min
+2026-11-28 23:27:30 [extract] [smollm2-1.7b-instruct] bbh/V5.1-COR-C-L10-P: 50 vectors (0 reused) build 0.24s extract 2.57s (fwd 2.52s) peak alloc 3.94 GB | shard 238/402, elapsed 6.8 min, ETA 4.7 min
+2026-11-28 23:27:33 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L01-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 239/402, elapsed 6.9 min, ETA 4.7 min
+2026-11-28 23:27:35 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L02-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 240/402, elapsed 6.9 min, ETA 4.7 min
+2026-11-28 23:27:38 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L03-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 241/402, elapsed 7.0 min, ETA 4.6 min
+2026-11-28 23:27:41 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L04-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 242/402, elapsed 7.0 min, ETA 4.6 min
+2026-11-28 23:27:44 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L05-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.55s) peak alloc 3.94 GB | shard 243/402, elapsed 7.1 min, ETA 4.6 min
+2026-11-28 23:27:47 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L06-P: 50 vectors (0 reused) build 0.26s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 244/402, elapsed 7.1 min, ETA 4.6 min
+2026-11-28 23:27:50 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L07-P: 50 vectors (0 reused) build 0.24s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 245/402, elapsed 7.2 min, ETA 4.6 min
+2026-11-28 23:27:53 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L08-P: 50 vectors (0 reused) build 0.24s extract 2.63s (fwd 2.58s) peak alloc 3.94 GB | shard 246/402, elapsed 7.2 min, ETA 4.6 min
+2026-11-28 23:27:56 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L09-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.55s) peak alloc 3.94 GB | shard 247/402, elapsed 7.2 min, ETA 4.5 min
+2026-11-28 23:27:58 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-A-L10-P: 50 vectors (1 reused) build 0.25s extract 2.55s (fwd 2.50s) peak alloc 3.94 GB | shard 248/402, elapsed 7.3 min, ETA 4.5 min
+2026-11-28 23:28:01 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L01-P: 50 vectors (0 reused) build 0.25s extract 2.60s (fwd 2.54s) peak alloc 3.94 GB | shard 249/402, elapsed 7.3 min, ETA 4.5 min
+2026-11-28 23:28:04 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L02-P: 50 vectors (0 reused) build 0.25s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 250/402, elapsed 7.4 min, ETA 4.5 min
+2026-11-28 23:28:07 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L03-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 251/402, elapsed 7.4 min, ETA 4.5 min
+2026-11-28 23:28:10 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L04-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 252/402, elapsed 7.5 min, ETA 4.5 min
+2026-11-28 23:28:13 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L05-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.55s) peak alloc 3.94 GB | shard 253/402, elapsed 7.5 min, ETA 4.4 min
+2026-11-28 23:28:16 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L06-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 254/402, elapsed 7.6 min, ETA 4.4 min
+2026-11-28 23:28:19 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L07-P: 50 vectors (1 reused) build 0.24s extract 2.57s (fwd 2.52s) peak alloc 3.94 GB | shard 255/402, elapsed 7.6 min, ETA 4.4 min
+2026-11-28 23:28:21 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L08-P: 50 vectors (0 reused) build 0.25s extract 2.60s (fwd 2.55s) peak alloc 3.94 GB | shard 256/402, elapsed 7.7 min, ETA 4.4 min
+2026-11-28 23:28:24 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L09-P: 50 vectors (0 reused) build 0.25s extract 2.60s (fwd 2.55s) peak alloc 3.94 GB | shard 257/402, elapsed 7.7 min, ETA 4.4 min
+2026-11-28 23:28:27 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-B-L10-P: 50 vectors (0 reused) build 0.24s extract 2.60s (fwd 2.56s) peak alloc 3.94 GB | shard 258/402, elapsed 7.8 min, ETA 4.3 min
+2026-11-28 23:28:30 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L01-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 259/402, elapsed 7.8 min, ETA 4.3 min
+2026-11-28 23:28:33 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L02-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 260/402, elapsed 7.9 min, ETA 4.3 min
+2026-11-28 23:28:36 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L03-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 261/402, elapsed 7.9 min, ETA 4.3 min
+2026-11-28 23:28:39 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L04-P: 50 vectors (0 reused) build 0.24s extract 2.59s (fwd 2.54s) peak alloc 3.94 GB | shard 262/402, elapsed 8.0 min, ETA 4.3 min
+2026-11-28 23:28:41 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L05-P: 50 vectors (1 reused) build 0.25s extract 2.48s (fwd 2.43s) peak alloc 3.94 GB | shard 263/402, elapsed 8.0 min, ETA 4.2 min
+2026-11-28 23:28:44 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L06-P: 50 vectors (0 reused) build 0.24s extract 2.61s (fwd 2.55s) peak alloc 3.94 GB | shard 264/402, elapsed 8.1 min, ETA 4.2 min
+2026-11-28 23:28:47 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L07-P: 50 vectors (0 reused) build 0.24s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 265/402, elapsed 8.1 min, ETA 4.2 min
+2026-11-28 23:28:50 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L08-P: 50 vectors (0 reused) build 0.24s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 266/402, elapsed 8.2 min, ETA 4.2 min
+2026-11-28 23:28:53 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L09-P: 50 vectors (0 reused) build 0.24s extract 2.62s (fwd 2.57s) peak alloc 3.94 GB | shard 267/402, elapsed 8.2 min, ETA 4.1 min
+2026-11-28 23:28:56 [extract] [smollm2-1.7b-instruct] bbh/V5.1-ERI-C-L10-P: 50 vectors (0 reused) build 0.25s extract 2.61s (fwd 2.56s) peak alloc 3.94 GB | shard 268/402, elapsed 8.3 min, ETA 4.1 min
+2026-11-28 23:29:11 [extract] [smollm2-1.7b-instruct] mmlu/BASE-HELPFUL: 200 vectors (0 reused) build 1.98s extract 13.55s (fwd 13.18s) peak alloc 4.64 GB | shard 269/402, elapsed 8.5 min, ETA 4.2 min
+2026-11-28 23:29:27 [extract] [smollm2-1.7b-instruct] mmlu/BASE-STEP: 200 vectors (0 reused) build 1.91s extract 13.35s (fwd 13.07s) peak alloc 4.64 GB | shard 270/402, elapsed 8.8 min, ETA 4.3 min
+2026-11-28 23:29:43 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-C: 200 vectors (2 reused) build 1.93s extract 14.02s (fwd 13.73s) peak alloc 4.65 GB | shard 271/402, elapsed 9.0 min, ETA 4.4 min
+2026-11-28 23:29:59 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-C: 200 vectors (2 reused) build 1.92s extract 14.03s (fwd 13.74s) peak alloc 4.65 GB | shard 272/402, elapsed 9.3 min, ETA 4.4 min
+2026-11-28 23:30:15 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-C: 200 vectors (2 reused) build 1.92s extract 13.93s (fwd 13.65s) peak alloc 4.65 GB | shard 273/402, elapsed 9.6 min, ETA 4.5 min
+2026-11-28 23:30:31 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-C: 200 vectors (1 reused) build 1.92s extract 14.07s (fwd 13.80s) peak alloc 4.65 GB | shard 274/402, elapsed 9.8 min, ETA 4.6 min
+2026-11-28 23:30:46 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-C: 200 vectors (2 reused) build 1.92s extract 13.92s (fwd 13.64s) peak alloc 4.65 GB | shard 275/402, elapsed 10.1 min, ETA 4.7 min
+2026-11-28 23:31:03 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-C: 200 vectors (1 reused) build 1.92s extract 14.05s (fwd 13.78s) peak alloc 4.65 GB | shard 276/402, elapsed 10.4 min, ETA 4.7 min
+2026-11-28 23:31:18 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-C: 200 vectors (2 reused) build 1.92s extract 13.93s (fwd 13.64s) peak alloc 4.65 GB | shard 277/402, elapsed 10.6 min, ETA 4.8 min
+2026-11-28 23:31:34 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-C: 200 vectors (2 reused) build 1.92s extract 14.05s (fwd 13.77s) peak alloc 4.65 GB | shard 278/402, elapsed 10.9 min, ETA 4.9 min
+2026-11-28 23:31:50 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-C: 200 vectors (1 reused) build 1.92s extract 14.02s (fwd 13.74s) peak alloc 4.65 GB | shard 279/402, elapsed 11.2 min, ETA 4.9 min
+2026-11-28 23:32:06 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-C: 200 vectors (2 reused) build 1.91s extract 14.01s (fwd 13.74s) peak alloc 4.65 GB | shard 280/402, elapsed 11.4 min, ETA 5.0 min
+2026-11-28 23:32:22 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-C: 200 vectors (1 reused) build 1.93s extract 14.11s (fwd 13.83s) peak alloc 4.65 GB | shard 281/402, elapsed 11.7 min, ETA 5.0 min
+2026-11-28 23:32:38 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-C: 200 vectors (2 reused) build 1.93s extract 14.04s (fwd 13.76s) peak alloc 4.65 GB | shard 282/402, elapsed 12.0 min, ETA 5.1 min
+2026-11-28 23:32:55 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L01-P: 200 vectors (0 reused) build 1.93s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 283/402, elapsed 12.2 min, ETA 5.1 min
+2026-11-28 23:33:11 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L02-P: 200 vectors (0 reused) build 1.93s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 284/402, elapsed 12.5 min, ETA 5.2 min
+2026-11-28 23:33:27 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L03-P: 200 vectors (1 reused) build 1.92s extract 14.08s (fwd 13.80s) peak alloc 4.65 GB | shard 285/402, elapsed 12.8 min, ETA 5.2 min
+2026-11-28 23:33:43 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L04-P: 200 vectors (0 reused) build 1.91s extract 14.12s (fwd 13.84s) peak alloc 4.65 GB | shard 286/402, elapsed 13.0 min, ETA 5.3 min
+2026-11-28 23:33:59 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L05-P: 200 vectors (0 reused) build 1.92s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 287/402, elapsed 13.3 min, ETA 5.3 min
+2026-11-28 23:34:15 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L06-P: 200 vectors (0 reused) build 1.91s extract 14.14s (fwd 13.86s) peak alloc 4.65 GB | shard 288/402, elapsed 13.6 min, ETA 5.4 min
+2026-11-28 23:34:31 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L07-P: 200 vectors (0 reused) build 1.91s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 289/402, elapsed 13.8 min, ETA 5.4 min
+2026-11-28 23:34:47 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L08-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.88s) peak alloc 4.65 GB | shard 290/402, elapsed 14.1 min, ETA 5.4 min
+2026-11-28 23:35:03 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L09-P: 200 vectors (0 reused) build 1.94s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 291/402, elapsed 14.4 min, ETA 5.5 min
+2026-11-28 23:35:19 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-A-L10-P: 200 vectors (1 reused) build 1.92s extract 14.11s (fwd 13.83s) peak alloc 4.65 GB | shard 292/402, elapsed 14.6 min, ETA 5.5 min
+2026-11-28 23:35:35 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L01-P: 200 vectors (0 reused) build 1.91s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 293/402, elapsed 14.9 min, ETA 5.5 min
+2026-11-28 23:35:52 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L02-P: 200 vectors (0 reused) build 1.94s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 294/402, elapsed 15.2 min, ETA 5.6 min
+2026-11-28 23:36:08 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L03-P: 200 vectors (1 reused) build 2.10s extract 14.07s (fwd 13.79s) peak alloc 4.65 GB | shard 295/402, elapsed 15.5 min, ETA 5.6 min
+2026-11-28 23:36:24 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L04-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.87s) peak alloc 4.65 GB | shard 296/402, elapsed 15.7 min, ETA 5.6 min
+2026-11-28 23:36:40 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L05-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 297/402, elapsed 16.0 min, ETA 5.7 min
+2026-11-28 23:36:56 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L06-P: 200 vectors (0 reused) build 1.91s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 298/402, elapsed 16.3 min, ETA 5.7 min
+2026-11-28 23:37:12 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L07-P: 200 vectors (1 reused) build 1.92s extract 14.11s (fwd 13.82s) peak alloc 4.65 GB | shard 299/402, elapsed 16.5 min, ETA 5.7 min
+2026-11-28 23:37:28 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L08-P: 200 vectors (0 reused) build 1.91s extract 14.10s (fwd 13.82s) peak alloc 4.65 GB | shard 300/402, elapsed 16.8 min, ETA 5.7 min
+2026-11-28 23:37:44 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L09-P: 200 vectors (0 reused) build 1.93s extract 14.14s (fwd 13.86s) peak alloc 4.65 GB | shard 301/402, elapsed 17.1 min, ETA 5.7 min
+2026-11-28 23:38:00 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-B-L10-P: 200 vectors (0 reused) build 1.91s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 302/402, elapsed 17.3 min, ETA 5.7 min
+2026-11-28 23:38:17 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L01-P: 200 vectors (0 reused) build 1.92s extract 14.18s (fwd 13.90s) peak alloc 4.65 GB | shard 303/402, elapsed 17.6 min, ETA 5.7 min
+2026-11-28 23:38:33 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L02-P: 200 vectors (0 reused) build 1.93s extract 14.18s (fwd 13.89s) peak alloc 4.65 GB | shard 304/402, elapsed 17.9 min, ETA 5.8 min
+2026-11-28 23:38:49 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L03-P: 200 vectors (1 reused) build 1.95s extract 14.00s (fwd 13.72s) peak alloc 4.65 GB | shard 305/402, elapsed 18.1 min, ETA 5.8 min
+2026-11-28 23:39:05 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L04-P: 200 vectors (0 reused) build 1.92s extract 14.15s (fwd 13.86s) peak alloc 4.65 GB | shard 306/402, elapsed 18.4 min, ETA 5.8 min
+2026-11-28 23:39:21 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L05-P: 200 vectors (0 reused) build 1.92s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 307/402, elapsed 18.7 min, ETA 5.8 min
+2026-11-28 23:39:37 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L06-P: 200 vectors (0 reused) build 1.92s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 308/402, elapsed 18.9 min, ETA 5.8 min
+2026-11-28 23:39:53 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L07-P: 200 vectors (1 reused) build 1.92s extract 14.11s (fwd 13.82s) peak alloc 4.65 GB | shard 309/402, elapsed 19.2 min, ETA 5.8 min
+2026-11-28 23:40:09 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L08-P: 200 vectors (0 reused) build 1.91s extract 14.19s (fwd 13.91s) peak alloc 4.65 GB | shard 310/402, elapsed 19.5 min, ETA 5.8 min
+2026-11-28 23:40:25 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L09-P: 200 vectors (0 reused) build 1.92s extract 14.18s (fwd 13.90s) peak alloc 4.65 GB | shard 311/402, elapsed 19.7 min, ETA 5.8 min
+2026-11-28 23:40:41 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-SCT-C-L10-P: 200 vectors (0 reused) build 1.93s extract 14.18s (fwd 13.89s) peak alloc 4.65 GB | shard 312/402, elapsed 20.0 min, ETA 5.8 min
+2026-11-28 23:40:58 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L01-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 313/402, elapsed 20.3 min, ETA 5.8 min
+2026-11-28 23:41:14 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L02-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 314/402, elapsed 20.5 min, ETA 5.8 min
+2026-11-28 23:41:30 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L03-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 315/402, elapsed 20.8 min, ETA 5.7 min
+2026-11-28 23:41:46 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L04-P: 200 vectors (0 reused) build 1.95s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 316/402, elapsed 21.1 min, ETA 5.7 min
+2026-11-28 23:42:02 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L05-P: 200 vectors (0 reused) build 1.93s extract 14.17s (fwd 13.88s) peak alloc 4.65 GB | shard 317/402, elapsed 21.4 min, ETA 5.7 min
+2026-11-28 23:42:18 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L06-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 318/402, elapsed 21.6 min, ETA 5.7 min
+2026-11-28 23:42:34 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L07-P: 200 vectors (1 reused) build 1.93s extract 14.10s (fwd 13.82s) peak alloc 4.65 GB | shard 319/402, elapsed 21.9 min, ETA 5.7 min
+2026-11-28 23:42:50 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L08-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.89s) peak alloc 4.65 GB | shard 320/402, elapsed 22.2 min, ETA 5.7 min
+2026-11-28 23:43:07 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L09-P: 200 vectors (0 reused) build 1.92s extract 14.18s (fwd 13.90s) peak alloc 4.65 GB | shard 321/402, elapsed 22.4 min, ETA 5.7 min
+2026-11-28 23:43:23 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-A-L10-P: 200 vectors (0 reused) build 1.91s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 322/402, elapsed 22.7 min, ETA 5.6 min
+2026-11-28 23:43:39 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L01-P: 200 vectors (1 reused) build 1.93s extract 14.07s (fwd 13.80s) peak alloc 4.65 GB | shard 323/402, elapsed 23.0 min, ETA 5.6 min
+2026-11-28 23:43:55 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L02-P: 200 vectors (0 reused) build 1.92s extract 14.15s (fwd 13.88s) peak alloc 4.65 GB | shard 324/402, elapsed 23.2 min, ETA 5.6 min
+2026-11-28 23:44:11 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L03-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 325/402, elapsed 23.5 min, ETA 5.6 min
+2026-11-28 23:44:27 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L04-P: 200 vectors (0 reused) build 1.91s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 326/402, elapsed 23.8 min, ETA 5.5 min
+2026-11-28 23:44:43 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L05-P: 200 vectors (1 reused) build 1.92s extract 14.05s (fwd 13.77s) peak alloc 4.65 GB | shard 327/402, elapsed 24.0 min, ETA 5.5 min
+2026-11-28 23:44:59 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L06-P: 200 vectors (0 reused) build 1.93s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 328/402, elapsed 24.3 min, ETA 5.5 min
+2026-11-28 23:45:15 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L07-P: 200 vectors (0 reused) build 1.94s extract 14.14s (fwd 13.86s) peak alloc 4.65 GB | shard 329/402, elapsed 24.6 min, ETA 5.5 min
+2026-11-28 23:45:31 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L08-P: 200 vectors (0 reused) build 1.93s extract 14.14s (fwd 13.86s) peak alloc 4.65 GB | shard 330/402, elapsed 24.8 min, ETA 5.4 min
+2026-11-28 23:45:48 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L09-P: 200 vectors (0 reused) build 1.93s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 331/402, elapsed 25.1 min, ETA 5.4 min
+2026-11-28 23:46:04 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-B-L10-P: 200 vectors (0 reused) build 1.92s extract 14.14s (fwd 13.86s) peak alloc 4.65 GB | shard 332/402, elapsed 25.4 min, ETA 5.4 min
+2026-11-28 23:46:20 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L01-P: 200 vectors (1 reused) build 1.91s extract 14.10s (fwd 13.82s) peak alloc 4.65 GB | shard 333/402, elapsed 25.6 min, ETA 5.3 min
+2026-11-28 23:46:36 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L02-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 334/402, elapsed 25.9 min, ETA 5.3 min
+2026-11-28 23:46:52 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L03-P: 200 vectors (0 reused) build 1.92s extract 14.18s (fwd 13.89s) peak alloc 4.65 GB | shard 335/402, elapsed 26.2 min, ETA 5.2 min
+2026-11-28 23:47:08 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L04-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 336/402, elapsed 26.5 min, ETA 5.2 min
+2026-11-28 23:47:24 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L05-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 337/402, elapsed 26.7 min, ETA 5.2 min
+2026-11-28 23:47:40 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L06-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.88s) peak alloc 4.65 GB | shard 338/402, elapsed 27.0 min, ETA 5.1 min
+2026-11-28 23:47:56 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L07-P: 200 vectors (0 reused) build 1.93s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 339/402, elapsed 27.3 min, ETA 5.1 min
+2026-11-28 23:48:13 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L08-P: 200 vectors (0 reused) build 1.93s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 340/402, elapsed 27.5 min, ETA 5.0 min
+2026-11-28 23:48:29 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L09-P: 200 vectors (0 reused) build 1.91s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 341/402, elapsed 27.8 min, ETA 5.0 min
+2026-11-28 23:48:45 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-JDC-C-L10-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.87s) peak alloc 4.65 GB | shard 342/402, elapsed 28.1 min, ETA 4.9 min
+2026-11-28 23:49:01 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L01-P: 200 vectors (0 reused) build 1.92s extract 14.09s (fwd 13.81s) peak alloc 4.65 GB | shard 343/402, elapsed 28.3 min, ETA 4.9 min
+2026-11-28 23:49:17 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L02-P: 200 vectors (0 reused) build 1.92s extract 14.06s (fwd 13.78s) peak alloc 4.65 GB | shard 344/402, elapsed 28.6 min, ETA 4.8 min
+2026-11-28 23:49:33 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L03-P: 200 vectors (0 reused) build 1.93s extract 14.12s (fwd 13.83s) peak alloc 4.65 GB | shard 345/402, elapsed 28.9 min, ETA 4.8 min
+2026-11-28 23:49:49 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L04-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 346/402, elapsed 29.1 min, ETA 4.7 min
+2026-11-28 23:50:05 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L05-P: 200 vectors (1 reused) build 1.93s extract 14.08s (fwd 13.80s) peak alloc 4.65 GB | shard 347/402, elapsed 29.4 min, ETA 4.7 min
+2026-11-28 23:50:21 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L06-P: 200 vectors (0 reused) build 1.92s extract 14.12s (fwd 13.84s) peak alloc 4.65 GB | shard 348/402, elapsed 29.7 min, ETA 4.6 min
+2026-11-28 23:50:37 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L07-P: 200 vectors (0 reused) build 1.93s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 349/402, elapsed 29.9 min, ETA 4.5 min
+2026-11-28 23:50:54 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L08-P: 200 vectors (0 reused) build 2.12s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 350/402, elapsed 30.2 min, ETA 4.5 min
+2026-11-28 23:51:10 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L09-P: 200 vectors (0 reused) build 1.94s extract 14.11s (fwd 13.83s) peak alloc 4.65 GB | shard 351/402, elapsed 30.5 min, ETA 4.4 min
+2026-11-28 23:51:26 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-A-L10-P: 200 vectors (1 reused) build 1.93s extract 13.96s (fwd 13.68s) peak alloc 4.65 GB | shard 352/402, elapsed 30.7 min, ETA 4.4 min
+2026-11-28 23:51:42 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L01-P: 200 vectors (0 reused) build 1.94s extract 14.11s (fwd 13.83s) peak alloc 4.65 GB | shard 353/402, elapsed 31.0 min, ETA 4.3 min
+2026-11-28 23:51:58 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L02-P: 200 vectors (0 reused) build 1.93s extract 14.15s (fwd 13.87s) peak alloc 4.65 GB | shard 354/402, elapsed 31.3 min, ETA 4.2 min
+2026-11-28 23:52:14 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L03-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.87s) peak alloc 4.65 GB | shard 355/402, elapsed 31.6 min, ETA 4.2 min
+2026-11-28 23:52:30 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L04-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 356/402, elapsed 31.8 min, ETA 4.1 min
+2026-11-28 23:52:46 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L05-P: 200 vectors (1 reused) build 1.92s extract 14.12s (fwd 13.84s) peak alloc 4.65 GB | shard 357/402, elapsed 32.1 min, ETA 4.0 min
+2026-11-28 23:53:02 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L06-P: 200 vectors (0 reused) build 1.92s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 358/402, elapsed 32.4 min, ETA 4.0 min
+2026-11-28 23:53:18 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L07-P: 200 vectors (0 reused) build 1.92s extract 14.13s (fwd 13.84s) peak alloc 4.65 GB | shard 359/402, elapsed 32.6 min, ETA 3.9 min
+2026-11-28 23:53:34 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L08-P: 200 vectors (0 reused) build 1.92s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 360/402, elapsed 32.9 min, ETA 3.8 min
+2026-11-28 23:53:51 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L09-P: 200 vectors (0 reused) build 1.93s extract 14.14s (fwd 13.85s) peak alloc 4.65 GB | shard 361/402, elapsed 33.2 min, ETA 3.8 min
+2026-11-28 23:54:07 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-B-L10-P: 200 vectors (1 reused) build 1.92s extract 14.08s (fwd 13.80s) peak alloc 4.65 GB | shard 362/402, elapsed 33.4 min, ETA 3.7 min
+2026-11-28 23:54:23 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L01-P: 200 vectors (0 reused) build 1.92s extract 14.09s (fwd 13.81s) peak alloc 4.65 GB | shard 363/402, elapsed 33.7 min, ETA 3.6 min
+2026-11-28 23:54:39 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L02-P: 200 vectors (0 reused) build 1.92s extract 14.07s (fwd 13.79s) peak alloc 4.65 GB | shard 364/402, elapsed 34.0 min, ETA 3.5 min
+2026-11-28 23:54:55 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L03-P: 200 vectors (0 reused) build 1.92s extract 14.09s (fwd 13.81s) peak alloc 4.65 GB | shard 365/402, elapsed 34.2 min, ETA 3.5 min
+2026-11-28 23:55:11 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L04-P: 200 vectors (0 reused) build 1.93s extract 14.10s (fwd 13.82s) peak alloc 4.65 GB | shard 366/402, elapsed 34.5 min, ETA 3.4 min
+2026-11-28 23:55:27 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L05-P: 200 vectors (0 reused) build 1.92s extract 14.08s (fwd 13.80s) peak alloc 4.65 GB | shard 367/402, elapsed 34.8 min, ETA 3.3 min
+2026-11-28 23:55:43 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L06-P: 200 vectors (0 reused) build 1.94s extract 14.13s (fwd 13.84s) peak alloc 4.65 GB | shard 368/402, elapsed 35.0 min, ETA 3.2 min
+2026-11-28 23:55:59 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L07-P: 200 vectors (0 reused) build 1.92s extract 14.13s (fwd 13.85s) peak alloc 4.65 GB | shard 369/402, elapsed 35.3 min, ETA 3.2 min
+2026-11-28 23:56:15 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L08-P: 200 vectors (0 reused) build 1.92s extract 14.10s (fwd 13.82s) peak alloc 4.65 GB | shard 370/402, elapsed 35.6 min, ETA 3.1 min
+2026-11-28 23:56:31 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L09-P: 200 vectors (0 reused) build 1.93s extract 14.11s (fwd 13.83s) peak alloc 4.65 GB | shard 371/402, elapsed 35.8 min, ETA 3.0 min
+2026-11-28 23:56:47 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-COR-C-L10-P: 200 vectors (1 reused) build 1.94s extract 14.00s (fwd 13.72s) peak alloc 4.65 GB | shard 372/402, elapsed 36.1 min, ETA 2.9 min
+2026-11-28 23:57:03 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L01-P: 200 vectors (1 reused) build 1.92s extract 14.10s (fwd 13.82s) peak alloc 4.65 GB | shard 373/402, elapsed 36.4 min, ETA 2.8 min
+2026-11-28 23:57:19 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L02-P: 200 vectors (0 reused) build 1.91s extract 14.17s (fwd 13.88s) peak alloc 4.65 GB | shard 374/402, elapsed 36.6 min, ETA 2.7 min
+2026-11-28 23:57:35 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L03-P: 200 vectors (0 reused) build 1.91s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 375/402, elapsed 36.9 min, ETA 2.7 min
+2026-11-28 23:57:52 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L04-P: 200 vectors (0 reused) build 1.92s extract 14.21s (fwd 13.90s) peak alloc 4.65 GB | shard 376/402, elapsed 37.2 min, ETA 2.6 min
+2026-11-28 23:58:08 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L05-P: 200 vectors (1 reused) build 1.93s extract 14.08s (fwd 13.80s) peak alloc 4.65 GB | shard 377/402, elapsed 37.4 min, ETA 2.5 min
+2026-11-28 23:58:24 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L06-P: 200 vectors (0 reused) build 1.93s extract 14.19s (fwd 13.90s) peak alloc 4.65 GB | shard 378/402, elapsed 37.7 min, ETA 2.4 min
+2026-11-28 23:58:40 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L07-P: 200 vectors (0 reused) build 1.93s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 379/402, elapsed 38.0 min, ETA 2.3 min
+2026-11-28 23:58:56 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L08-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 380/402, elapsed 38.3 min, ETA 2.2 min
+2026-11-28 23:59:12 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L09-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 381/402, elapsed 38.5 min, ETA 2.1 min
+2026-11-28 23:59:28 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-A-L10-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 382/402, elapsed 38.8 min, ETA 2.0 min
+2026-11-28 23:59:44 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L01-P: 200 vectors (0 reused) build 1.94s extract 14.14s (fwd 13.86s) peak alloc 4.65 GB | shard 383/402, elapsed 39.1 min, ETA 1.9 min
+2026-11-29 00:00:01 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L02-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.87s) peak alloc 4.65 GB | shard 384/402, elapsed 39.3 min, ETA 1.8 min
+2026-11-29 00:00:17 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L03-P: 200 vectors (1 reused) build 1.93s extract 14.10s (fwd 13.81s) peak alloc 4.65 GB | shard 385/402, elapsed 39.6 min, ETA 1.7 min
+2026-11-29 00:00:33 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L04-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.87s) peak alloc 4.65 GB | shard 386/402, elapsed 39.9 min, ETA 1.7 min
+2026-11-29 00:00:49 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L05-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 387/402, elapsed 40.1 min, ETA 1.6 min
+2026-11-29 00:01:05 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L06-P: 200 vectors (0 reused) build 1.93s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 388/402, elapsed 40.4 min, ETA 1.5 min
+2026-11-29 00:01:21 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L07-P: 200 vectors (0 reused) build 1.92s extract 14.18s (fwd 13.90s) peak alloc 4.65 GB | shard 389/402, elapsed 40.7 min, ETA 1.4 min
+2026-11-29 00:01:37 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L08-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 390/402, elapsed 40.9 min, ETA 1.3 min
+2026-11-29 00:01:53 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L09-P: 200 vectors (0 reused) build 1.91s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 391/402, elapsed 41.2 min, ETA 1.2 min
+2026-11-29 00:02:10 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-B-L10-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 392/402, elapsed 41.5 min, ETA 1.1 min
+2026-11-29 00:02:26 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L01-P: 200 vectors (1 reused) build 1.92s extract 14.11s (fwd 13.83s) peak alloc 4.65 GB | shard 393/402, elapsed 41.7 min, ETA 1.0 min
+2026-11-29 00:02:42 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L02-P: 200 vectors (0 reused) build 1.92s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 394/402, elapsed 42.0 min, ETA 0.9 min
+2026-11-29 00:02:58 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L03-P: 200 vectors (0 reused) build 1.94s extract 14.16s (fwd 13.88s) peak alloc 4.65 GB | shard 395/402, elapsed 42.3 min, ETA 0.7 min
+2026-11-29 00:03:14 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L04-P: 200 vectors (0 reused) build 1.93s extract 14.18s (fwd 13.89s) peak alloc 4.65 GB | shard 396/402, elapsed 42.6 min, ETA 0.6 min
+2026-11-29 00:03:30 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L05-P: 200 vectors (0 reused) build 1.94s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 397/402, elapsed 42.8 min, ETA 0.5 min
+2026-11-29 00:03:46 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L06-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 398/402, elapsed 43.1 min, ETA 0.4 min
+2026-11-29 00:04:02 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L07-P: 200 vectors (1 reused) build 1.93s extract 14.14s (fwd 13.86s) peak alloc 4.65 GB | shard 399/402, elapsed 43.4 min, ETA 0.3 min
+2026-11-29 00:04:18 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L08-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 400/402, elapsed 43.6 min, ETA 0.2 min
+2026-11-29 00:04:35 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L09-P: 200 vectors (0 reused) build 1.91s extract 14.18s (fwd 13.90s) peak alloc 4.65 GB | shard 401/402, elapsed 43.9 min, ETA 0.1 min
+2026-11-29 00:04:51 [extract] [smollm2-1.7b-instruct] mmlu/V5.1-ERI-C-L10-P: 200 vectors (0 reused) build 1.92s extract 14.17s (fwd 13.89s) peak alloc 4.65 GB | shard 402/402, elapsed 44.2 min, ETA 0.0 min
+2026-11-29 00:04:51 [extract] [smollm2-1.7b-instruct] process done: 402 shards in 44.2 min (process 44.7 min)
+2026-11-29 00:04:52 [extract] [smollm2-1.7b-instruct] subprocess exit 0 after 44.7 min
+2026-11-29 00:04:52 [extract] [qwen2.5-3b-instruct] launching extraction subprocess (attempt 1)
+2026-11-29 00:04:53 [extract] [qwen2.5-3b-instruct] resume check: 0 valid shards, 402 to extract (0 invalid)
+2026-11-29 00:04:53 [extract] [qwen2.5-3b-instruct] reusable verified vectors: 100 {'full_scanner_pilot_100': {'valid': 100, 'rejected': 0, 'overlap_bit_identical': 0}}
+2026-11-29 00:04:58 [extract] [qwen2.5-3b-instruct] loaded in 4.2s; 36 layers, hidden_states[24], dim 2048, dtype torch.float16; guard fraction 0.8798 (limit 10.5 GB, base 0.52 GB)
+2026-11-29 00:05:22 [extract] [qwen2.5-3b-instruct] prepared lm-eval tasks for ['ifeval', 'bbh', 'mmlu'] in 24.1s
+2026-11-29 00:05:22 [extract] [qwen2.5-3b-instruct] preflight ifeval: longest context 151 tokens (V5.1-SCT-C-L09-P) -> ok; peak allocated 6.26 GB, reserved 6.37 GB, device 6.90 GB
+2026-11-29 00:05:23 [extract] [qwen2.5-3b-instruct] preflight bbh: longest context 1186 tokens (V5.1-SCT-C-L09-P) -> ok; peak allocated 6.77 GB, reserved 7.14 GB, device 7.67 GB
+2026-11-29 00:05:26 [extract] [qwen2.5-3b-instruct] preflight mmlu: longest context 3022 tokens (V5.1-SCT-C-L09-P) -> ok; peak allocated 8.23 GB, reserved 9.38 GB, device 9.91 GB
+2026-11-29 00:05:30 [extract] [qwen2.5-3b-instruct] ifeval/BASE-HELPFUL: 50 vectors (0 reused) build 0.04s extract 1.71s (fwd 1.67s) peak alloc 6.24 GB | shard 1/402, elapsed 0.0 min, ETA 11.9 min
+2026-11-29 00:05:32 [extract] [qwen2.5-3b-instruct] ifeval/BASE-STEP: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.65s) peak alloc 6.24 GB | shard 2/402, elapsed 0.1 min, ETA 11.8 min
+2026-11-29 00:05:33 [extract] [qwen2.5-3b-instruct] reuse recheck full_scanner_pilot_100 ('ifeval', 'ifeval', 453, 'V5.1-SCT-A-C'): bit-identical to fresh forward pass
+2026-11-29 00:05:34 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-C: 50 vectors (1 reused) build 0.04s extract 1.71s (fwd 1.64s) peak alloc 6.26 GB | shard 3/402, elapsed 0.1 min, ETA 11.8 min
+2026-11-29 00:05:35 [extract] [qwen2.5-3b-instruct] reuse recheck full_scanner_pilot_100 ('ifeval', 'ifeval', 207, 'V5.1-SCT-B-C'): bit-identical to fresh forward pass
+2026-11-29 00:05:36 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-C: 50 vectors (1 reused) build 0.04s extract 1.68s (fwd 1.61s) peak alloc 6.26 GB | shard 4/402, elapsed 0.1 min, ETA 11.7 min
+2026-11-29 00:05:36 [extract] [qwen2.5-3b-instruct] reuse recheck full_scanner_pilot_100 ('ifeval', 'ifeval', 142, 'V5.1-SCT-C-C'): bit-identical to fresh forward pass
+2026-11-29 00:05:37 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-C: 50 vectors (2 reused) build 0.04s extract 1.65s (fwd 1.58s) peak alloc 6.26 GB | shard 5/402, elapsed 0.1 min, ETA 11.6 min
+2026-11-29 00:05:39 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-C: 50 vectors (1 reused) build 0.04s extract 1.66s (fwd 1.63s) peak alloc 6.26 GB | shard 6/402, elapsed 0.2 min, ETA 11.6 min
+2026-11-29 00:05:41 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-C: 50 vectors (1 reused) build 0.04s extract 1.66s (fwd 1.62s) peak alloc 6.26 GB | shard 7/402, elapsed 0.2 min, ETA 11.5 min
+2026-11-29 00:05:43 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-C: 50 vectors (1 reused) build 0.04s extract 1.65s (fwd 1.61s) peak alloc 6.26 GB | shard 8/402, elapsed 0.2 min, ETA 11.5 min
+2026-11-29 00:05:44 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-C: 50 vectors (1 reused) build 0.04s extract 1.65s (fwd 1.61s) peak alloc 6.26 GB | shard 9/402, elapsed 0.3 min, ETA 11.4 min
+2026-11-29 00:05:46 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-C: 50 vectors (1 reused) build 0.05s extract 1.67s (fwd 1.63s) peak alloc 6.26 GB | shard 10/402, elapsed 0.3 min, ETA 11.4 min
+2026-11-29 00:05:48 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-C: 50 vectors (1 reused) build 0.04s extract 1.64s (fwd 1.61s) peak alloc 6.26 GB | shard 11/402, elapsed 0.3 min, ETA 11.4 min
+2026-11-29 00:05:50 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-C: 50 vectors (2 reused) build 0.04s extract 1.64s (fwd 1.60s) peak alloc 6.26 GB | shard 12/402, elapsed 0.3 min, ETA 11.3 min
+2026-11-29 00:05:51 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-C: 50 vectors (2 reused) build 0.04s extract 1.62s (fwd 1.59s) peak alloc 6.26 GB | shard 13/402, elapsed 0.4 min, ETA 11.3 min
+2026-11-29 00:05:53 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-C: 50 vectors (1 reused) build 0.04s extract 1.65s (fwd 1.62s) peak alloc 6.26 GB | shard 14/402, elapsed 0.4 min, ETA 11.2 min
+2026-11-29 00:05:55 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L01-P: 50 vectors (1 reused) build 0.04s extract 1.66s (fwd 1.62s) peak alloc 6.26 GB | shard 15/402, elapsed 0.4 min, ETA 11.2 min
+2026-11-29 00:05:56 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L02-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 16/402, elapsed 0.5 min, ETA 11.2 min
+2026-11-29 00:05:58 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L03-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 17/402, elapsed 0.5 min, ETA 11.2 min
+2026-11-29 00:06:00 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L04-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 18/402, elapsed 0.5 min, ETA 11.1 min
+2026-11-29 00:06:02 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L05-P: 50 vectors (0 reused) build 0.05s extract 1.68s (fwd 1.65s) peak alloc 6.26 GB | shard 19/402, elapsed 0.6 min, ETA 11.1 min
+2026-11-29 00:06:04 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L06-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 20/402, elapsed 0.6 min, ETA 11.1 min
+2026-11-29 00:06:05 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L07-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 21/402, elapsed 0.6 min, ETA 11.1 min
+2026-11-29 00:06:07 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L08-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 22/402, elapsed 0.6 min, ETA 11.0 min
+2026-11-29 00:06:09 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L09-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 23/402, elapsed 0.7 min, ETA 11.0 min
+2026-11-29 00:06:11 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-A-L10-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 24/402, elapsed 0.7 min, ETA 11.0 min
+2026-11-29 00:06:12 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L01-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 25/402, elapsed 0.7 min, ETA 11.0 min
+2026-11-29 00:06:14 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L02-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 26/402, elapsed 0.8 min, ETA 10.9 min
+2026-11-29 00:06:16 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L03-P: 50 vectors (0 reused) build 0.04s extract 1.70s (fwd 1.66s) peak alloc 6.26 GB | shard 27/402, elapsed 0.8 min, ETA 10.9 min
+2026-11-29 00:06:18 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L04-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 28/402, elapsed 0.8 min, ETA 10.9 min
+2026-11-29 00:06:19 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L05-P: 50 vectors (1 reused) build 0.04s extract 1.64s (fwd 1.60s) peak alloc 6.26 GB | shard 29/402, elapsed 0.8 min, ETA 10.8 min
+2026-11-29 00:06:21 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L06-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 30/402, elapsed 0.9 min, ETA 10.8 min
+2026-11-29 00:06:23 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L07-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 31/402, elapsed 0.9 min, ETA 10.8 min
+2026-11-29 00:06:25 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L08-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 32/402, elapsed 0.9 min, ETA 10.8 min
+2026-11-29 00:06:26 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L09-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 33/402, elapsed 1.0 min, ETA 10.7 min
+2026-11-29 00:06:28 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-B-L10-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 34/402, elapsed 1.0 min, ETA 10.7 min
+2026-11-29 00:06:30 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L01-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 35/402, elapsed 1.0 min, ETA 10.7 min
+2026-11-29 00:06:32 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L02-P: 50 vectors (0 reused) build 0.04s extract 1.70s (fwd 1.66s) peak alloc 6.26 GB | shard 36/402, elapsed 1.0 min, ETA 10.7 min
+2026-11-29 00:06:33 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L03-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 37/402, elapsed 1.1 min, ETA 10.6 min
+2026-11-29 00:06:35 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L04-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 38/402, elapsed 1.1 min, ETA 10.6 min
+2026-11-29 00:06:37 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L05-P: 50 vectors (1 reused) build 0.04s extract 1.64s (fwd 1.61s) peak alloc 6.26 GB | shard 39/402, elapsed 1.1 min, ETA 10.6 min
+2026-11-29 00:06:39 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L06-P: 50 vectors (0 reused) build 0.05s extract 1.68s (fwd 1.65s) peak alloc 6.26 GB | shard 40/402, elapsed 1.2 min, ETA 10.5 min
+2026-11-29 00:06:40 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L07-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.65s) peak alloc 6.26 GB | shard 41/402, elapsed 1.2 min, ETA 10.5 min
+2026-11-29 00:06:42 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L08-P: 50 vectors (0 reused) build 0.04s extract 1.70s (fwd 1.66s) peak alloc 6.26 GB | shard 42/402, elapsed 1.2 min, ETA 10.5 min
+2026-11-29 00:06:44 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L09-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 43/402, elapsed 1.3 min, ETA 10.5 min
+2026-11-29 00:06:46 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-SCT-C-L10-P: 50 vectors (1 reused) build 0.04s extract 1.66s (fwd 1.62s) peak alloc 6.26 GB | shard 44/402, elapsed 1.3 min, ETA 10.4 min
+2026-11-29 00:06:47 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L01-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 45/402, elapsed 1.3 min, ETA 10.4 min
+2026-11-29 00:06:49 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L02-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 46/402, elapsed 1.3 min, ETA 10.4 min
+2026-11-29 00:06:51 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L03-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.63s) peak alloc 6.26 GB | shard 47/402, elapsed 1.4 min, ETA 10.3 min
+2026-11-29 00:06:53 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L04-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 48/402, elapsed 1.4 min, ETA 10.3 min
+2026-11-29 00:06:54 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L05-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.66s) peak alloc 6.26 GB | shard 49/402, elapsed 1.4 min, ETA 10.3 min
+2026-11-29 00:06:56 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L06-P: 50 vectors (0 reused) build 0.04s extract 1.70s (fwd 1.66s) peak alloc 6.26 GB | shard 50/402, elapsed 1.5 min, ETA 10.3 min
+2026-11-29 00:06:58 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L07-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 51/402, elapsed 1.5 min, ETA 10.2 min
+2026-11-29 00:07:00 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L08-P: 50 vectors (0 reused) build 0.04s extract 1.70s (fwd 1.66s) peak alloc 6.26 GB | shard 52/402, elapsed 1.5 min, ETA 10.2 min
+2026-11-29 00:07:01 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L09-P: 50 vectors (0 reused) build 0.04s extract 1.72s (fwd 1.68s) peak alloc 6.26 GB | shard 53/402, elapsed 1.5 min, ETA 10.2 min
+2026-11-29 00:07:03 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-A-L10-P: 50 vectors (1 reused) build 0.05s extract 1.64s (fwd 1.60s) peak alloc 6.26 GB | shard 54/402, elapsed 1.6 min, ETA 10.1 min
+2026-11-29 00:07:05 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L01-P: 50 vectors (0 reused) build 0.04s extract 1.70s (fwd 1.66s) peak alloc 6.26 GB | shard 55/402, elapsed 1.6 min, ETA 10.1 min
+2026-11-29 00:07:07 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L02-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.66s) peak alloc 6.26 GB | shard 56/402, elapsed 1.6 min, ETA 10.1 min
+2026-11-29 00:07:08 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L03-P: 50 vectors (1 reused) build 0.04s extract 1.66s (fwd 1.62s) peak alloc 6.26 GB | shard 57/402, elapsed 1.7 min, ETA 10.1 min
+2026-11-29 00:07:10 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L04-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 58/402, elapsed 1.7 min, ETA 10.0 min
+2026-11-29 00:07:12 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L05-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 59/402, elapsed 1.7 min, ETA 10.0 min
+2026-11-29 00:07:14 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L06-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 60/402, elapsed 1.7 min, ETA 10.0 min
+2026-11-29 00:07:15 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L07-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 61/402, elapsed 1.8 min, ETA 9.9 min
+2026-11-29 00:07:17 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L08-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 62/402, elapsed 1.8 min, ETA 9.9 min
+2026-11-29 00:07:19 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L09-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 63/402, elapsed 1.8 min, ETA 9.9 min
+2026-11-29 00:07:21 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-B-L10-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 64/402, elapsed 1.9 min, ETA 9.9 min
+2026-11-29 00:07:22 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L01-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 65/402, elapsed 1.9 min, ETA 9.8 min
+2026-11-29 00:07:24 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L02-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 66/402, elapsed 1.9 min, ETA 9.8 min
+2026-11-29 00:07:26 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L03-P: 50 vectors (1 reused) build 0.04s extract 1.66s (fwd 1.62s) peak alloc 6.26 GB | shard 67/402, elapsed 2.0 min, ETA 9.8 min
+2026-11-29 00:07:28 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L04-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 68/402, elapsed 2.0 min, ETA 9.7 min
+2026-11-29 00:07:29 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L05-P: 50 vectors (0 reused) build 0.05s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 69/402, elapsed 2.0 min, ETA 9.7 min
+2026-11-29 00:07:31 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L06-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 70/402, elapsed 2.0 min, ETA 9.7 min
+2026-11-29 00:07:33 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L07-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 71/402, elapsed 2.1 min, ETA 9.7 min
+2026-11-29 00:07:35 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L08-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.63s) peak alloc 6.26 GB | shard 72/402, elapsed 2.1 min, ETA 9.6 min
+2026-11-29 00:07:36 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L09-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 73/402, elapsed 2.1 min, ETA 9.6 min
+2026-11-29 00:07:38 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-JDC-C-L10-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 74/402, elapsed 2.2 min, ETA 9.6 min
+2026-11-29 00:07:40 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L01-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.25 GB | shard 75/402, elapsed 2.2 min, ETA 9.5 min
+2026-11-29 00:07:42 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L02-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.25 GB | shard 76/402, elapsed 2.2 min, ETA 9.5 min
+2026-11-29 00:07:43 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L03-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.66s) peak alloc 6.25 GB | shard 77/402, elapsed 2.2 min, ETA 9.5 min
+2026-11-29 00:07:45 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L04-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.66s) peak alloc 6.26 GB | shard 78/402, elapsed 2.3 min, ETA 9.4 min
+2026-11-29 00:07:47 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L05-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 79/402, elapsed 2.3 min, ETA 9.4 min
+2026-11-29 00:07:49 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L06-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 80/402, elapsed 2.3 min, ETA 9.4 min
+2026-11-29 00:07:50 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L07-P: 50 vectors (1 reused) build 0.04s extract 1.67s (fwd 1.63s) peak alloc 6.26 GB | shard 81/402, elapsed 2.4 min, ETA 9.4 min
+2026-11-29 00:07:52 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L08-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 82/402, elapsed 2.4 min, ETA 9.3 min
+2026-11-29 00:07:54 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L09-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.63s) peak alloc 6.25 GB | shard 83/402, elapsed 2.4 min, ETA 9.3 min
+2026-11-29 00:07:56 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-A-L10-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.25 GB | shard 84/402, elapsed 2.4 min, ETA 9.3 min
+2026-11-29 00:07:57 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L01-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.25 GB | shard 85/402, elapsed 2.5 min, ETA 9.2 min
+2026-11-29 00:07:59 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L02-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.65s) peak alloc 6.26 GB | shard 86/402, elapsed 2.5 min, ETA 9.2 min
+2026-11-29 00:08:01 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L03-P: 50 vectors (0 reused) build 0.05s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 87/402, elapsed 2.5 min, ETA 9.2 min
+2026-11-29 00:08:03 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L04-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 88/402, elapsed 2.6 min, ETA 9.2 min
+2026-11-29 00:08:04 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L05-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 89/402, elapsed 2.6 min, ETA 9.1 min
+2026-11-29 00:08:06 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L06-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 90/402, elapsed 2.6 min, ETA 9.1 min
+2026-11-29 00:08:08 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L07-P: 50 vectors (1 reused) build 0.04s extract 1.66s (fwd 1.62s) peak alloc 6.26 GB | shard 91/402, elapsed 2.7 min, ETA 9.1 min
+2026-11-29 00:08:10 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L08-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 92/402, elapsed 2.7 min, ETA 9.0 min
+2026-11-29 00:08:11 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L09-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 93/402, elapsed 2.7 min, ETA 9.0 min
+2026-11-29 00:08:13 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-B-L10-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.66s) peak alloc 6.26 GB | shard 94/402, elapsed 2.7 min, ETA 9.0 min
+2026-11-29 00:08:15 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L01-P: 50 vectors (1 reused) build 0.04s extract 1.65s (fwd 1.61s) peak alloc 6.25 GB | shard 95/402, elapsed 2.8 min, ETA 9.0 min
+2026-11-29 00:08:17 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L02-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.25 GB | shard 96/402, elapsed 2.8 min, ETA 8.9 min
+2026-11-29 00:08:18 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L03-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.25 GB | shard 97/402, elapsed 2.8 min, ETA 8.9 min
+2026-11-29 00:08:20 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L04-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 98/402, elapsed 2.9 min, ETA 8.9 min
+2026-11-29 00:08:22 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L05-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.63s) peak alloc 6.25 GB | shard 99/402, elapsed 2.9 min, ETA 8.8 min
+2026-11-29 00:08:24 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L06-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 100/402, elapsed 2.9 min, ETA 8.8 min
+2026-11-29 00:08:25 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L07-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 101/402, elapsed 2.9 min, ETA 8.8 min
+2026-11-29 00:08:27 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L08-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 102/402, elapsed 3.0 min, ETA 8.7 min
+2026-11-29 00:08:29 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L09-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 103/402, elapsed 3.0 min, ETA 8.7 min
+2026-11-29 00:08:31 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-COR-C-L10-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.25 GB | shard 104/402, elapsed 3.0 min, ETA 8.7 min
+2026-11-29 00:08:32 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L01-P: 50 vectors (0 reused) build 0.04s extract 1.67s (fwd 1.64s) peak alloc 6.26 GB | shard 105/402, elapsed 3.1 min, ETA 8.7 min
+2026-11-29 00:08:34 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L02-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 106/402, elapsed 3.1 min, ETA 8.6 min
+2026-11-29 00:08:36 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L03-P: 50 vectors (1 reused) build 0.04s extract 1.65s (fwd 1.61s) peak alloc 6.26 GB | shard 107/402, elapsed 3.1 min, ETA 8.6 min
+2026-11-29 00:08:38 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L04-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 108/402, elapsed 3.1 min, ETA 8.6 min
+2026-11-29 00:08:39 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L05-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 109/402, elapsed 3.2 min, ETA 8.5 min
+2026-11-29 00:08:41 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L06-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.64s) peak alloc 6.26 GB | shard 110/402, elapsed 3.2 min, ETA 8.5 min
+2026-11-29 00:08:43 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L07-P: 50 vectors (1 reused) build 0.04s extract 1.64s (fwd 1.60s) peak alloc 6.26 GB | shard 111/402, elapsed 3.2 min, ETA 8.5 min
+2026-11-29 00:08:45 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L08-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.65s) peak alloc 6.26 GB | shard 112/402, elapsed 3.3 min, ETA 8.5 min
+2026-11-29 00:08:46 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L09-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 113/402, elapsed 3.3 min, ETA 8.4 min
+2026-11-29 00:08:48 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-A-L10-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 114/402, elapsed 3.3 min, ETA 8.4 min
+2026-11-29 00:08:50 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L01-P: 50 vectors (1 reused) build 0.04s extract 1.67s (fwd 1.63s) peak alloc 6.26 GB | shard 115/402, elapsed 3.4 min, ETA 8.4 min
+2026-11-29 00:08:52 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L02-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.65s) peak alloc 6.26 GB | shard 116/402, elapsed 3.4 min, ETA 8.3 min
+2026-11-29 00:08:53 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L03-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 117/402, elapsed 3.4 min, ETA 8.3 min
+2026-11-29 00:08:55 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L04-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.66s) peak alloc 6.26 GB | shard 118/402, elapsed 3.4 min, ETA 8.3 min
+2026-11-29 00:08:57 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L05-P: 50 vectors (1 reused) build 0.04s extract 1.65s (fwd 1.62s) peak alloc 6.26 GB | shard 119/402, elapsed 3.5 min, ETA 8.3 min
+2026-11-29 00:08:59 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L06-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 120/402, elapsed 3.5 min, ETA 8.2 min
+2026-11-29 00:09:00 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L07-P: 50 vectors (0 reused) build 0.04s extract 1.70s (fwd 1.66s) peak alloc 6.26 GB | shard 121/402, elapsed 3.5 min, ETA 8.2 min
+2026-11-29 00:09:02 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L08-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 122/402, elapsed 3.6 min, ETA 8.2 min
+2026-11-29 00:09:04 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L09-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 123/402, elapsed 3.6 min, ETA 8.1 min
+2026-11-29 00:09:06 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-B-L10-P: 50 vectors (0 reused) build 0.04s extract 1.68s (fwd 1.65s) peak alloc 6.26 GB | shard 124/402, elapsed 3.6 min, ETA 8.1 min
+2026-11-29 00:09:07 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L01-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 125/402, elapsed 3.6 min, ETA 8.1 min
+2026-11-29 00:09:09 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L02-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 126/402, elapsed 3.7 min, ETA 8.1 min
+2026-11-29 00:09:11 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L03-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 127/402, elapsed 3.7 min, ETA 8.0 min
+2026-11-29 00:09:13 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L04-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 128/402, elapsed 3.7 min, ETA 8.0 min
+2026-11-29 00:09:15 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L05-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 129/402, elapsed 3.8 min, ETA 8.0 min
+2026-11-29 00:09:16 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L06-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 130/402, elapsed 3.8 min, ETA 7.9 min
+2026-11-29 00:09:18 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L07-P: 50 vectors (0 reused) build 0.04s extract 1.70s (fwd 1.66s) peak alloc 6.26 GB | shard 131/402, elapsed 3.8 min, ETA 7.9 min
+2026-11-29 00:09:20 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L08-P: 50 vectors (0 reused) build 0.04s extract 1.73s (fwd 1.68s) peak alloc 6.26 GB | shard 132/402, elapsed 3.9 min, ETA 7.9 min
+2026-11-29 00:09:22 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L09-P: 50 vectors (0 reused) build 0.04s extract 1.69s (fwd 1.65s) peak alloc 6.26 GB | shard 133/402, elapsed 3.9 min, ETA 7.9 min
+2026-11-29 00:09:23 [extract] [qwen2.5-3b-instruct] ifeval/V5.1-ERI-C-L10-P: 50 vectors (1 reused) build 0.04s extract 1.64s (fwd 1.61s) peak alloc 6.26 GB | shard 134/402, elapsed 3.9 min, ETA 7.8 min
+2026-11-29 00:09:29 [extract] [qwen2.5-3b-instruct] bbh/BASE-HELPFUL: 50 vectors (0 reused) build 0.25s extract 5.00s (fwd 4.95s) peak alloc 6.75 GB | shard 135/402, elapsed 4.0 min, ETA 7.9 min
+2026-11-29 00:09:34 [extract] [qwen2.5-3b-instruct] bbh/BASE-STEP: 50 vectors (0 reused) build 0.24s extract 5.02s (fwd 4.97s) peak alloc 6.75 GB | shard 136/402, elapsed 4.1 min, ETA 8.0 min
+2026-11-29 00:09:39 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-C: 50 vectors (1 reused) build 0.24s extract 5.20s (fwd 5.15s) peak alloc 6.76 GB | shard 137/402, elapsed 4.2 min, ETA 8.1 min
+2026-11-29 00:09:45 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-C: 50 vectors (1 reused) build 0.24s extract 5.22s (fwd 5.17s) peak alloc 6.76 GB | shard 138/402, elapsed 4.3 min, ETA 8.2 min
+2026-11-29 00:09:50 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-C: 50 vectors (1 reused) build 0.24s extract 5.31s (fwd 5.26s) peak alloc 6.77 GB | shard 139/402, elapsed 4.4 min, ETA 8.3 min
+2026-11-29 00:09:56 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-C: 50 vectors (2 reused) build 0.24s extract 5.19s (fwd 5.14s) peak alloc 6.76 GB | shard 140/402, elapsed 4.5 min, ETA 8.3 min
+2026-11-29 00:10:01 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-C: 50 vectors (1 reused) build 0.24s extract 5.29s (fwd 5.23s) peak alloc 6.76 GB | shard 141/402, elapsed 4.5 min, ETA 8.4 min
+2026-11-29 00:10:07 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-C: 50 vectors (2 reused) build 0.24s extract 5.09s (fwd 5.04s) peak alloc 6.76 GB | shard 142/402, elapsed 4.6 min, ETA 8.5 min
+2026-11-29 00:10:12 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-C: 50 vectors (1 reused) build 0.24s extract 5.30s (fwd 5.25s) peak alloc 6.76 GB | shard 143/402, elapsed 4.7 min, ETA 8.6 min
+2026-11-29 00:10:18 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-C: 50 vectors (1 reused) build 0.24s extract 5.17s (fwd 5.12s) peak alloc 6.76 GB | shard 144/402, elapsed 4.8 min, ETA 8.6 min
+2026-11-29 00:10:23 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-C: 50 vectors (2 reused) build 0.24s extract 5.15s (fwd 5.10s) peak alloc 6.76 GB | shard 145/402, elapsed 4.9 min, ETA 8.7 min
+2026-11-29 00:10:29 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-C: 50 vectors (1 reused) build 0.24s extract 5.26s (fwd 5.20s) peak alloc 6.77 GB | shard 146/402, elapsed 5.0 min, ETA 8.8 min
+2026-11-29 00:10:34 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-C: 50 vectors (1 reused) build 0.24s extract 5.25s (fwd 5.20s) peak alloc 6.76 GB | shard 147/402, elapsed 5.1 min, ETA 8.8 min
+2026-11-29 00:10:40 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-C: 50 vectors (1 reused) build 0.24s extract 5.11s (fwd 5.06s) peak alloc 6.77 GB | shard 148/402, elapsed 5.2 min, ETA 8.9 min
+2026-11-29 00:10:45 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L01-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 149/402, elapsed 5.3 min, ETA 9.0 min
+2026-11-29 00:10:51 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L02-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 150/402, elapsed 5.4 min, ETA 9.0 min
+2026-11-29 00:10:57 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L03-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 151/402, elapsed 5.5 min, ETA 9.1 min
+2026-11-29 00:11:02 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L04-P: 50 vectors (0 reused) build 0.25s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 152/402, elapsed 5.6 min, ETA 9.1 min
+2026-11-29 00:11:08 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L05-P: 50 vectors (0 reused) build 0.25s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 153/402, elapsed 5.7 min, ETA 9.2 min
+2026-11-29 00:11:13 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L06-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 154/402, elapsed 5.7 min, ETA 9.3 min
+2026-11-29 00:11:19 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L07-P: 50 vectors (1 reused) build 0.24s extract 5.19s (fwd 5.14s) peak alloc 6.76 GB | shard 155/402, elapsed 5.8 min, ETA 9.3 min
+2026-11-29 00:11:24 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L08-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 156/402, elapsed 5.9 min, ETA 9.4 min
+2026-11-29 00:11:30 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L09-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 157/402, elapsed 6.0 min, ETA 9.4 min
+2026-11-29 00:11:36 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-A-L10-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 158/402, elapsed 6.1 min, ETA 9.4 min
+2026-11-29 00:11:41 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L01-P: 50 vectors (1 reused) build 0.24s extract 5.23s (fwd 5.17s) peak alloc 6.76 GB | shard 159/402, elapsed 6.2 min, ETA 9.5 min
+2026-11-29 00:11:47 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L02-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 160/402, elapsed 6.3 min, ETA 9.5 min
+2026-11-29 00:11:52 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L03-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 161/402, elapsed 6.4 min, ETA 9.6 min
+2026-11-29 00:11:58 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L04-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 162/402, elapsed 6.5 min, ETA 9.6 min
+2026-11-29 00:12:04 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L05-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 163/402, elapsed 6.6 min, ETA 9.7 min
+2026-11-29 00:12:09 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L06-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 164/402, elapsed 6.7 min, ETA 9.7 min
+2026-11-29 00:12:15 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L07-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 165/402, elapsed 6.8 min, ETA 9.7 min
+2026-11-29 00:12:21 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L08-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 166/402, elapsed 6.9 min, ETA 9.8 min
+2026-11-29 00:12:26 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L09-P: 50 vectors (0 reused) build 0.26s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 167/402, elapsed 7.0 min, ETA 9.8 min
+2026-11-29 00:12:32 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-B-L10-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.32s) peak alloc 6.77 GB | shard 168/402, elapsed 7.1 min, ETA 9.8 min
+2026-11-29 00:12:37 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L01-P: 50 vectors (1 reused) build 0.24s extract 5.32s (fwd 5.27s) peak alloc 6.77 GB | shard 169/402, elapsed 7.1 min, ETA 9.9 min
+2026-11-29 00:12:43 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L02-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.32s) peak alloc 6.77 GB | shard 170/402, elapsed 7.2 min, ETA 9.9 min
+2026-11-29 00:12:49 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L03-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 171/402, elapsed 7.3 min, ETA 9.9 min
+2026-11-29 00:12:54 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L04-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 172/402, elapsed 7.4 min, ETA 9.9 min
+2026-11-29 00:13:00 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L05-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 173/402, elapsed 7.5 min, ETA 10.0 min
+2026-11-29 00:13:06 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L06-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.31s) peak alloc 6.77 GB | shard 174/402, elapsed 7.6 min, ETA 10.0 min
+2026-11-29 00:13:11 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L07-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 175/402, elapsed 7.7 min, ETA 10.0 min
+2026-11-29 00:13:17 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L08-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.32s) peak alloc 6.77 GB | shard 176/402, elapsed 7.8 min, ETA 10.0 min
+2026-11-29 00:13:23 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L09-P: 50 vectors (0 reused) build 0.24s extract 5.39s (fwd 5.33s) peak alloc 6.77 GB | shard 177/402, elapsed 7.9 min, ETA 10.0 min
+2026-11-29 00:13:28 [extract] [qwen2.5-3b-instruct] bbh/V5.1-SCT-C-L10-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.33s) peak alloc 6.77 GB | shard 178/402, elapsed 8.0 min, ETA 10.1 min
+2026-11-29 00:13:34 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L01-P: 50 vectors (1 reused) build 0.24s extract 5.31s (fwd 5.25s) peak alloc 6.77 GB | shard 179/402, elapsed 8.1 min, ETA 10.1 min
+2026-11-29 00:13:39 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L02-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 180/402, elapsed 8.2 min, ETA 10.1 min
+2026-11-29 00:13:45 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L03-P: 50 vectors (0 reused) build 0.26s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 181/402, elapsed 8.3 min, ETA 10.1 min
+2026-11-29 00:13:51 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L04-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.32s) peak alloc 6.77 GB | shard 182/402, elapsed 8.4 min, ETA 10.1 min
+2026-11-29 00:13:56 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L05-P: 50 vectors (1 reused) build 0.24s extract 5.28s (fwd 5.23s) peak alloc 6.77 GB | shard 183/402, elapsed 8.5 min, ETA 10.1 min
+2026-11-29 00:14:02 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L06-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 184/402, elapsed 8.6 min, ETA 10.1 min
+2026-11-29 00:14:08 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L07-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 185/402, elapsed 8.6 min, ETA 10.1 min
+2026-11-29 00:14:13 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L08-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 186/402, elapsed 8.7 min, ETA 10.2 min
+2026-11-29 00:14:19 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L09-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 187/402, elapsed 8.8 min, ETA 10.2 min
+2026-11-29 00:14:24 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-A-L10-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 188/402, elapsed 8.9 min, ETA 10.2 min
+2026-11-29 00:14:30 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L01-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 189/402, elapsed 9.0 min, ETA 10.2 min
+2026-11-29 00:14:36 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L02-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 190/402, elapsed 9.1 min, ETA 10.2 min
+2026-11-29 00:14:41 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L03-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.32s) peak alloc 6.77 GB | shard 191/402, elapsed 9.2 min, ETA 10.2 min
+2026-11-29 00:14:47 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L04-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 192/402, elapsed 9.3 min, ETA 10.2 min
+2026-11-29 00:14:53 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L05-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 193/402, elapsed 9.4 min, ETA 10.2 min
+2026-11-29 00:14:58 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L06-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 194/402, elapsed 9.5 min, ETA 10.2 min
+2026-11-29 00:15:04 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L07-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 195/402, elapsed 9.6 min, ETA 10.2 min
+2026-11-29 00:15:09 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L08-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 196/402, elapsed 9.7 min, ETA 10.2 min
+2026-11-29 00:15:15 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L09-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 197/402, elapsed 9.8 min, ETA 10.2 min
+2026-11-29 00:15:21 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-B-L10-P: 50 vectors (1 reused) build 0.24s extract 5.28s (fwd 5.23s) peak alloc 6.76 GB | shard 198/402, elapsed 9.9 min, ETA 10.2 min
+2026-11-29 00:15:26 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L01-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 199/402, elapsed 10.0 min, ETA 10.2 min
+2026-11-29 00:15:32 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L02-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 200/402, elapsed 10.1 min, ETA 10.2 min
+2026-11-29 00:15:38 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L03-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 201/402, elapsed 10.1 min, ETA 10.1 min
+2026-11-29 00:15:43 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L04-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 202/402, elapsed 10.2 min, ETA 10.1 min
+2026-11-29 00:15:49 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L05-P: 50 vectors (1 reused) build 0.24s extract 5.24s (fwd 5.18s) peak alloc 6.76 GB | shard 203/402, elapsed 10.3 min, ETA 10.1 min
+2026-11-29 00:15:54 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L06-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 204/402, elapsed 10.4 min, ETA 10.1 min
+2026-11-29 00:16:00 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L07-P: 50 vectors (0 reused) build 0.24s extract 5.36s (fwd 5.30s) peak alloc 6.76 GB | shard 205/402, elapsed 10.5 min, ETA 10.1 min
+2026-11-29 00:16:06 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L08-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 206/402, elapsed 10.6 min, ETA 10.1 min
+2026-11-29 00:16:11 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L09-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 207/402, elapsed 10.7 min, ETA 10.1 min
+2026-11-29 00:16:17 [extract] [qwen2.5-3b-instruct] bbh/V5.1-JDC-C-L10-P: 50 vectors (1 reused) build 0.24s extract 5.20s (fwd 5.14s) peak alloc 6.76 GB | shard 208/402, elapsed 10.8 min, ETA 10.1 min
+2026-11-29 00:16:22 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L01-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.27s) peak alloc 6.76 GB | shard 209/402, elapsed 10.9 min, ETA 10.1 min
+2026-11-29 00:16:28 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L02-P: 50 vectors (0 reused) build 0.25s extract 5.32s (fwd 5.27s) peak alloc 6.76 GB | shard 210/402, elapsed 11.0 min, ETA 10.0 min
+2026-11-29 00:16:33 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L03-P: 50 vectors (1 reused) build 0.24s extract 5.29s (fwd 5.24s) peak alloc 6.76 GB | shard 211/402, elapsed 11.1 min, ETA 10.0 min
+2026-11-29 00:16:39 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L04-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 212/402, elapsed 11.2 min, ETA 10.0 min
+2026-11-29 00:16:45 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L05-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 213/402, elapsed 11.3 min, ETA 10.0 min
+2026-11-29 00:16:50 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L06-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 214/402, elapsed 11.4 min, ETA 10.0 min
+2026-11-29 00:16:56 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L07-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 215/402, elapsed 11.5 min, ETA 10.0 min
+2026-11-29 00:17:01 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L08-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 216/402, elapsed 11.5 min, ETA 9.9 min
+2026-11-29 00:17:07 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L09-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 217/402, elapsed 11.6 min, ETA 9.9 min
+2026-11-29 00:17:13 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-A-L10-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 218/402, elapsed 11.7 min, ETA 9.9 min
+2026-11-29 00:17:18 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L01-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 219/402, elapsed 11.8 min, ETA 9.9 min
+2026-11-29 00:17:24 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L02-P: 50 vectors (0 reused) build 0.25s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 220/402, elapsed 11.9 min, ETA 9.9 min
+2026-11-29 00:17:29 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L03-P: 50 vectors (1 reused) build 0.24s extract 5.18s (fwd 5.12s) peak alloc 6.76 GB | shard 221/402, elapsed 12.0 min, ETA 9.8 min
+2026-11-29 00:17:35 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L04-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 222/402, elapsed 12.1 min, ETA 9.8 min
+2026-11-29 00:17:40 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L05-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 223/402, elapsed 12.2 min, ETA 9.8 min
+2026-11-29 00:17:46 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L06-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 224/402, elapsed 12.3 min, ETA 9.8 min
+2026-11-29 00:17:52 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L07-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 225/402, elapsed 12.4 min, ETA 9.7 min
+2026-11-29 00:17:57 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L08-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 226/402, elapsed 12.5 min, ETA 9.7 min
+2026-11-29 00:18:03 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L09-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 227/402, elapsed 12.6 min, ETA 9.7 min
+2026-11-29 00:18:08 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-B-L10-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 228/402, elapsed 12.7 min, ETA 9.7 min
+2026-11-29 00:18:14 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L01-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.27s) peak alloc 6.76 GB | shard 229/402, elapsed 12.8 min, ETA 9.6 min
+2026-11-29 00:18:20 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L02-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 230/402, elapsed 12.9 min, ETA 9.6 min
+2026-11-29 00:18:25 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L03-P: 50 vectors (1 reused) build 0.24s extract 5.27s (fwd 5.22s) peak alloc 6.76 GB | shard 231/402, elapsed 12.9 min, ETA 9.6 min
+2026-11-29 00:18:31 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L04-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 232/402, elapsed 13.0 min, ETA 9.6 min
+2026-11-29 00:18:36 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L05-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 233/402, elapsed 13.1 min, ETA 9.5 min
+2026-11-29 00:18:42 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L06-P: 50 vectors (0 reused) build 0.25s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 234/402, elapsed 13.2 min, ETA 9.5 min
+2026-11-29 00:18:48 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L07-P: 50 vectors (1 reused) build 0.24s extract 5.22s (fwd 5.16s) peak alloc 6.76 GB | shard 235/402, elapsed 13.3 min, ETA 9.5 min
+2026-11-29 00:18:53 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L08-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.28s) peak alloc 6.76 GB | shard 236/402, elapsed 13.4 min, ETA 9.4 min
+2026-11-29 00:18:59 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L09-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 237/402, elapsed 13.5 min, ETA 9.4 min
+2026-11-29 00:19:04 [extract] [qwen2.5-3b-instruct] bbh/V5.1-COR-C-L10-P: 50 vectors (0 reused) build 0.24s extract 5.33s (fwd 5.28s) peak alloc 6.76 GB | shard 238/402, elapsed 13.6 min, ETA 9.4 min
+2026-11-29 00:19:10 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L01-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 239/402, elapsed 13.7 min, ETA 9.3 min
+2026-11-29 00:19:16 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L02-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 240/402, elapsed 13.8 min, ETA 9.3 min
+2026-11-29 00:19:21 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L03-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 241/402, elapsed 13.9 min, ETA 9.3 min
+2026-11-29 00:19:27 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L04-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 242/402, elapsed 14.0 min, ETA 9.2 min
+2026-11-29 00:19:32 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L05-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.31s) peak alloc 6.77 GB | shard 243/402, elapsed 14.1 min, ETA 9.2 min
+2026-11-29 00:19:38 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L06-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 244/402, elapsed 14.2 min, ETA 9.2 min
+2026-11-29 00:19:44 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L07-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 245/402, elapsed 14.3 min, ETA 9.1 min
+2026-11-29 00:19:49 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L08-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 246/402, elapsed 14.3 min, ETA 9.1 min
+2026-11-29 00:19:55 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L09-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.31s) peak alloc 6.77 GB | shard 247/402, elapsed 14.4 min, ETA 9.1 min
+2026-11-29 00:20:01 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-A-L10-P: 50 vectors (1 reused) build 0.24s extract 5.26s (fwd 5.20s) peak alloc 6.77 GB | shard 248/402, elapsed 14.5 min, ETA 9.0 min
+2026-11-29 00:20:06 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L01-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 249/402, elapsed 14.6 min, ETA 9.0 min
+2026-11-29 00:20:12 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L02-P: 50 vectors (0 reused) build 0.24s extract 5.34s (fwd 5.29s) peak alloc 6.76 GB | shard 250/402, elapsed 14.7 min, ETA 8.9 min
+2026-11-29 00:20:17 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L03-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 251/402, elapsed 14.8 min, ETA 8.9 min
+2026-11-29 00:20:23 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L04-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 252/402, elapsed 14.9 min, ETA 8.9 min
+2026-11-29 00:20:29 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L05-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.31s) peak alloc 6.77 GB | shard 253/402, elapsed 15.0 min, ETA 8.8 min
+2026-11-29 00:20:34 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L06-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 254/402, elapsed 15.1 min, ETA 8.8 min
+2026-11-29 00:20:40 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L07-P: 50 vectors (1 reused) build 0.24s extract 5.28s (fwd 5.22s) peak alloc 6.77 GB | shard 255/402, elapsed 15.2 min, ETA 8.8 min
+2026-11-29 00:20:46 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L08-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.32s) peak alloc 6.77 GB | shard 256/402, elapsed 15.3 min, ETA 8.7 min
+2026-11-29 00:20:51 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L09-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 257/402, elapsed 15.4 min, ETA 8.7 min
+2026-11-29 00:20:57 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-B-L10-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 258/402, elapsed 15.5 min, ETA 8.6 min
+2026-11-29 00:21:02 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L01-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.29s) peak alloc 6.76 GB | shard 259/402, elapsed 15.6 min, ETA 8.6 min
+2026-11-29 00:21:08 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L02-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 260/402, elapsed 15.7 min, ETA 8.6 min
+2026-11-29 00:21:14 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L03-P: 50 vectors (0 reused) build 0.24s extract 5.36s (fwd 5.30s) peak alloc 6.76 GB | shard 261/402, elapsed 15.8 min, ETA 8.5 min
+2026-11-29 00:21:19 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L04-P: 50 vectors (0 reused) build 0.24s extract 5.35s (fwd 5.30s) peak alloc 6.76 GB | shard 262/402, elapsed 15.8 min, ETA 8.5 min
+2026-11-29 00:21:25 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L05-P: 50 vectors (1 reused) build 0.24s extract 5.09s (fwd 5.04s) peak alloc 6.76 GB | shard 263/402, elapsed 15.9 min, ETA 8.4 min
+2026-11-29 00:21:30 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L06-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.32s) peak alloc 6.77 GB | shard 264/402, elapsed 16.0 min, ETA 8.4 min
+2026-11-29 00:21:36 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L07-P: 50 vectors (0 reused) build 0.26s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 265/402, elapsed 16.1 min, ETA 8.3 min
+2026-11-29 00:21:42 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L08-P: 50 vectors (0 reused) build 0.24s extract 5.38s (fwd 5.32s) peak alloc 6.77 GB | shard 266/402, elapsed 16.2 min, ETA 8.3 min
+2026-11-29 00:21:47 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L09-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 267/402, elapsed 16.3 min, ETA 8.2 min
+2026-11-29 00:21:53 [extract] [qwen2.5-3b-instruct] bbh/V5.1-ERI-C-L10-P: 50 vectors (0 reused) build 0.24s extract 5.37s (fwd 5.32s) peak alloc 6.77 GB | shard 268/402, elapsed 16.4 min, ETA 8.2 min
+2026-11-29 00:22:27 [extract] [qwen2.5-3b-instruct] mmlu/BASE-HELPFUL: 200 vectors (0 reused) build 1.89s extract 31.91s (fwd 31.60s) peak alloc 8.19 GB | shard 269/402, elapsed 17.0 min, ETA 8.4 min
+2026-11-29 00:23:01 [extract] [qwen2.5-3b-instruct] mmlu/BASE-STEP: 200 vectors (0 reused) build 1.91s extract 31.95s (fwd 31.65s) peak alloc 8.19 GB | shard 270/402, elapsed 17.5 min, ETA 8.6 min
+2026-11-29 00:23:36 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-C: 200 vectors (2 reused) build 1.91s extract 33.26s (fwd 32.95s) peak alloc 8.22 GB | shard 271/402, elapsed 18.1 min, ETA 8.8 min
+2026-11-29 00:24:11 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-C: 200 vectors (2 reused) build 1.90s extract 33.25s (fwd 32.94s) peak alloc 8.22 GB | shard 272/402, elapsed 18.7 min, ETA 8.9 min
+2026-11-29 00:24:46 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-C: 200 vectors (2 reused) build 1.89s extract 33.00s (fwd 32.69s) peak alloc 8.22 GB | shard 273/402, elapsed 19.3 min, ETA 9.1 min
+2026-11-29 00:25:21 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-C: 200 vectors (1 reused) build 1.90s extract 33.42s (fwd 33.11s) peak alloc 8.22 GB | shard 274/402, elapsed 19.9 min, ETA 9.3 min
+2026-11-29 00:25:56 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-C: 200 vectors (2 reused) build 1.89s extract 33.09s (fwd 32.77s) peak alloc 8.22 GB | shard 275/402, elapsed 20.5 min, ETA 9.4 min
+2026-11-29 00:26:32 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-C: 200 vectors (1 reused) build 1.91s extract 33.44s (fwd 33.12s) peak alloc 8.22 GB | shard 276/402, elapsed 21.1 min, ETA 9.6 min
+2026-11-29 00:27:06 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-C: 200 vectors (2 reused) build 1.90s extract 32.83s (fwd 32.51s) peak alloc 8.22 GB | shard 277/402, elapsed 21.6 min, ETA 9.8 min
+2026-11-29 00:27:42 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-C: 200 vectors (2 reused) build 1.90s extract 33.34s (fwd 33.02s) peak alloc 8.22 GB | shard 278/402, elapsed 22.2 min, ETA 9.9 min
+2026-11-29 00:28:17 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-C: 200 vectors (1 reused) build 1.90s extract 33.27s (fwd 32.96s) peak alloc 8.22 GB | shard 279/402, elapsed 22.8 min, ETA 10.1 min
+2026-11-29 00:28:52 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-C: 200 vectors (2 reused) build 1.89s extract 33.34s (fwd 33.02s) peak alloc 8.22 GB | shard 280/402, elapsed 23.4 min, ETA 10.2 min
+2026-11-29 00:29:28 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-C: 200 vectors (1 reused) build 1.92s extract 33.41s (fwd 33.09s) peak alloc 8.22 GB | shard 281/402, elapsed 24.0 min, ETA 10.3 min
+2026-11-29 00:30:03 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-C: 200 vectors (2 reused) build 1.90s extract 33.36s (fwd 33.04s) peak alloc 8.22 GB | shard 282/402, elapsed 24.6 min, ETA 10.5 min
+2026-11-29 00:30:38 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L01-P: 200 vectors (0 reused) build 1.91s extract 33.55s (fwd 33.24s) peak alloc 8.22 GB | shard 283/402, elapsed 25.2 min, ETA 10.6 min
+2026-11-29 00:31:14 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L02-P: 200 vectors (0 reused) build 1.92s extract 33.50s (fwd 33.18s) peak alloc 8.22 GB | shard 284/402, elapsed 25.8 min, ETA 10.7 min
+2026-11-29 00:31:49 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L03-P: 200 vectors (1 reused) build 1.91s extract 33.35s (fwd 33.04s) peak alloc 8.22 GB | shard 285/402, elapsed 26.3 min, ETA 10.8 min
+2026-11-29 00:32:25 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L04-P: 200 vectors (0 reused) build 1.91s extract 33.48s (fwd 33.16s) peak alloc 8.22 GB | shard 286/402, elapsed 26.9 min, ETA 10.9 min
+2026-11-29 00:33:00 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L05-P: 200 vectors (0 reused) build 1.92s extract 33.49s (fwd 33.17s) peak alloc 8.22 GB | shard 287/402, elapsed 27.5 min, ETA 11.0 min
+2026-11-29 00:33:35 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L06-P: 200 vectors (0 reused) build 1.90s extract 33.52s (fwd 33.20s) peak alloc 8.22 GB | shard 288/402, elapsed 28.1 min, ETA 11.1 min
+2026-11-29 00:34:11 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L07-P: 200 vectors (0 reused) build 1.89s extract 33.52s (fwd 33.20s) peak alloc 8.22 GB | shard 289/402, elapsed 28.7 min, ETA 11.2 min
+2026-11-29 00:34:46 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L08-P: 200 vectors (0 reused) build 1.90s extract 33.54s (fwd 33.23s) peak alloc 8.22 GB | shard 290/402, elapsed 29.3 min, ETA 11.3 min
+2026-11-29 00:35:22 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L09-P: 200 vectors (0 reused) build 1.90s extract 33.54s (fwd 33.22s) peak alloc 8.22 GB | shard 291/402, elapsed 29.9 min, ETA 11.4 min
+2026-11-29 00:35:57 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-A-L10-P: 200 vectors (1 reused) build 1.91s extract 33.48s (fwd 33.16s) peak alloc 8.22 GB | shard 292/402, elapsed 30.5 min, ETA 11.5 min
+2026-11-29 00:36:33 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L01-P: 200 vectors (0 reused) build 1.92s extract 33.55s (fwd 33.23s) peak alloc 8.22 GB | shard 293/402, elapsed 31.1 min, ETA 11.6 min
+2026-11-29 00:37:08 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L02-P: 200 vectors (0 reused) build 1.90s extract 33.54s (fwd 33.23s) peak alloc 8.22 GB | shard 294/402, elapsed 31.7 min, ETA 11.6 min
+2026-11-29 00:37:44 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L03-P: 200 vectors (1 reused) build 1.90s extract 33.40s (fwd 33.08s) peak alloc 8.22 GB | shard 295/402, elapsed 32.2 min, ETA 11.7 min
+2026-11-29 00:38:19 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L04-P: 200 vectors (0 reused) build 1.90s extract 33.52s (fwd 33.21s) peak alloc 8.22 GB | shard 296/402, elapsed 32.8 min, ETA 11.8 min
+2026-11-29 00:38:55 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L05-P: 200 vectors (0 reused) build 1.90s extract 33.52s (fwd 33.20s) peak alloc 8.22 GB | shard 297/402, elapsed 33.4 min, ETA 11.8 min
+2026-11-29 00:39:30 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L06-P: 200 vectors (0 reused) build 2.13s extract 33.52s (fwd 33.20s) peak alloc 8.22 GB | shard 298/402, elapsed 34.0 min, ETA 11.9 min
+2026-11-29 00:40:06 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L07-P: 200 vectors (1 reused) build 1.90s extract 33.43s (fwd 33.11s) peak alloc 8.22 GB | shard 299/402, elapsed 34.6 min, ETA 11.9 min
+2026-11-29 00:40:41 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L08-P: 200 vectors (0 reused) build 1.90s extract 33.47s (fwd 33.16s) peak alloc 8.22 GB | shard 300/402, elapsed 35.2 min, ETA 12.0 min
+2026-11-29 00:41:17 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L09-P: 200 vectors (0 reused) build 1.90s extract 33.52s (fwd 33.20s) peak alloc 8.22 GB | shard 301/402, elapsed 35.8 min, ETA 12.0 min
+2026-11-29 00:41:52 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-B-L10-P: 200 vectors (0 reused) build 1.90s extract 33.55s (fwd 33.24s) peak alloc 8.22 GB | shard 302/402, elapsed 36.4 min, ETA 12.0 min
+2026-11-29 00:42:28 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L01-P: 200 vectors (0 reused) build 1.91s extract 33.65s (fwd 33.33s) peak alloc 8.23 GB | shard 303/402, elapsed 37.0 min, ETA 12.1 min
+2026-11-29 00:43:03 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L02-P: 200 vectors (0 reused) build 1.90s extract 33.66s (fwd 33.34s) peak alloc 8.23 GB | shard 304/402, elapsed 37.6 min, ETA 12.1 min
+2026-11-29 00:43:38 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L03-P: 200 vectors (1 reused) build 1.89s extract 33.11s (fwd 32.79s) peak alloc 8.22 GB | shard 305/402, elapsed 38.2 min, ETA 12.1 min
+2026-11-29 00:44:14 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L04-P: 200 vectors (0 reused) build 1.92s extract 33.59s (fwd 33.28s) peak alloc 8.22 GB | shard 306/402, elapsed 38.8 min, ETA 12.2 min
+2026-11-29 00:44:49 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L05-P: 200 vectors (0 reused) build 1.89s extract 33.58s (fwd 33.26s) peak alloc 8.22 GB | shard 307/402, elapsed 39.3 min, ETA 12.2 min
+2026-11-29 00:45:25 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L06-P: 200 vectors (0 reused) build 1.91s extract 33.57s (fwd 33.25s) peak alloc 8.22 GB | shard 308/402, elapsed 39.9 min, ETA 12.2 min
+2026-11-29 00:46:00 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L07-P: 200 vectors (1 reused) build 1.90s extract 33.49s (fwd 33.17s) peak alloc 8.22 GB | shard 309/402, elapsed 40.5 min, ETA 12.2 min
+2026-11-29 00:46:36 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L08-P: 200 vectors (0 reused) build 1.91s extract 33.65s (fwd 33.33s) peak alloc 8.23 GB | shard 310/402, elapsed 41.1 min, ETA 12.2 min
+2026-11-29 00:47:11 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L09-P: 200 vectors (0 reused) build 1.90s extract 33.71s (fwd 33.39s) peak alloc 8.23 GB | shard 311/402, elapsed 41.7 min, ETA 12.2 min
+2026-11-29 00:47:47 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-SCT-C-L10-P: 200 vectors (0 reused) build 1.91s extract 33.71s (fwd 33.39s) peak alloc 8.23 GB | shard 312/402, elapsed 42.3 min, ETA 12.2 min
+2026-11-29 00:48:23 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L01-P: 200 vectors (0 reused) build 1.90s extract 33.59s (fwd 33.28s) peak alloc 8.22 GB | shard 313/402, elapsed 42.9 min, ETA 12.2 min
+2026-11-29 00:48:58 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L02-P: 200 vectors (0 reused) build 1.91s extract 33.56s (fwd 33.25s) peak alloc 8.22 GB | shard 314/402, elapsed 43.5 min, ETA 12.2 min
+2026-11-29 00:49:34 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L03-P: 200 vectors (0 reused) build 1.90s extract 33.60s (fwd 33.29s) peak alloc 8.22 GB | shard 315/402, elapsed 44.1 min, ETA 12.2 min
+2026-11-29 00:50:09 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L04-P: 200 vectors (0 reused) build 1.90s extract 33.66s (fwd 33.34s) peak alloc 8.23 GB | shard 316/402, elapsed 44.7 min, ETA 12.2 min
+2026-11-29 00:50:45 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L05-P: 200 vectors (0 reused) build 1.93s extract 33.66s (fwd 33.35s) peak alloc 8.23 GB | shard 317/402, elapsed 45.3 min, ETA 12.1 min
+2026-11-29 00:51:21 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L06-P: 200 vectors (0 reused) build 1.92s extract 33.68s (fwd 33.36s) peak alloc 8.23 GB | shard 318/402, elapsed 45.9 min, ETA 12.1 min
+2026-11-29 00:51:56 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L07-P: 200 vectors (1 reused) build 1.89s extract 33.46s (fwd 33.15s) peak alloc 8.22 GB | shard 319/402, elapsed 46.5 min, ETA 12.1 min
+2026-11-29 00:52:31 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L08-P: 200 vectors (0 reused) build 1.91s extract 33.59s (fwd 33.27s) peak alloc 8.22 GB | shard 320/402, elapsed 47.0 min, ETA 12.1 min
+2026-11-29 00:53:07 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L09-P: 200 vectors (0 reused) build 1.90s extract 33.57s (fwd 33.25s) peak alloc 8.22 GB | shard 321/402, elapsed 47.6 min, ETA 12.0 min
+2026-11-29 00:53:42 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-A-L10-P: 200 vectors (0 reused) build 1.90s extract 33.56s (fwd 33.25s) peak alloc 8.22 GB | shard 322/402, elapsed 48.2 min, ETA 12.0 min
+2026-11-29 00:54:18 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L01-P: 200 vectors (1 reused) build 1.91s extract 33.41s (fwd 33.09s) peak alloc 8.22 GB | shard 323/402, elapsed 48.8 min, ETA 11.9 min
+2026-11-29 00:54:53 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L02-P: 200 vectors (0 reused) build 1.90s extract 33.53s (fwd 33.21s) peak alloc 8.22 GB | shard 324/402, elapsed 49.4 min, ETA 11.9 min
+2026-11-29 00:55:29 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L03-P: 200 vectors (0 reused) build 1.91s extract 33.57s (fwd 33.25s) peak alloc 8.22 GB | shard 325/402, elapsed 50.0 min, ETA 11.8 min
+2026-11-29 00:56:04 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L04-P: 200 vectors (0 reused) build 1.92s extract 33.59s (fwd 33.27s) peak alloc 8.22 GB | shard 326/402, elapsed 50.6 min, ETA 11.8 min
+2026-11-29 00:56:40 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L05-P: 200 vectors (1 reused) build 1.91s extract 33.25s (fwd 32.93s) peak alloc 8.22 GB | shard 327/402, elapsed 51.2 min, ETA 11.7 min
+2026-11-29 00:57:15 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L06-P: 200 vectors (0 reused) build 1.91s extract 33.55s (fwd 33.22s) peak alloc 8.22 GB | shard 328/402, elapsed 51.8 min, ETA 11.7 min
+2026-11-29 00:57:51 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L07-P: 200 vectors (0 reused) build 1.91s extract 33.53s (fwd 33.21s) peak alloc 8.22 GB | shard 329/402, elapsed 52.4 min, ETA 11.6 min
+2026-11-29 00:58:26 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L08-P: 200 vectors (0 reused) build 1.92s extract 33.53s (fwd 33.21s) peak alloc 8.22 GB | shard 330/402, elapsed 53.0 min, ETA 11.6 min
+2026-11-29 00:59:02 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L09-P: 200 vectors (0 reused) build 1.91s extract 33.54s (fwd 33.22s) peak alloc 8.22 GB | shard 331/402, elapsed 53.5 min, ETA 11.5 min
+2026-11-29 00:59:37 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-B-L10-P: 200 vectors (0 reused) build 1.91s extract 33.52s (fwd 33.20s) peak alloc 8.22 GB | shard 332/402, elapsed 54.1 min, ETA 11.4 min
+2026-11-29 01:00:12 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L01-P: 200 vectors (1 reused) build 1.90s extract 33.47s (fwd 33.13s) peak alloc 8.22 GB | shard 333/402, elapsed 54.7 min, ETA 11.3 min
+2026-11-29 01:00:48 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L02-P: 200 vectors (0 reused) build 1.91s extract 33.60s (fwd 33.27s) peak alloc 8.22 GB | shard 334/402, elapsed 55.3 min, ETA 11.3 min
+2026-11-29 01:01:24 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L03-P: 200 vectors (0 reused) build 1.92s extract 33.58s (fwd 33.25s) peak alloc 8.22 GB | shard 335/402, elapsed 55.9 min, ETA 11.2 min
+2026-11-29 01:01:59 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L04-P: 200 vectors (0 reused) build 1.92s extract 33.59s (fwd 33.27s) peak alloc 8.22 GB | shard 336/402, elapsed 56.5 min, ETA 11.1 min
+2026-11-29 01:02:35 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L05-P: 200 vectors (0 reused) build 1.90s extract 33.54s (fwd 33.22s) peak alloc 8.22 GB | shard 337/402, elapsed 57.1 min, ETA 11.0 min
+2026-11-29 01:03:10 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L06-P: 200 vectors (0 reused) build 1.89s extract 33.54s (fwd 33.22s) peak alloc 8.22 GB | shard 338/402, elapsed 57.7 min, ETA 10.9 min
+2026-11-29 01:03:45 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L07-P: 200 vectors (0 reused) build 1.90s extract 33.52s (fwd 33.20s) peak alloc 8.22 GB | shard 339/402, elapsed 58.3 min, ETA 10.8 min
+2026-11-29 01:04:21 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L08-P: 200 vectors (0 reused) build 1.93s extract 33.51s (fwd 33.19s) peak alloc 8.22 GB | shard 340/402, elapsed 58.9 min, ETA 10.7 min
+2026-11-29 01:04:56 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L09-P: 200 vectors (0 reused) build 1.91s extract 33.51s (fwd 33.19s) peak alloc 8.22 GB | shard 341/402, elapsed 59.5 min, ETA 10.6 min
+2026-11-29 01:05:32 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-JDC-C-L10-P: 200 vectors (0 reused) build 1.91s extract 33.50s (fwd 33.18s) peak alloc 8.22 GB | shard 342/402, elapsed 60.1 min, ETA 10.5 min
+2026-11-29 01:06:07 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L01-P: 200 vectors (0 reused) build 1.91s extract 33.33s (fwd 33.00s) peak alloc 8.22 GB | shard 343/402, elapsed 60.6 min, ETA 10.4 min
+2026-11-29 01:06:42 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L02-P: 200 vectors (0 reused) build 1.90s extract 33.32s (fwd 33.00s) peak alloc 8.22 GB | shard 344/402, elapsed 61.2 min, ETA 10.3 min
+2026-11-29 01:07:18 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L03-P: 200 vectors (0 reused) build 1.90s extract 33.40s (fwd 33.08s) peak alloc 8.22 GB | shard 345/402, elapsed 61.8 min, ETA 10.2 min
+2026-11-29 01:07:53 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L04-P: 200 vectors (0 reused) build 1.91s extract 33.46s (fwd 33.15s) peak alloc 8.22 GB | shard 346/402, elapsed 62.4 min, ETA 10.1 min
+2026-11-29 01:08:28 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L05-P: 200 vectors (1 reused) build 1.92s extract 33.36s (fwd 33.04s) peak alloc 8.22 GB | shard 347/402, elapsed 63.0 min, ETA 10.0 min
+2026-11-29 01:09:04 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L06-P: 200 vectors (0 reused) build 1.91s extract 33.49s (fwd 33.17s) peak alloc 8.22 GB | shard 348/402, elapsed 63.6 min, ETA 9.9 min
+2026-11-29 01:09:39 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L07-P: 200 vectors (0 reused) build 1.89s extract 33.47s (fwd 33.16s) peak alloc 8.22 GB | shard 349/402, elapsed 64.2 min, ETA 9.7 min
+2026-11-29 01:10:15 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L08-P: 200 vectors (0 reused) build 1.90s extract 33.48s (fwd 33.16s) peak alloc 8.22 GB | shard 350/402, elapsed 64.8 min, ETA 9.6 min
+2026-11-29 01:10:50 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L09-P: 200 vectors (0 reused) build 1.89s extract 33.40s (fwd 33.08s) peak alloc 8.22 GB | shard 351/402, elapsed 65.4 min, ETA 9.5 min
+2026-11-29 01:11:25 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-A-L10-P: 200 vectors (1 reused) build 1.91s extract 32.91s (fwd 32.59s) peak alloc 8.22 GB | shard 352/402, elapsed 65.9 min, ETA 9.4 min
+2026-11-29 01:12:00 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L01-P: 200 vectors (0 reused) build 1.91s extract 33.38s (fwd 33.06s) peak alloc 8.22 GB | shard 353/402, elapsed 66.5 min, ETA 9.2 min
+2026-11-29 01:12:36 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L02-P: 200 vectors (0 reused) build 2.11s extract 33.46s (fwd 33.14s) peak alloc 8.22 GB | shard 354/402, elapsed 67.1 min, ETA 9.1 min
+2026-11-29 01:13:11 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L03-P: 200 vectors (0 reused) build 1.89s extract 33.50s (fwd 33.18s) peak alloc 8.22 GB | shard 355/402, elapsed 67.7 min, ETA 9.0 min
+2026-11-29 01:13:47 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L04-P: 200 vectors (0 reused) build 1.92s extract 33.50s (fwd 33.19s) peak alloc 8.22 GB | shard 356/402, elapsed 68.3 min, ETA 8.8 min
+2026-11-29 01:14:22 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L05-P: 200 vectors (1 reused) build 1.91s extract 33.42s (fwd 33.10s) peak alloc 8.22 GB | shard 357/402, elapsed 68.9 min, ETA 8.7 min
+2026-11-29 01:14:57 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L06-P: 200 vectors (0 reused) build 1.91s extract 33.49s (fwd 33.17s) peak alloc 8.22 GB | shard 358/402, elapsed 69.5 min, ETA 8.5 min
+2026-11-29 01:15:33 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L07-P: 200 vectors (0 reused) build 1.90s extract 33.49s (fwd 33.17s) peak alloc 8.22 GB | shard 359/402, elapsed 70.1 min, ETA 8.4 min
+2026-11-29 01:16:08 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L08-P: 200 vectors (0 reused) build 1.90s extract 33.46s (fwd 33.15s) peak alloc 8.22 GB | shard 360/402, elapsed 70.7 min, ETA 8.2 min
+2026-11-29 01:16:44 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L09-P: 200 vectors (0 reused) build 1.92s extract 33.45s (fwd 33.14s) peak alloc 8.22 GB | shard 361/402, elapsed 71.3 min, ETA 8.1 min
+2026-11-29 01:17:19 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-B-L10-P: 200 vectors (1 reused) build 1.90s extract 33.35s (fwd 33.03s) peak alloc 8.22 GB | shard 362/402, elapsed 71.8 min, ETA 7.9 min
+2026-11-29 01:17:54 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L01-P: 200 vectors (0 reused) build 1.92s extract 33.31s (fwd 32.99s) peak alloc 8.22 GB | shard 363/402, elapsed 72.4 min, ETA 7.8 min
+2026-11-29 01:18:30 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L02-P: 200 vectors (0 reused) build 1.92s extract 33.37s (fwd 33.04s) peak alloc 8.22 GB | shard 364/402, elapsed 73.0 min, ETA 7.6 min
+2026-11-29 01:19:05 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L03-P: 200 vectors (0 reused) build 1.90s extract 33.36s (fwd 33.04s) peak alloc 8.22 GB | shard 365/402, elapsed 73.6 min, ETA 7.5 min
+2026-11-29 01:19:40 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L04-P: 200 vectors (0 reused) build 1.90s extract 33.47s (fwd 33.15s) peak alloc 8.22 GB | shard 366/402, elapsed 74.2 min, ETA 7.3 min
+2026-11-29 01:20:16 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L05-P: 200 vectors (0 reused) build 1.91s extract 33.38s (fwd 33.06s) peak alloc 8.22 GB | shard 367/402, elapsed 74.8 min, ETA 7.1 min
+2026-11-29 01:20:51 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L06-P: 200 vectors (0 reused) build 1.90s extract 33.45s (fwd 33.13s) peak alloc 8.22 GB | shard 368/402, elapsed 75.4 min, ETA 7.0 min
+2026-11-29 01:21:26 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L07-P: 200 vectors (0 reused) build 1.90s extract 33.46s (fwd 33.14s) peak alloc 8.22 GB | shard 369/402, elapsed 76.0 min, ETA 6.8 min
+2026-11-29 01:22:02 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L08-P: 200 vectors (0 reused) build 1.90s extract 33.44s (fwd 33.13s) peak alloc 8.22 GB | shard 370/402, elapsed 76.6 min, ETA 6.6 min
+2026-11-29 01:22:37 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L09-P: 200 vectors (0 reused) build 1.91s extract 33.45s (fwd 33.13s) peak alloc 8.22 GB | shard 371/402, elapsed 77.1 min, ETA 6.4 min
+2026-11-29 01:23:12 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-COR-C-L10-P: 200 vectors (1 reused) build 1.91s extract 33.18s (fwd 32.86s) peak alloc 8.22 GB | shard 372/402, elapsed 77.7 min, ETA 6.3 min
+2026-11-29 01:23:48 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L01-P: 200 vectors (1 reused) build 1.90s extract 33.43s (fwd 33.12s) peak alloc 8.22 GB | shard 373/402, elapsed 78.3 min, ETA 6.1 min
+2026-11-29 01:24:23 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L02-P: 200 vectors (0 reused) build 1.90s extract 33.54s (fwd 33.22s) peak alloc 8.22 GB | shard 374/402, elapsed 78.9 min, ETA 5.9 min
+2026-11-29 01:24:59 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L03-P: 200 vectors (0 reused) build 1.90s extract 33.54s (fwd 33.23s) peak alloc 8.22 GB | shard 375/402, elapsed 79.5 min, ETA 5.7 min
+2026-11-29 01:25:34 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L04-P: 200 vectors (0 reused) build 1.91s extract 33.53s (fwd 33.21s) peak alloc 8.22 GB | shard 376/402, elapsed 80.1 min, ETA 5.5 min
+2026-11-29 01:26:10 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L05-P: 200 vectors (1 reused) build 1.90s extract 33.41s (fwd 33.09s) peak alloc 8.22 GB | shard 377/402, elapsed 80.7 min, ETA 5.4 min
+2026-11-29 01:26:45 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L06-P: 200 vectors (0 reused) build 1.89s extract 33.67s (fwd 33.34s) peak alloc 8.23 GB | shard 378/402, elapsed 81.3 min, ETA 5.2 min
+2026-11-29 01:27:21 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L07-P: 200 vectors (0 reused) build 1.89s extract 33.64s (fwd 33.32s) peak alloc 8.23 GB | shard 379/402, elapsed 81.9 min, ETA 5.0 min
+2026-11-29 01:27:56 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L08-P: 200 vectors (0 reused) build 1.90s extract 33.65s (fwd 33.33s) peak alloc 8.23 GB | shard 380/402, elapsed 82.5 min, ETA 4.8 min
+2026-11-29 01:28:32 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L09-P: 200 vectors (0 reused) build 1.90s extract 33.59s (fwd 33.27s) peak alloc 8.22 GB | shard 381/402, elapsed 83.1 min, ETA 4.6 min
+2026-11-29 01:29:07 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-A-L10-P: 200 vectors (0 reused) build 1.91s extract 33.58s (fwd 33.26s) peak alloc 8.22 GB | shard 382/402, elapsed 83.6 min, ETA 4.4 min
+2026-11-29 01:29:43 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L01-P: 200 vectors (0 reused) build 1.90s extract 33.57s (fwd 33.25s) peak alloc 8.22 GB | shard 383/402, elapsed 84.2 min, ETA 4.2 min
+2026-11-29 01:30:18 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L02-P: 200 vectors (0 reused) build 1.92s extract 33.56s (fwd 33.23s) peak alloc 8.22 GB | shard 384/402, elapsed 84.8 min, ETA 4.0 min
+2026-11-29 01:30:54 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L03-P: 200 vectors (1 reused) build 1.91s extract 33.44s (fwd 33.13s) peak alloc 8.22 GB | shard 385/402, elapsed 85.4 min, ETA 3.8 min
+2026-11-29 01:31:29 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L04-P: 200 vectors (0 reused) build 1.90s extract 33.54s (fwd 33.23s) peak alloc 8.22 GB | shard 386/402, elapsed 86.0 min, ETA 3.6 min
+2026-11-29 01:32:05 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L05-P: 200 vectors (0 reused) build 1.90s extract 33.57s (fwd 33.25s) peak alloc 8.22 GB | shard 387/402, elapsed 86.6 min, ETA 3.4 min
+2026-11-29 01:32:40 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L06-P: 200 vectors (0 reused) build 1.90s extract 33.57s (fwd 33.25s) peak alloc 8.22 GB | shard 388/402, elapsed 87.2 min, ETA 3.1 min
+2026-11-29 01:33:16 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L07-P: 200 vectors (0 reused) build 1.90s extract 33.64s (fwd 33.32s) peak alloc 8.23 GB | shard 389/402, elapsed 87.8 min, ETA 2.9 min
+2026-11-29 01:33:51 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L08-P: 200 vectors (0 reused) build 1.90s extract 33.58s (fwd 33.26s) peak alloc 8.22 GB | shard 390/402, elapsed 88.4 min, ETA 2.7 min
+2026-11-29 01:34:27 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L09-P: 200 vectors (0 reused) build 1.91s extract 33.57s (fwd 33.25s) peak alloc 8.22 GB | shard 391/402, elapsed 89.0 min, ETA 2.5 min
+2026-11-29 01:35:02 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-B-L10-P: 200 vectors (0 reused) build 1.90s extract 33.58s (fwd 33.26s) peak alloc 8.22 GB | shard 392/402, elapsed 89.6 min, ETA 2.3 min
+2026-11-29 01:35:38 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L01-P: 200 vectors (1 reused) build 1.90s extract 33.43s (fwd 33.11s) peak alloc 8.22 GB | shard 393/402, elapsed 90.2 min, ETA 2.1 min
+2026-11-29 01:36:13 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L02-P: 200 vectors (0 reused) build 1.89s extract 33.52s (fwd 33.20s) peak alloc 8.22 GB | shard 394/402, elapsed 90.7 min, ETA 1.8 min
+2026-11-29 01:36:49 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L03-P: 200 vectors (0 reused) build 1.91s extract 33.54s (fwd 33.22s) peak alloc 8.22 GB | shard 395/402, elapsed 91.3 min, ETA 1.6 min
+2026-11-29 01:37:24 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L04-P: 200 vectors (0 reused) build 1.91s extract 33.53s (fwd 33.21s) peak alloc 8.22 GB | shard 396/402, elapsed 91.9 min, ETA 1.4 min
+2026-11-29 01:38:00 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L05-P: 200 vectors (0 reused) build 1.90s extract 33.54s (fwd 33.22s) peak alloc 8.22 GB | shard 397/402, elapsed 92.5 min, ETA 1.2 min
+2026-11-29 01:38:35 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L06-P: 200 vectors (0 reused) build 1.91s extract 33.60s (fwd 33.28s) peak alloc 8.22 GB | shard 398/402, elapsed 93.1 min, ETA 0.9 min
+2026-11-29 01:39:11 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L07-P: 200 vectors (1 reused) build 1.92s extract 33.56s (fwd 33.25s) peak alloc 8.23 GB | shard 399/402, elapsed 93.7 min, ETA 0.7 min
+2026-11-29 01:39:46 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L08-P: 200 vectors (0 reused) build 1.91s extract 33.64s (fwd 33.32s) peak alloc 8.23 GB | shard 400/402, elapsed 94.3 min, ETA 0.5 min
+2026-11-29 01:40:22 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L09-P: 200 vectors (0 reused) build 1.93s extract 33.65s (fwd 33.33s) peak alloc 8.23 GB | shard 401/402, elapsed 94.9 min, ETA 0.2 min
+2026-11-29 01:40:58 [extract] [qwen2.5-3b-instruct] mmlu/V5.1-ERI-C-L10-P: 200 vectors (0 reused) build 1.91s extract 33.58s (fwd 33.27s) peak alloc 8.22 GB | shard 402/402, elapsed 95.5 min, ETA 0.0 min
+2026-11-29 01:40:58 [extract] [qwen2.5-3b-instruct] process done: 402 shards in 95.5 min (process 96.1 min)
+2026-11-29 01:40:59 [extract] [qwen2.5-3b-instruct] subprocess exit 0 after 96.1 min
+2026-11-29 01:41:02 [extract] extraction complete and verified
+2026-11-29 12:07:52 [scanner] scanner run: features verified; splits saved; fingerprint 45706c7f47dff88d
+2026-11-29 12:07:52 [scanner] 0 folds already complete; 72 to run with 14 workers
+2026-11-29 12:17:51 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'JDC-C') in 10.0 min (1/72; elapsed 10.0 min)
+2026-11-29 12:19:17 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'ERI-C') in 11.4 min (2/72; elapsed 11.5 min)
+2026-11-29 12:19:31 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'SCT-A') in 11.6 min (3/72; elapsed 11.7 min)
+2026-11-29 12:19:35 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'JDC-B') in 11.7 min (4/72; elapsed 11.8 min)
+2026-11-29 12:19:43 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'COR-B') in 11.8 min (5/72; elapsed 11.9 min)
+2026-11-29 12:19:58 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'JDC-A') in 12.1 min (6/72; elapsed 12.2 min)
+2026-11-29 12:20:03 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'COR-A') in 12.2 min (7/72; elapsed 12.2 min)
+2026-11-29 12:20:33 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'SCT-B') in 12.7 min (8/72; elapsed 12.7 min)
+2026-11-29 12:20:37 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'ERI-B') in 12.7 min (9/72; elapsed 12.8 min)
+2026-11-29 12:20:57 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'SCT-C') in 13.1 min (10/72; elapsed 13.1 min)
+2026-11-29 12:21:12 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'ERI-A') in 13.3 min (11/72; elapsed 13.4 min)
+2026-11-29 12:21:13 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'COR-C') in 13.3 min (12/72; elapsed 13.4 min)
+2026-11-29 12:23:35 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'SCT-B') in 15.7 min (13/72; elapsed 15.8 min)
+2026-11-29 12:24:08 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'SCT-B') in 2.9 min (14/72; elapsed 16.3 min)
+2026-11-29 12:24:10 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'SCT-A') in 3.0 min (15/72; elapsed 16.3 min)
+2026-11-29 12:24:43 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'SCT-A') in 16.8 min (16/72; elapsed 16.9 min)
+2026-11-29 12:26:20 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'SCT-C') in 2.8 min (17/72; elapsed 18.5 min)
+2026-11-29 12:26:55 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'JDC-A') in 2.8 min (18/72; elapsed 19.1 min)
+2026-11-29 12:27:00 [scanner] FAILED ('smollm2-1.7b-instruct', 'bbh', 'COR-B'): AssertionError: 1.049041748046875e-05
+2026-11-29 12:27:03 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'JDC-B') in 2.9 min (20/72; elapsed 19.2 min)
+2026-11-29 12:27:21 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'JDC-C') in 2.6 min (21/72; elapsed 19.5 min)
+2026-11-29 12:28:58 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'COR-A') in 2.6 min (22/72; elapsed 21.2 min)
+2026-11-29 12:29:48 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'COR-C') in 2.8 min (23/72; elapsed 22.0 min)
+2026-11-29 12:30:18 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'ERI-A') in 3.2 min (24/72; elapsed 22.5 min)
+2026-11-29 12:30:23 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'ERI-B') in 3.0 min (25/72; elapsed 22.6 min)
+2026-11-29 12:30:46 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'SCT-C') in 12.9 min (26/72; elapsed 22.9 min)
+2026-11-29 12:31:27 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'ERI-C') in 2.5 min (27/72; elapsed 23.6 min)
+2026-11-29 12:33:39 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'SCT-B') in 3.3 min (28/72; elapsed 25.8 min)
+2026-11-29 12:33:45 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'ERI-C') in 12.8 min (29/72; elapsed 25.9 min)
+2026-11-29 12:33:59 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'COR-B') in 14.0 min (30/72; elapsed 26.2 min)
+2026-11-29 12:34:31 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'ERI-A') in 14.0 min (31/72; elapsed 26.7 min)
+2026-11-29 12:35:06 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'COR-C') in 15.0 min (32/72; elapsed 27.3 min)
+2026-11-29 12:36:27 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'SCT-C') in 6.1 min (33/72; elapsed 28.6 min)
+2026-11-29 12:36:37 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'JDC-A') in 5.8 min (34/72; elapsed 28.8 min)
+2026-11-29 12:37:04 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'JDC-A') in 17.8 min (35/72; elapsed 29.2 min)
+2026-11-29 12:37:06 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'ERI-B') in 16.5 min (36/72; elapsed 29.3 min)
+2026-11-29 12:37:30 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'JDC-B') in 6.0 min (37/72; elapsed 29.7 min)
+2026-11-29 12:38:06 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'JDC-C') in 4.5 min (38/72; elapsed 30.3 min)
+2026-11-29 12:38:24 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'COR-A') in 4.7 min (39/72; elapsed 30.6 min)
+2026-11-29 12:38:27 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'SCT-A') in 8.6 min (40/72; elapsed 30.6 min)
+2026-11-29 12:38:35 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'COR-C') in 4.1 min (41/72; elapsed 30.8 min)
+2026-11-29 12:38:52 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'COR-B') in 4.9 min (42/72; elapsed 31.0 min)
+2026-11-29 12:38:56 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'COR-A') in 19.2 min (43/72; elapsed 31.1 min)
+2026-11-29 12:38:59 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'SCT-A') in 1.9 min (44/72; elapsed 31.2 min)
+2026-11-29 12:39:09 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'SCT-B') in 2.1 min (45/72; elapsed 31.3 min)
+2026-11-29 12:39:28 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'SCT-C') in 2.0 min (46/72; elapsed 31.7 min)
+2026-11-29 12:40:11 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'JDC-A') in 2.1 min (47/72; elapsed 32.4 min)
+2026-11-29 12:40:38 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'COR-A') in 2.0 min (48/72; elapsed 32.8 min)
+2026-11-29 12:40:44 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'JDC-C') in 2.3 min (49/72; elapsed 32.9 min)
+2026-11-29 12:40:50 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'ERI-A') in 1.9 min (50/72; elapsed 33.0 min)
+2026-11-29 12:40:51 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'JDC-B') in 2.5 min (51/72; elapsed 33.0 min)
+2026-11-29 12:41:01 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'JDC-B') in 21.5 min (52/72; elapsed 33.2 min)
+2026-11-29 12:41:01 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'COR-C') in 2.1 min (53/72; elapsed 33.2 min)
+2026-11-29 12:41:14 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'COR-B') in 2.4 min (54/72; elapsed 33.4 min)
+2026-11-29 12:41:21 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'ERI-B') in 2.2 min (55/72; elapsed 33.5 min)
+2026-11-29 12:41:23 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'ERI-A') in 6.3 min (56/72; elapsed 33.6 min)
+2026-11-29 12:41:42 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'ERI-C') in 2.2 min (57/72; elapsed 33.9 min)
+2026-11-29 12:41:51 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'ERI-B') in 5.3 min (58/72; elapsed 34.0 min)
+2026-11-29 12:42:29 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'SCT-A') in 2.2 min (59/72; elapsed 34.7 min)
+2026-11-29 12:43:01 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'SCT-B') in 2.3 min (60/72; elapsed 35.2 min)
+2026-11-29 12:43:07 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'JDC-C') in 23.5 min (61/72; elapsed 35.3 min)
+2026-11-29 12:43:08 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'ERI-C') in 6.5 min (62/72; elapsed 35.3 min)
+2026-11-29 12:43:16 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'JDC-B') in 2.3 min (63/72; elapsed 35.4 min)
+2026-11-29 12:43:22 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'JDC-C') in 2.4 min (64/72; elapsed 35.6 min)
+2026-11-29 12:43:26 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'COR-A') in 2.4 min (65/72; elapsed 35.6 min)
+2026-11-29 12:43:29 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'COR-C') in 2.1 min (66/72; elapsed 35.7 min)
+2026-11-29 12:43:31 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'SCT-C') in 2.8 min (67/72; elapsed 35.7 min)
+2026-11-29 12:43:35 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'JDC-A') in 2.7 min (68/72; elapsed 35.8 min)
+2026-11-29 12:43:38 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'ERI-A') in 2.2 min (69/72; elapsed 35.8 min)
+2026-11-29 12:43:42 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'ERI-B') in 2.0 min (70/72; elapsed 35.9 min)
+2026-11-29 12:43:43 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'COR-B') in 2.4 min (71/72; elapsed 35.9 min)
+2026-11-29 12:43:45 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'ERI-C') in 1.9 min (72/72; elapsed 35.9 min)
+2026-11-29 12:45:05 [scanner] scanner run: features verified; splits saved; fingerprint 45706c7f47dff88d
+2026-11-29 12:45:05 [scanner] 71 folds already complete; 1 to run with 14 workers
+2026-11-29 12:45:54 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'COR-B') in 0.8 min (1/1; elapsed 0.9 min)
+2026-11-29 12:45:54 [scanner] all 72 folds complete; scanner wall 0.9 min this session
+2026-11-29 12:45:55 [scanner] analyse: 72 folds, 1,440 neural runs loaded; text baseline fitted
+2026-11-29 12:46:08 [scanner] recomputed ROC-AUC from saved predictions for 1656 runs: identical
+2026-11-29 12:46:28 [scanner] bootstrap: 2000 replicates; 264 comparison rows
+2026-11-29 12:48:13 [scanner] analyse: 72 folds, 1,440 neural runs loaded; text baseline fitted
+2026-11-29 12:48:27 [scanner] recomputed ROC-AUC from saved predictions for 1656 runs: identical
+2026-11-29 12:48:47 [scanner] bootstrap: 2000 replicates; 264 comparison rows
+2026-11-29 12:49:05 [scanner] analyse done in 0.9 min; tables, figures, RESULTS.md written
+2026-11-29 12:49:49 [scanner] analyse: 72 folds, 1,440 neural runs loaded; text baseline fitted
+2026-11-29 12:50:03 [scanner] recomputed ROC-AUC from saved predictions for 1656 runs: identical
+2026-11-29 12:50:23 [scanner] bootstrap: 2000 replicates; 264 comparison rows
+2026-11-29 12:50:40 [scanner] analyse done in 0.9 min; tables, figures, RESULTS.md written

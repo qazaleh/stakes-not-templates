@@ -1,0 +1,65 @@
+2026-11-27 10:43:42 JOB START mmlu qwen2.5-3b-instruct
+2026-11-27 12:25:41 JOB END mmlu qwen2.5-3b-instruct exit=0
+2026-11-27 12:25:41 JOB START mmlu smollm2-1.7b-instruct
+2026-11-27 13:08:06 JOB END mmlu smollm2-1.7b-instruct exit=0
+2026-11-27 13:08:06 JOB START bbh qwen2.5-3b-instruct
+2026-11-27 14:09:51 JOB END bbh qwen2.5-3b-instruct exit=0
+2026-11-27 14:09:51 JOB START bbh smollm2-1.7b-instruct
+2026-11-27 14:39:32 JOB END bbh smollm2-1.7b-instruct exit=0
+2026-11-27 14:39:32 JOB START ifeval qwen2.5-3b-instruct
+2026-11-28 01:12:06 JOB END ifeval qwen2.5-3b-instruct exit=0
+2026-11-28 01:12:06 JOB START ifeval smollm2-1.7b-instruct
+2026-11-28 09:19:31 JOB END ifeval smollm2-1.7b-instruct exit=0
+{"mmlu/qwen2.5-3b-instruct": 134, "mmlu/smollm2-1.7b-instruct": 134, "bbh/qwen2.5-3b-instruct": 134, "bbh/smollm2-1.7b-instruct": 134, "ifeval/qwen2.5-3b-instruct": 134, "ifeval/smollm2-1.7b-instruct": 134}
+Traceback (most recent call last):
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/scripts/write_results.py", line 154, in <module>
+    main()
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/scripts/write_results.py", line 121, in main
+    g = s.groupby("condition_type")[["token_cap_hits", "empty_responses", "mean_generated_tokens"]].agg(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/generic.py", line 2275, in aggregate
+    result = op.agg()
+             ^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/apply.py", line 353, in agg
+    return self.agg_list_like()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/apply.py", line 475, in agg_list_like
+    return self.agg_or_apply_list_like(op_name="agg")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/apply.py", line 1869, in agg_or_apply_list_like
+    keys, results = self.compute_list_like(op_name, selected_obj, kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/apply.py", line 534, in compute_list_like
+    new_res = getattr(colg, op_name)(func, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/generic.py", line 479, in aggregate
+    ret = self._aggregate_multiple_funcs(func, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/generic.py", line 537, in _aggregate_multiple_funcs
+    results[key] = self.aggregate(func, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/generic.py", line 471, in aggregate
+    return getattr(self, func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 2078, in mean
+    return self._cython_agg_general(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 1587, in _cython_agg_general
+    new_mgr = data.grouped_reduce(array_func)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/internals/managers.py", line 2329, in grouped_reduce
+    res = func(arr)
+          ^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 1559, in array_func
+    result = self._grouper._cython_operation(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/ops.py", line 1030, in _cython_operation
+    return cy_op.cython_operation(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/groupby/ops.py", line 569, in cython_operation
+    return values._groupby_op(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py", line 3771, in _groupby_op
+    raise TypeError(
+TypeError: dtype 'str' does not support operation 'mean'
+2026-11-28 09:20:40 ALL DONE

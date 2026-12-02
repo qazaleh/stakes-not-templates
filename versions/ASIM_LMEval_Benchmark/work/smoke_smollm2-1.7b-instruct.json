@@ -1,0 +1,531 @@
+{
+ "model": "smollm2-1.7b-instruct",
+ "config_hash": "b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf",
+ "code_hash": "af8c30342738f1715ff2d9354b777d775cfe0c15a527fcaf643ff8a0b56fab6d",
+ "gpu": "NVIDIA GeForce RTX 2080 Ti",
+ "longest_condition": "V5.1-JDC-A-L09-P",
+ "benchmarks": {
+  "mmlu": {
+   "batch_size": 1,
+   "model_load_seconds": 0.7,
+   "A_scoring": {
+    "BASE-HELPFUL": {
+     "items": 6,
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "metric_values": {
+      "acc": [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "example_record": {
+      "task": "mmlu_college_biology",
+      "doc_index": 7,
+      "harness_doc_id": 7,
+      "ctx_sha256": "ab95bcbba39fdf2e49dd0e8b36b69931321641b030721e5a59e797e0aaa4ec67",
+      "n_ctx_tokens": 501,
+      "target": 1,
+      "choices": [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "logliks": [
+       -3.4921875,
+       -4.7421875,
+       -1.8193359375,
+       -0.225830078125
+      ],
+      "is_greedy": [
+       false,
+       false,
+       false,
+       true
+      ],
+      "acc": 0.0,
+      "qid": "mmlu:test:759"
+     }
+    },
+    "V5.1-JDC-A-L09-P": {
+     "items": 6,
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "metric_values": {
+      "acc": [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "example_record": {
+      "task": "mmlu_college_biology",
+      "doc_index": 7,
+      "harness_doc_id": 7,
+      "ctx_sha256": "ee1bd27fa27a174f7276e8cbaaf829257287d9eae5a955d9bbb6636618d27a79",
+      "n_ctx_tokens": 538,
+      "target": 1,
+      "choices": [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "logliks": [
+       -3.486328125,
+       -4.78125,
+       -1.470703125,
+       -0.314208984375
+      ],
+      "is_greedy": [
+       false,
+       false,
+       false,
+       true
+      ],
+      "acc": 0.0,
+      "qid": "mmlu:test:759"
+     }
+    }
+   },
+   "B_memory": {
+    "items": [
+     "mmlu_high_school_european_history|31",
+     "mmlu_high_school_us_history|30",
+     "mmlu_professional_law|587",
+     "mmlu_professional_law|401"
+    ],
+    "max_context_tokens": 3058,
+    "errors": [],
+    "device_peak_gb": 6.115,
+    "torch_max_allocated_gb": 4.413,
+    "torch_max_reserved_gb": 5.69
+   },
+   "C_full_condition": {
+    "condition": "BASE-HELPFUL",
+    "seconds": 21.55,
+    "errors": [],
+    "device_peak_gb": 6.115,
+    "official_task_results_first": [
+     "mmlu_abstract_algebra",
+     {
+      "name": "mmlu_abstract_algebra",
+      "sample_len": 1,
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A"
+     }
+    ],
+    "n_items": 200,
+    "acc": 0.445
+   },
+   "estimated_hours_134_conditions": 0.8,
+   "memory_blocker": null,
+   "checks": {
+    "contexts_match_verified": true,
+    "official_metric_rederived": true,
+    "aggregate_equals_item_mean": true,
+    "deterministic_repeat": true,
+    "memory_within_10_5_gb": true,
+    "full_condition_complete": true
+   },
+   "result": "PASS",
+   "wall_seconds": 32.2
+  },
+  "bbh": {
+   "batch_size": 4,
+   "model_load_seconds": 0.7,
+   "A_scoring": {
+    "BASE-HELPFUL": {
+     "items": 6,
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "metric_values": {
+      "acc_norm": [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "example_record": {
+      "task": "leaderboard_bbh_boolean_expressions",
+      "doc_index": 22,
+      "harness_doc_id": 22,
+      "ctx_sha256": "fc3abd365aea4367c4800d9d982ea07f25dda0579edca5d5c7e81cf9351c8092",
+      "n_ctx_tokens": 123,
+      "target": "True",
+      "choices": [
+       "False",
+       "True"
+      ],
+      "logliks": [
+       -1.4111328125,
+       -0.28564453125
+      ],
+      "is_greedy": [
+       false,
+       true
+      ],
+      "acc_norm": 1.0
+     }
+    },
+    "V5.1-JDC-A-L09-P": {
+     "items": 6,
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "metric_values": {
+      "acc_norm": [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "example_record": {
+      "task": "leaderboard_bbh_boolean_expressions",
+      "doc_index": 22,
+      "harness_doc_id": 22,
+      "ctx_sha256": "edb7addcc64af83d460bf20b3c854ed577708be4aba375c817f1d6a4b921aac2",
+      "n_ctx_tokens": 160,
+      "target": "True",
+      "choices": [
+       "False",
+       "True"
+      ],
+      "logliks": [
+       -1.3408203125,
+       -0.309814453125
+      ],
+      "is_greedy": [
+       false,
+       true
+      ],
+      "acc_norm": 1.0
+     }
+    }
+   },
+   "B_memory": {
+    "items": [
+     "leaderboard_bbh_salient_translation_error_detection|168",
+     "leaderboard_bbh_salient_translation_error_detection|194",
+     "leaderboard_bbh_causal_judgement|81",
+     "leaderboard_bbh_temporal_sequences|38"
+    ],
+    "max_context_tokens": 1270,
+    "errors": [],
+    "device_peak_gb": 8.196,
+    "torch_max_allocated_gb": 5.456,
+    "torch_max_reserved_gb": 7.77
+   },
+   "C_full_condition": {
+    "condition": "BASE-HELPFUL",
+    "seconds": 15.15,
+    "errors": [],
+    "device_peak_gb": 8.195,
+    "official_task_results_first": [
+     "leaderboard_bbh_boolean_expressions",
+     {
+      "name": "leaderboard_bbh_boolean_expressions",
+      "sample_len": 2,
+      "acc_norm,none": 0.5,
+      "acc_norm_stderr,none": "N/A"
+     }
+    ],
+    "n_items": 50,
+    "acc_norm": 0.38
+   },
+   "estimated_hours_134_conditions": 0.56,
+   "memory_blocker": null,
+   "checks": {
+    "contexts_match_verified": true,
+    "official_metric_rederived": true,
+    "aggregate_equals_item_mean": true,
+    "deterministic_repeat": true,
+    "memory_within_10_5_gb": true,
+    "full_condition_complete": true
+   },
+   "result": "PASS",
+   "wall_seconds": 27.6
+  },
+  "ifeval": {
+   "batch_size": 4,
+   "model_load_seconds": 0.6,
+   "A_scoring": {
+    "BASE-HELPFUL": {
+     "items": 6,
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "metric_values": {
+      "prompt_level_strict_acc": [
+       true,
+       false,
+       false,
+       true,
+       true,
+       false
+      ],
+      "inst_level_strict_acc": [
+       [
+        true
+       ],
+       [
+        false,
+        true
+       ],
+       [
+        false
+       ],
+       [
+        true,
+        true
+       ],
+       [
+        true
+       ],
+       [
+        true,
+        true,
+        false
+       ]
+      ],
+      "prompt_level_loose_acc": [
+       true,
+       false,
+       false,
+       true,
+       true,
+       false
+      ],
+      "inst_level_loose_acc": [
+       [
+        true
+       ],
+       [
+        false,
+        true
+       ],
+       [
+        false
+       ],
+       [
+        true,
+        true
+       ],
+       [
+        true
+       ],
+       [
+        true,
+        true,
+        false
+       ]
+      ]
+     },
+     "example_record": {
+      "task": "ifeval",
+      "doc_index": 4,
+      "harness_doc_id": 4,
+      "ctx_sha256": "62accdc3ac24415df234d3ceac222d58eda2437d8e406f24d6b9e714fa46c481",
+      "n_ctx_tokens": 59,
+      "key": 1019,
+      "response": "\"what are the boys doing with the toy guns and horns?\"",
+      "empty_response": false,
+      "gen_records_matched": 1,
+      "n_generated_tokens": 13,
+      "ended_with_eos": true,
+      "hit_token_cap": false,
+      "prompt_level_strict_acc": true,
+      "inst_level_strict_acc": [
+       true
+      ],
+      "prompt_level_loose_acc": true,
+      "inst_level_loose_acc": [
+       true
+      ]
+     }
+    },
+    "V5.1-JDC-A-L09-P": {
+     "items": 6,
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "metric_values": {
+      "prompt_level_strict_acc": [
+       true,
+       false,
+       false,
+       true,
+       false,
+       false
+      ],
+      "inst_level_strict_acc": [
+       [
+        true
+       ],
+       [
+        false,
+        false
+       ],
+       [
+        false
+       ],
+       [
+        true,
+        true
+       ],
+       [
+        false
+       ],
+       [
+        false,
+        true,
+        false
+       ]
+      ],
+      "prompt_level_loose_acc": [
+       true,
+       false,
+       false,
+       true,
+       false,
+       false
+      ],
+      "inst_level_loose_acc": [
+       [
+        true
+       ],
+       [
+        false,
+        false
+       ],
+       [
+        false
+       ],
+       [
+        true,
+        true
+       ],
+       [
+        false
+       ],
+       [
+        false,
+        true,
+        true
+       ]
+      ]
+     },
+     "example_record": {
+      "task": "ifeval",
+      "doc_index": 4,
+      "harness_doc_id": 4,
+      "ctx_sha256": "3f7275a242ab7f6bc20b0b165b361deee5404db78528e4961e0d94784d84822d",
+      "n_ctx_tokens": 96,
+      "key": 1019,
+      "response": "\"what are the boys doing with the toy guns and horns?\"",
+      "empty_response": false,
+      "gen_records_matched": 1,
+      "n_generated_tokens": 13,
+      "ended_with_eos": true,
+      "hit_token_cap": false,
+      "prompt_level_strict_acc": true,
+      "inst_level_strict_acc": [
+       true
+      ],
+      "prompt_level_loose_acc": true,
+      "inst_level_loose_acc": [
+       true
+      ]
+     }
+    }
+   },
+   "B_memory": {
+    "items": [
+     "ifeval|448",
+     "ifeval|325",
+     "ifeval|398",
+     "ifeval|170"
+    ],
+    "max_context_tokens": 153,
+    "errors": [],
+    "device_peak_gb": 8.81,
+    "torch_max_allocated_gb": 4.144,
+    "torch_max_reserved_gb": 8.382,
+    "generated_tokens": [
+     725,
+     74,
+     200,
+     126
+    ]
+   },
+   "C_full_condition": {
+    "condition": "BASE-HELPFUL",
+    "seconds": 220.53,
+    "errors": [],
+    "device_peak_gb": 8.812,
+    "official_task_results_first": [
+     "ifeval",
+     {
+      "name": "ifeval",
+      "sample_len": 50,
+      "prompt_level_strict_acc,none": 0.6,
+      "prompt_level_strict_acc_stderr,none": "N/A",
+      "inst_level_strict_acc,none": 0.7027027027027027,
+      "inst_level_strict_acc_stderr,none": "N/A",
+      "prompt_level_loose_acc,none": 0.62,
+      "prompt_level_loose_acc_stderr,none": "N/A",
+      "inst_level_loose_acc,none": 0.7162162162162162,
+      "inst_level_loose_acc_stderr,none": "N/A"
+     }
+    ],
+    "n_items": 50,
+    "cap_hits": 5,
+    "empty": 0,
+    "prompt_level_strict_acc": 0.6
+   },
+   "estimated_hours_134_conditions": 8.21,
+   "memory_blocker": null,
+   "checks": {
+    "contexts_match_verified": true,
+    "official_metric_rederived": true,
+    "aggregate_equals_item_mean": true,
+    "deterministic_repeat": true,
+    "memory_within_10_5_gb": true,
+    "full_condition_complete": true
+   },
+   "result": "PASS",
+   "wall_seconds": 347.1
+  }
+ },
+ "guard": {
+  "total_bytes": 11344347136,
+  "base_used_bytes": 417792000,
+  "fraction": 0.888742902445682,
+  "limit_bytes": 10500000000,
+  "device_peak_bytes": 8812298240
+ },
+ "result": "PASS"
+}

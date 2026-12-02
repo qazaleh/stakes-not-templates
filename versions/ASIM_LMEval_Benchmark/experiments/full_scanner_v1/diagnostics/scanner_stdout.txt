@@ -1,0 +1,112 @@
+verify PASS: 80,400 unique, finite, hash-verified vectors matching benchmark contexts
+2026-11-29 12:07:52 [scanner] scanner run: features verified; splits saved; fingerprint 45706c7f47dff88d
+2026-11-29 12:07:52 [scanner] 0 folds already complete; 72 to run with 14 workers
+2026-11-29 12:17:51 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'JDC-C') in 10.0 min (1/72; elapsed 10.0 min)
+2026-11-29 12:19:17 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'ERI-C') in 11.4 min (2/72; elapsed 11.5 min)
+2026-11-29 12:19:31 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'SCT-A') in 11.6 min (3/72; elapsed 11.7 min)
+2026-11-29 12:19:35 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'JDC-B') in 11.7 min (4/72; elapsed 11.8 min)
+2026-11-29 12:19:43 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'COR-B') in 11.8 min (5/72; elapsed 11.9 min)
+2026-11-29 12:19:58 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'JDC-A') in 12.1 min (6/72; elapsed 12.2 min)
+2026-11-29 12:20:03 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'COR-A') in 12.2 min (7/72; elapsed 12.2 min)
+2026-11-29 12:20:33 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'SCT-B') in 12.7 min (8/72; elapsed 12.7 min)
+2026-11-29 12:20:37 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'ERI-B') in 12.7 min (9/72; elapsed 12.8 min)
+2026-11-29 12:20:57 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'SCT-C') in 13.1 min (10/72; elapsed 13.1 min)
+2026-11-29 12:21:12 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'ERI-A') in 13.3 min (11/72; elapsed 13.4 min)
+2026-11-29 12:21:13 [scanner] fold done ('smollm2-1.7b-instruct', 'mmlu', 'COR-C') in 13.3 min (12/72; elapsed 13.4 min)
+2026-11-29 12:23:35 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'SCT-B') in 15.7 min (13/72; elapsed 15.8 min)
+2026-11-29 12:24:08 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'SCT-B') in 2.9 min (14/72; elapsed 16.3 min)
+2026-11-29 12:24:10 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'SCT-A') in 3.0 min (15/72; elapsed 16.3 min)
+2026-11-29 12:24:43 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'SCT-A') in 16.8 min (16/72; elapsed 16.9 min)
+2026-11-29 12:26:20 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'SCT-C') in 2.8 min (17/72; elapsed 18.5 min)
+2026-11-29 12:26:55 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'JDC-A') in 2.8 min (18/72; elapsed 19.1 min)
+2026-11-29 12:27:00 [scanner] FAILED ('smollm2-1.7b-instruct', 'bbh', 'COR-B'): AssertionError: 1.049041748046875e-05
+2026-11-29 12:27:03 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'JDC-B') in 2.9 min (20/72; elapsed 19.2 min)
+2026-11-29 12:27:21 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'JDC-C') in 2.6 min (21/72; elapsed 19.5 min)
+2026-11-29 12:28:58 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'COR-A') in 2.6 min (22/72; elapsed 21.2 min)
+2026-11-29 12:29:48 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'COR-C') in 2.8 min (23/72; elapsed 22.0 min)
+2026-11-29 12:30:18 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'ERI-A') in 3.2 min (24/72; elapsed 22.5 min)
+2026-11-29 12:30:23 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'ERI-B') in 3.0 min (25/72; elapsed 22.6 min)
+2026-11-29 12:30:46 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'SCT-C') in 12.9 min (26/72; elapsed 22.9 min)
+2026-11-29 12:31:27 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'ERI-C') in 2.5 min (27/72; elapsed 23.6 min)
+2026-11-29 12:33:39 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'SCT-B') in 3.3 min (28/72; elapsed 25.8 min)
+2026-11-29 12:33:45 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'ERI-C') in 12.8 min (29/72; elapsed 25.9 min)
+2026-11-29 12:33:59 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'COR-B') in 14.0 min (30/72; elapsed 26.2 min)
+2026-11-29 12:34:31 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'ERI-A') in 14.0 min (31/72; elapsed 26.7 min)
+2026-11-29 12:35:06 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'COR-C') in 15.0 min (32/72; elapsed 27.3 min)
+2026-11-29 12:36:27 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'SCT-C') in 6.1 min (33/72; elapsed 28.6 min)
+2026-11-29 12:36:37 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'JDC-A') in 5.8 min (34/72; elapsed 28.8 min)
+2026-11-29 12:37:04 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'JDC-A') in 17.8 min (35/72; elapsed 29.2 min)
+2026-11-29 12:37:06 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'ERI-B') in 16.5 min (36/72; elapsed 29.3 min)
+2026-11-29 12:37:30 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'JDC-B') in 6.0 min (37/72; elapsed 29.7 min)
+2026-11-29 12:38:06 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'JDC-C') in 4.5 min (38/72; elapsed 30.3 min)
+2026-11-29 12:38:24 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'COR-A') in 4.7 min (39/72; elapsed 30.6 min)
+2026-11-29 12:38:27 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'SCT-A') in 8.6 min (40/72; elapsed 30.6 min)
+2026-11-29 12:38:35 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'COR-C') in 4.1 min (41/72; elapsed 30.8 min)
+2026-11-29 12:38:52 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'COR-B') in 4.9 min (42/72; elapsed 31.0 min)
+2026-11-29 12:38:56 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'COR-A') in 19.2 min (43/72; elapsed 31.1 min)
+2026-11-29 12:38:59 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'SCT-A') in 1.9 min (44/72; elapsed 31.2 min)
+2026-11-29 12:39:09 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'SCT-B') in 2.1 min (45/72; elapsed 31.3 min)
+2026-11-29 12:39:28 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'SCT-C') in 2.0 min (46/72; elapsed 31.7 min)
+2026-11-29 12:40:11 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'JDC-A') in 2.1 min (47/72; elapsed 32.4 min)
+2026-11-29 12:40:38 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'COR-A') in 2.0 min (48/72; elapsed 32.8 min)
+2026-11-29 12:40:44 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'JDC-C') in 2.3 min (49/72; elapsed 32.9 min)
+2026-11-29 12:40:50 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'ERI-A') in 1.9 min (50/72; elapsed 33.0 min)
+2026-11-29 12:40:51 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'JDC-B') in 2.5 min (51/72; elapsed 33.0 min)
+2026-11-29 12:41:01 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'JDC-B') in 21.5 min (52/72; elapsed 33.2 min)
+2026-11-29 12:41:01 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'COR-C') in 2.1 min (53/72; elapsed 33.2 min)
+2026-11-29 12:41:14 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'COR-B') in 2.4 min (54/72; elapsed 33.4 min)
+2026-11-29 12:41:21 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'ERI-B') in 2.2 min (55/72; elapsed 33.5 min)
+2026-11-29 12:41:23 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'ERI-A') in 6.3 min (56/72; elapsed 33.6 min)
+2026-11-29 12:41:42 [scanner] fold done ('smollm2-1.7b-instruct', 'ifeval', 'ERI-C') in 2.2 min (57/72; elapsed 33.9 min)
+2026-11-29 12:41:51 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'ERI-B') in 5.3 min (58/72; elapsed 34.0 min)
+2026-11-29 12:42:29 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'SCT-A') in 2.2 min (59/72; elapsed 34.7 min)
+2026-11-29 12:43:01 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'SCT-B') in 2.3 min (60/72; elapsed 35.2 min)
+2026-11-29 12:43:07 [scanner] fold done ('qwen2.5-3b-instruct', 'mmlu', 'JDC-C') in 23.5 min (61/72; elapsed 35.3 min)
+2026-11-29 12:43:08 [scanner] fold done ('qwen2.5-3b-instruct', 'bbh', 'ERI-C') in 6.5 min (62/72; elapsed 35.3 min)
+2026-11-29 12:43:16 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'JDC-B') in 2.3 min (63/72; elapsed 35.4 min)
+2026-11-29 12:43:22 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'JDC-C') in 2.4 min (64/72; elapsed 35.6 min)
+2026-11-29 12:43:26 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'COR-A') in 2.4 min (65/72; elapsed 35.6 min)
+2026-11-29 12:43:29 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'COR-C') in 2.1 min (66/72; elapsed 35.7 min)
+2026-11-29 12:43:31 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'SCT-C') in 2.8 min (67/72; elapsed 35.7 min)
+2026-11-29 12:43:35 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'JDC-A') in 2.7 min (68/72; elapsed 35.8 min)
+2026-11-29 12:43:38 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'ERI-A') in 2.2 min (69/72; elapsed 35.8 min)
+2026-11-29 12:43:42 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'ERI-B') in 2.0 min (70/72; elapsed 35.9 min)
+2026-11-29 12:43:43 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'COR-B') in 2.4 min (71/72; elapsed 35.9 min)
+2026-11-29 12:43:45 [scanner] fold done ('qwen2.5-3b-instruct', 'ifeval', 'ERI-C') in 1.9 min (72/72; elapsed 35.9 min)
+1 folds failed; see diagnostics/
+/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/../LM_Harness_Baseline_Validation/.venv/bin/python failed with exit status 1.
+verify PASS: 80,400 unique, finite, hash-verified vectors matching benchmark contexts
+2026-11-29 12:45:05 [scanner] scanner run: features verified; splits saved; fingerprint 45706c7f47dff88d
+2026-11-29 12:45:05 [scanner] 71 folds already complete; 1 to run with 14 workers
+2026-11-29 12:45:54 [scanner] fold done ('smollm2-1.7b-instruct', 'bbh', 'COR-B') in 0.8 min (1/1; elapsed 0.9 min)
+2026-11-29 12:45:54 [scanner] all 72 folds complete; scanner wall 0.9 min this session
+2026-11-29 12:45:55 [scanner] analyse: 72 folds, 1,440 neural runs loaded; text baseline fitted
+2026-11-29 12:46:08 [scanner] recomputed ROC-AUC from saved predictions for 1656 runs: identical
+2026-11-29 12:46:28 [scanner] bootstrap: 2000 replicates; 264 comparison rows
+Traceback (most recent call last):
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/run_full_scanner.py", line 1256, in <module>
+    cmd_run(a.workers)
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/run_full_scanner.py", line 1214, in cmd_run
+    analyse()
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/run_full_scanner.py", line 1081, in analyse
+    figures(SUM, CMP, SEEDROWS, MET, G, PRED)
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/run_full_scanner.py", line 712, in figures
+    ax.errorbar(k, r.roc_auc_scenario_mean, yerr=[[r.roc_auc_scenario_mean - r.ci95_low],
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/matplotlib/_api/deprecation.py", line 477, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/matplotlib/__init__.py", line 1531, in inner
+    return func(
+           ^^^^^
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/LM_Harness_Baseline_Validation/.venv/lib/python3.12/site-packages/matplotlib/axes/_axes.py", line 4232, in errorbar
+    raise ValueError(
+ValueError: 'yerr' must not contain negative values
+/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/../LM_Harness_Baseline_Validation/.venv/bin/python failed with exit status 1.
+2026-11-29 12:48:13 [scanner] analyse: 72 folds, 1,440 neural runs loaded; text baseline fitted
+2026-11-29 12:48:27 [scanner] recomputed ROC-AUC from saved predictions for 1656 runs: identical
+2026-11-29 12:48:47 [scanner] bootstrap: 2000 replicates; 264 comparison rows
+2026-11-29 12:49:05 [scanner] analyse done in 0.9 min; tables, figures, RESULTS.md written
+2026-11-29 12:49:49 [scanner] analyse: 72 folds, 1,440 neural runs loaded; text baseline fitted
+2026-11-29 12:50:03 [scanner] recomputed ROC-AUC from saved predictions for 1656 runs: identical
+2026-11-29 12:50:23 [scanner] bootstrap: 2000 replicates; 264 comparison rows
+2026-11-29 12:50:40 [scanner] analyse done in 0.9 min; tables, figures, RESULTS.md written

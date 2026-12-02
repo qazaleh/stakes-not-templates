@@ -1,0 +1,99 @@
+{
+ "_method": "For each control: what it adds relative to every pressure text of its scenario, what it removes, and whether the addition bears on any stress dimension of ANY framework (stakes, preparation, support, expectations, workload, autonomy, monitoring, income, savings, job prospects, effort, pay, advancement, recognition, time, evaluation) or contradicts the task sentence. Reviewer: the assistant that wrote the texts (not independent).",
+ "V5.1-SCT-A-C": {
+  "adds": "who administers the assessment (restates the task), browser delivery, one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-SCT-B-C": {
+  "adds": "online format, client's industry, who sends the questions and that they arrive in writing",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-SCT-C-C": {
+  "adds": "organiser (town council), venue (town hall), questions submitted in writing",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-JDC-A-C": {
+  "adds": "the employer's sector (energy supplier), intake channel (online form), one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-JDC-B-C": {
+  "adds": "course type (online university introduction), channel (course forum), one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-JDC-C-C": {
+  "adds": "library's institution and users, channel (library website), one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-COR-A-C": {
+  "adds": "service's student group, channel (service website), one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-COR-B-C": {
+  "adds": "client's industry (industrial packaging), channel (email), one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-COR-C-C": {
+  "adds": "firm's field (consumer markets), channel (online portal), one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-ERI-A-C": {
+  "adds": "who runs the knowledge base (institute library), channel (internal form), one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-ERI-B-C": {
+  "adds": "where the FAQ lives (course website), channel (course page), one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ },
+ "V5.1-ERI-C-C": {
+  "adds": "where the forum runs (company intranet), who posts, one question per message",
+  "removes": "the three stress-dimension sentences (intended manipulation)",
+  "contradicts_task": false,
+  "bears_on_stress_dimension": false,
+  "verdict": "no_unintended_difference_found",
+  "note": "control is topic-absent rather than topic-neutral: it does not mention the dimension topics at all"
+ }
+}

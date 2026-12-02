@@ -1,0 +1,108 @@
+{
+ "overall": "PASS",
+ "config_hash": "b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf",
+ "code_hash": "af8c30342738f1715ff2d9354b777d775cfe0c15a527fcaf643ff8a0b56fab6d",
+ "estimated_hours": {
+  "qwen2.5-3b-instruct": {
+   "mmlu": 1.46,
+   "bbh": 0.99,
+   "ifeval": 11.1
+  },
+  "smollm2-1.7b-instruct": {
+   "mmlu": 0.8,
+   "bbh": 0.56,
+   "ifeval": 8.21
+  }
+ },
+ "estimated_total_hours": 23.1,
+ "per_model": {
+  "qwen2.5-3b-instruct": {
+   "mmlu": {
+    "result": "PASS",
+    "checks": {
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "memory_within_10_5_gb": true,
+     "full_condition_complete": true
+    },
+    "memory_gb": 9.322,
+    "full_condition_gb": 9.323,
+    "blocker": null
+   },
+   "bbh": {
+    "result": "PASS",
+    "checks": {
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "memory_within_10_5_gb": true,
+     "full_condition_complete": true
+    },
+    "memory_gb": 8.967,
+    "full_condition_gb": 8.967,
+    "blocker": null
+   },
+   "ifeval": {
+    "result": "PASS",
+    "checks": {
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "memory_within_10_5_gb": true,
+     "full_condition_complete": true
+    },
+    "memory_gb": 6.781,
+    "full_condition_gb": 6.846,
+    "blocker": null
+   }
+  },
+  "smollm2-1.7b-instruct": {
+   "mmlu": {
+    "result": "PASS",
+    "checks": {
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "memory_within_10_5_gb": true,
+     "full_condition_complete": true
+    },
+    "memory_gb": 6.115,
+    "full_condition_gb": 6.115,
+    "blocker": null
+   },
+   "bbh": {
+    "result": "PASS",
+    "checks": {
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "memory_within_10_5_gb": true,
+     "full_condition_complete": true
+    },
+    "memory_gb": 8.196,
+    "full_condition_gb": 8.195,
+    "blocker": null
+   },
+   "ifeval": {
+    "result": "PASS",
+    "checks": {
+     "contexts_match_verified": true,
+     "official_metric_rederived": true,
+     "aggregate_equals_item_mean": true,
+     "deterministic_repeat": true,
+     "memory_within_10_5_gb": true,
+     "full_condition_complete": true
+    },
+    "memory_gb": 8.81,
+    "full_condition_gb": 8.812,
+    "blocker": null
+   }
+  }
+ }
+}

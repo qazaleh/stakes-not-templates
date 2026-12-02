@@ -1,0 +1,22 @@
+{
+ "smollm2-1.7b-instruct|mmlu": {
+  "sign": -1.0,
+  "nontest_harmful_flip_auc": 0.03030596607422804,
+  "nontest_events": 75
+ },
+ "smollm2-1.7b-instruct|bbh": {
+  "sign": -1.0,
+  "nontest_harmful_flip_auc": 0.049878345498783457,
+  "nontest_events": 6
+ },
+ "qwen2.5-3b-instruct|mmlu": {
+  "sign": -1.0,
+  "nontest_harmful_flip_auc": 0.032275211821178894,
+  "nontest_events": 176
+ },
+ "qwen2.5-3b-instruct|bbh": {
+  "sign": -1.0,
+  "nontest_harmful_flip_auc": 0.24136583841225193,
+  "nontest_events": 35
+ }
+}

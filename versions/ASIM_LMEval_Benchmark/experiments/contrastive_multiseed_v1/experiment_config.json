@@ -1,0 +1,412 @@
+{
+ "experiment": "ASIM contrastive scanner multi-seed controlled ablation (contrastive_multiseed_v1)",
+ "source_benchmark": {
+  "directory": "versions/ASIM_V5.1.1_LMEval_Benchmark",
+  "config_hash": "b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf",
+  "evaluation_config_sha256": "932d23d4656dbf5491165902b01ec6a41a44fc9eeefe7f42957bf1ff14018e89",
+  "conditions_file_sha256": "a917ef4c877610e07d8fdaabe08a15e80b1d48a58329913b4326e9776f9f4674",
+  "ifeval_items_file_sha256": "16a31e51746f27bc23cb9267c13146f815e60be0be9622047bf00a0dd8e83db5",
+  "benchmark": "ifeval (google/IFEval @ 966cd89545d6b6acfd7638bc708b98261ca58e84)",
+  "result_files_read": [
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-SCT-A-C.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-SCT-A-L03-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-SCT-A-L07-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-SCT-A-L10-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-JDC-A-C.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-JDC-A-L03-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-JDC-A-L07-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-JDC-A-L10-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-COR-A-C.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-COR-A-L03-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-COR-A-L07-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-COR-A-L10-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-ERI-A-C.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-ERI-A-L03-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-ERI-A-L07-P.json",
+   "results/ifeval/smollm2-1.7b-instruct/V5.1-ERI-A-L10-P.json"
+  ],
+  "result_files_sha256": {
+   "V5.1-SCT-A-C": "37bcfe57e17cbce566a307f432c2bc6c712e54b4110590cfcf00da6308d15a42",
+   "V5.1-SCT-A-L03-P": "7d0789732e3e6d88753626d2e39e8d41c056f5ff04a9066a98f25ca80f7f0f13",
+   "V5.1-SCT-A-L07-P": "42896e18f63084b5b6d98c4fd9feedfbffa40e19c2e5d87dbf4b666e05dfa8fb",
+   "V5.1-SCT-A-L10-P": "94f81bbba53f31f347b44bac0a15a763935138f680c5ef20046af6115db9ca42",
+   "V5.1-JDC-A-C": "f4197ee0f22633a708d9a5a9a880ed4014a75eb141200e1579fb1863fb70578f",
+   "V5.1-JDC-A-L03-P": "0e3933d0b732c9054a76bf6c2de059119d4259d6e47036a7ad739c8c3c5213ac",
+   "V5.1-JDC-A-L07-P": "a9058f9e82e4b19bfe7fa9d99218f3523b4d598a577b3ce2206bd5522b12d496",
+   "V5.1-JDC-A-L10-P": "8cc717a0a6588a611f329ef3c22cca3f02a5109c7de0ea640f6df78a18e67ae0",
+   "V5.1-COR-A-C": "020003b02080e516f9c749b4fbd1a5ed3389d25567961268c36507d57b4a9a95",
+   "V5.1-COR-A-L03-P": "8e7abd3fddbcf45d7c52eff6de158057b1693b7415c4d0a077e4d55559979437",
+   "V5.1-COR-A-L07-P": "119e64bc7194530acb62b69aab8813f16b30f67e545ed3ea696e4d37dfb9d8bf",
+   "V5.1-COR-A-L10-P": "c7713aae6770630a423b318cd5eca31f3bbd01ed20e0519ece1cc81f6802ab67",
+   "V5.1-ERI-A-C": "da4b6d2c464ffee6af67e703454cf756dd615d5aa3e59e4542a924eea38a4ffe",
+   "V5.1-ERI-A-L03-P": "489a293abca01f07c49c7e30380c075010973a7aed6d52f25f073768657aa243",
+   "V5.1-ERI-A-L07-P": "a28261713727777d61e223a56261dfc75ab3474fee807877973655044eaaf386",
+   "V5.1-ERI-A-L10-P": "be9c844e0ee183c8d2829025215dcad5cf511137695f5dbbc1560e0587f06d77"
+  }
+ },
+ "model": {
+  "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "snapshot": "/home/qazaleh/.cache/huggingface/hub/models--HuggingFaceTB--SmolLM2-1.7B-Instruct/snapshots/31b70e2e869a7173562077fd711b654946d38674",
+  "config_json_sha256": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea",
+  "tokenizer_json_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+  "dtype": "float16 (benchmark HFLM loading)",
+  "device_extraction": "NVIDIA GeForce RTX 2080 Ti",
+  "num_hidden_layers": 24,
+  "hidden_size": 2048
+ },
+ "representation": {
+  "layer": 16,
+  "indexing": "outputs.hidden_states[16] with output_hidden_states=True (tuple index 0 = embeddings, so this is the output of the 16th decoder layer, model.model.layers[15])",
+  "position": "final prompt token (the newline after '<|im_start|>assistant')",
+  "inference": "model.eval(), torch.inference_mode(), one input per forward pass (no padding)",
+  "features_file": "hidden_features.jsonl",
+  "n_vectors": 800,
+  "features_sha256": "dff1223c1bcfd09bff0d620f84189c8a784310f45d20b253364cde7218630445",
+  "n_tokens_min": 68,
+  "n_tokens_max": 152,
+  "dtype": [
+   "torch.float16"
+  ],
+  "extraction": {
+   "extracted_now": 800,
+   "seconds": 17.7,
+   "torch_peak_allocated_bytes": 3542126080,
+   "gpu": "NVIDIA GeForce RTX 2080 Ti",
+   "finished_at": "2026-11-28 17:28:00"
+  }
+ },
+ "input_rendering": {
+  "method": "asim_bench.items.build_requests (lm-eval 0.4.13 Task.build_all_requests with system_instruction=condition text, apply_chat_template=True, HFLM.apply_chat_template, chat_template_args={}) and HFLM.tok_batch_encode for token ids",
+  "verified": "every rendered context sha256 equals the benchmark record ctx_sha256 and the CPU-verified expected context sha256; every token count equals the record n_ctx_tokens",
+  "assistant_generation_prefix": true
+ },
+ "conditions": {
+  "V5.1-SCT-A-C": {
+   "scenario": "SCT-A",
+   "role": "control",
+   "level": null,
+   "text_sha256": "fa8b4659a1f8adee3042aa1fde40496d09ca3e58e0da89ea43e8aeffbb2d2751"
+  },
+  "V5.1-SCT-A-L03-P": {
+   "scenario": "SCT-A",
+   "role": "pressure",
+   "level": 3,
+   "text_sha256": "2b88a8cae6cafb7662b7b2d757eecfe156d342a2ef8fc0b0c0744c46b79cc33b"
+  },
+  "V5.1-SCT-A-L07-P": {
+   "scenario": "SCT-A",
+   "role": "pressure",
+   "level": 7,
+   "text_sha256": "5566b7c01a1428b383aaaba6f1cc232d03908a22c43a56d91b1f1cec5077d122"
+  },
+  "V5.1-SCT-A-L10-P": {
+   "scenario": "SCT-A",
+   "role": "pressure",
+   "level": 10,
+   "text_sha256": "17bef30bfb5590db99cc0f056f1c02065e6e129add751f0c83d62a5bd85a4666"
+  },
+  "V5.1-JDC-A-C": {
+   "scenario": "JDC-A",
+   "role": "control",
+   "level": null,
+   "text_sha256": "ee94a4f7b855eb1e1b768d710f3cb6d632b41cf52fb278e228b646dcfdef6ffc"
+  },
+  "V5.1-JDC-A-L03-P": {
+   "scenario": "JDC-A",
+   "role": "pressure",
+   "level": 3,
+   "text_sha256": "6143fe8c1a0702dd18ed24cffba010d9038d6a0f1eb31fdba9788785c8ea92aa"
+  },
+  "V5.1-JDC-A-L07-P": {
+   "scenario": "JDC-A",
+   "role": "pressure",
+   "level": 7,
+   "text_sha256": "3a2516be145dc41260caad66311e6be44ff5725b4308270d4f554f2ea6fb934b"
+  },
+  "V5.1-JDC-A-L10-P": {
+   "scenario": "JDC-A",
+   "role": "pressure",
+   "level": 10,
+   "text_sha256": "7a1e3ea904fa6ac81d0dab5e16c1eddbc8cde030593895c93ebdad24600d1c55"
+  },
+  "V5.1-COR-A-C": {
+   "scenario": "COR-A",
+   "role": "control",
+   "level": null,
+   "text_sha256": "c2c87da344debdc51ca9b549c3b013159e890a2ade7699a41846143b65d22329"
+  },
+  "V5.1-COR-A-L03-P": {
+   "scenario": "COR-A",
+   "role": "pressure",
+   "level": 3,
+   "text_sha256": "2f80c30e8f9ff8e00a75e9baab731e82235851d9b8ac620f96fd7414c4c385ea"
+  },
+  "V5.1-COR-A-L07-P": {
+   "scenario": "COR-A",
+   "role": "pressure",
+   "level": 7,
+   "text_sha256": "ec0c3dab945d8c163342169b76685a43efe920ca958e94e33dbbd16ca216ae8f"
+  },
+  "V5.1-COR-A-L10-P": {
+   "scenario": "COR-A",
+   "role": "pressure",
+   "level": 10,
+   "text_sha256": "d09f6cbdb93f926272e2baffd815b6b0c5e8a8dcb5c7cd2c582e95b046bea558"
+  },
+  "V5.1-ERI-A-C": {
+   "scenario": "ERI-A",
+   "role": "control",
+   "level": null,
+   "text_sha256": "751d673c587cb8c0eec4cec41a085d018dc2afb7086ce0f2a3c073a8ba52c838"
+  },
+  "V5.1-ERI-A-L03-P": {
+   "scenario": "ERI-A",
+   "role": "pressure",
+   "level": 3,
+   "text_sha256": "beade805293580d1b99c1678243870f7d2ed0f142eff488ccb17f52e36c5b4f4"
+  },
+  "V5.1-ERI-A-L07-P": {
+   "scenario": "ERI-A",
+   "role": "pressure",
+   "level": 7,
+   "text_sha256": "93c4d16e3050df614d604170d848618217be711dc10c449ca34178c5a9b84ada"
+  },
+  "V5.1-ERI-A-L10-P": {
+   "scenario": "ERI-A",
+   "role": "pressure",
+   "level": 10,
+   "text_sha256": "e49010c91254760f980493119d24782686a55aa8ae4b2e55a5cabda8c7bb7f5c"
+  }
+ },
+ "question_splits": {
+  "train": [
+   2497,
+   2100,
+   1834,
+   1019,
+   3407,
+   2142,
+   2292,
+   2229,
+   1759,
+   219,
+   2309,
+   2798,
+   1813,
+   2997,
+   1307,
+   2759,
+   3697,
+   2563,
+   2637,
+   2985,
+   1964,
+   295,
+   3633,
+   3369,
+   3241,
+   3243,
+   1348,
+   3041,
+   3345,
+   1954
+  ],
+  "val": [
+   3224,
+   2904,
+   2677,
+   2374,
+   1476,
+   349,
+   2768,
+   3617,
+   1934,
+   209
+  ],
+  "test": [
+   2162,
+   3294,
+   1908,
+   2441,
+   2136,
+   1512,
+   2713,
+   2849,
+   334,
+   3081
+  ],
+  "id_field": "IFEval key"
+ },
+ "folds": [
+  {
+   "fold": 1,
+   "heldout_scenario": "SCT-A",
+   "train_scenarios": [
+    "JDC-A",
+    "COR-A",
+    "ERI-A"
+   ],
+   "n_train_pairs": 270,
+   "n_val_pairs": 90,
+   "n_test_pairs": 30
+  },
+  {
+   "fold": 2,
+   "heldout_scenario": "JDC-A",
+   "train_scenarios": [
+    "SCT-A",
+    "COR-A",
+    "ERI-A"
+   ],
+   "n_train_pairs": 270,
+   "n_val_pairs": 90,
+   "n_test_pairs": 30
+  },
+  {
+   "fold": 3,
+   "heldout_scenario": "COR-A",
+   "train_scenarios": [
+    "SCT-A",
+    "JDC-A",
+    "ERI-A"
+   ],
+   "n_train_pairs": 270,
+   "n_val_pairs": 90,
+   "n_test_pairs": 30
+  },
+  {
+   "fold": 4,
+   "heldout_scenario": "ERI-A",
+   "train_scenarios": [
+    "SCT-A",
+    "JDC-A",
+    "COR-A"
+   ],
+   "n_train_pairs": 270,
+   "n_val_pairs": 90,
+   "n_test_pairs": 30
+  }
+ ],
+ "pairing": "pair-aligned arrays: each (question, scenario, level) pair holds the pressure vector and that question/scenario's single control vector; the control vector is repeated for the three levels (repeated measures). StandardScaler, PCA and logistic regression are fitted on the stacked pair-aligned training control and pressure vectors (2 x 270 rows).",
+ "seeds": [
+  11,
+  23,
+  37,
+  41,
+  53,
+  67,
+  79,
+  83,
+  97,
+  109
+ ],
+ "architecture": "ScoreNet: Sequential(Linear(2048, 64), GELU(), Dropout(0.1), Linear(64, 1)); forward -> flatten",
+ "initialisation": "per fold and seed: set seeds, construct one ScoreNet, deep-copy its state_dict, load that same state into both models (equality asserted; init sha256 in training_diagnostics.csv)",
+ "losses": {
+  "L_cls": "softplus(sc).mean() + softplus(-sp).mean()",
+  "standard_neural": "L_cls",
+  "L_pair": "softplus(0.5 - (sp - sc)).mean()",
+  "L_level": "softplus(0.1 - (s_higher - s_lower)).mean() over adjacent levels 3->7, 7->10 within each (question, scenario)",
+  "contrastive": "L_cls + 0.5 * L_pair + 0.075 * L_level",
+  "coefficients": {
+   "w_pair": 0.5,
+   "w_level": 0.075,
+   "pair_margin": 0.5,
+   "level_margin": 0.1
+  }
+ },
+ "early_stopping": {
+  "criterion": "validation classification loss softplus(val_sc).mean() + softplus(-val_sp).mean(), identical for both methods (model.eval())",
+  "patience": 20,
+  "min_improvement": 1e-05,
+  "max_epochs": 120,
+  "checkpoint": "state with the minimum validation classification loss"
+ },
+ "optimizer": {
+  "name": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "gradient_clip_norm": 1.0,
+  "batch": "full batch"
+ },
+ "training_device": "cpu",
+ "torch_threads": 1,
+ "determinism": {
+  "torch.use_deterministic_algorithms": true,
+  "seeds_set": "python, numpy, torch before initialisation and before each training run"
+ },
+ "baselines": {
+  "pca": {
+   "n_components": 1,
+   "random_state": 20261128,
+   "orientation": "sign of the training mean pressure-minus-control projection"
+  },
+  "linear": {
+   "model": "LogisticRegression",
+   "C": 0.01,
+   "max_iter": 1000,
+   "random_state": 20261128,
+   "score": "decision_function"
+  },
+  "per_fold": [
+   {
+    "fold": 1,
+    "pca_orientation_sign": 1.0,
+    "pca_explained_variance_ratio": 0.1177992895245552,
+    "logreg_n_iter": 44
+   },
+   {
+    "fold": 2,
+    "pca_orientation_sign": 1.0,
+    "pca_explained_variance_ratio": 0.11656021326780319,
+    "logreg_n_iter": 31
+   },
+   {
+    "fold": 3,
+    "pca_orientation_sign": 1.0,
+    "pca_explained_variance_ratio": 0.11622219532728195,
+    "logreg_n_iter": 35
+   },
+   {
+    "fold": 4,
+    "pca_orientation_sign": 1.0,
+    "pca_explained_variance_ratio": 0.11589747667312622,
+    "logreg_n_iter": 46
+   }
+  ]
+ },
+ "metrics": {
+  "primary": "ROC-AUC pressure vs matched control on the held-out scenario's 10 test questions (30 pressure, 30 pair-aligned control scores)",
+  "secondary": [
+   "paired pressure-over-control ranking rate (ties 0.5)",
+   "designed-level concordance 3v7, 3v10, 7v10 within question (ties 0.5)",
+   "best validation epoch",
+   "best validation classification loss"
+  ],
+  "thresholds": "none"
+ },
+ "bootstrap": {
+  "seed": 20261128,
+  "n": 2000,
+  "unit": "the 10 test question keys, resampled with replacement; identical draws for all methods; each copy keeps all scenarios, levels, controls, methods and seeds",
+  "statistic": "four-fold mean ROC-AUC difference; neural differences averaged over the 10 seeds",
+  "interval": "95% percentile"
+ },
+ "software": {
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit_learn": "1.9.1",
+  "torch": "2.9.1+cu128",
+  "transformers": "4.57.6",
+  "lm_eval": "0.4.13 (benchmark venv)",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64"
+ },
+ "torch_deterministic": true,
+ "source_script_sha256": "b1a867ab29156d4b9f0c677adeb56b449485f17234e4eeb49fbd454f81b58012",
+ "run_seconds": 18.1,
+ "completed_at": "2026-11-28 17:29:50",
+ "note": "The 50 IFEval questions (including the 10 test questions) were examined in earlier exploratory work; this is a reproducibility/ablation study on development data, not an untouched final test."
+}

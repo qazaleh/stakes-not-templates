@@ -1,0 +1,365 @@
+{
+ "experiment": "dual_objective_scanner_v1",
+ "source_experiments": [
+  "full_scanner_v1",
+  "scanner_behavioral_link_v1"
+ ],
+ "fingerprint": "8f2552652745e926afb1d277e9e09ee20c9530da5d6f50cdb73203e8a5984621",
+ "prespecification": {
+  "primary_seed": 11,
+  "loss": "L_total = L_pressure + L_correctness + 0.5 L_paired_change + 0.5 L_margin_change (margin MMLU/BBH only)",
+  "checkpoint_selection": "minimum validation value of the variant's own objective (multitask: L_total; behavior_only: L_behavior; mlp_pressure: L_pressure, original train_one)",
+  "evaluability": ">= 10 events from >= 3 distinct test questions (Task B: each class; Task C: harmful flips / non-zero paired changes)",
+  "pressure_preserved_rule": "95% CI lower bound of AUC(multitask) - AUC(original MLP, seed 11) > -0.02 in a cell",
+  "holm_families": {
+   "A": "multitask - mlp_pressure pressure AUC (6 cells)",
+   "B1": "multitask Task-B ROC-AUC vs 0.5 (evaluable cells)",
+   "B2": "multitask - behavior_only Task-B ROC-AUC (evaluable cells)",
+   "C1": "multitask Task-C: Spearman(pred, delta correctness) vs 0, harmful-flip AUC vs 0.5, margin-change Spearman vs 0 (evaluable cells)",
+   "C2": "multitask - behavior_only for the same Task-C metrics (evaluable cells)"
+  },
+  "multi_seed_trigger": "run the 9 remaining original seeds only if at least one family-B2 or family-C2 test has Holm p < 0.05 in favour of multitask",
+  "bootstrap": "question-clustered (test questions resampled within model x benchmark; identical draws for all methods), B = 2000, seed 20261130; U-statistic AUC; percentile CIs; two-sided bootstrap p",
+  "no_cross_fold_pooling": "AUC = concordance only within the held-out scenario (fold); AP and Spearman computed per fold and averaged; Brier/MAE are per-sample losses on a probability/margin scale",
+  "score_methods_on_probability_metrics": "PCA(1) and the pressure-only MLP have no probability output: for Task-B Brier/AUC/AP they are mapped to P(correct) by a logistic (Platt) fit on the fold's validation samples (orientation fixed on validation)",
+  "neutral_confidence_orientation": "sign fixed on non-test (train + validation) questions only"
+ },
+ "architecture": {
+  "shared": "Linear(2048,64)-GELU-Dropout(0.1)",
+  "pressure_head": "Linear(64,1)",
+  "behavior_head": "Linear(64,2) [correctness logit, margin]",
+  "init": "encoder + pressure head = original ScoreNet init (seed 11); behaviour head drawn next from the same seeded RNG; identical for all variants"
+ },
+ "training": {
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "max_epochs": 120,
+  "patience": 20,
+  "min_improvement": 1e-05,
+  "grad_clip": 1.0,
+  "batch": "full batch (as original)",
+  "w_paired_change": 0.5,
+  "w_margin_change": 0.5,
+  "huber_delta": 1.0,
+  "control_row_weight_in_correctness_bce": 0.1,
+  "preprocessing": "StandardScaler fitted on training pairs (as original)",
+  "margin_target": "gold-answer margin = score(gold) - max score(other); BBH uses lm-eval acc_norm length-normalised log-likelihoods; scaled by the training-pair SD"
+ },
+ "data": {
+  "models": {
+   "smollm2-1.7b-instruct": "SmolLM2-1.7B",
+   "qwen2.5-3b-instruct": "Qwen2.5-3B"
+  },
+  "hidden_layer": {
+   "smollm2-1.7b-instruct": "hidden_states[16] of 24",
+   "qwen2.5-3b-instruct": "hidden_states[24] of 36"
+  },
+  "folds": "12 leave-one-scenario-out x 6 model/benchmark cells = 72",
+  "split_sizes_train_val_test_questions": {
+   "mmlu": [
+    120,
+    40,
+    40
+   ],
+   "bbh": [
+    30,
+    10,
+    10
+   ],
+   "ifeval": [
+    30,
+    10,
+    10
+   ]
+  }
+ },
+ "software": {
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "torch": "2.9.1+cu128",
+  "scikit_learn": "1.9.1",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "script_sha256": "9ad8c79278228aafa753d34b8154eb2d73d8c02ce0abad8f5cd98cb4c152f691",
+ "runtime": [
+  {
+   "seeds": [
+    11
+   ],
+   "wall_seconds": 212.03694677352905,
+   "workers": 10,
+   "n_run": 72,
+   "n_failed": 0
+  }
+ ],
+ "results_summary": {
+  "seed": 11,
+  "reproduction": {
+   "pca_max_abs_dev": 0.0,
+   "mlp_seed11_max_abs_dev": 0.0,
+   "pca_max_abs_score": 44.85723876953125
+  },
+  "multi_seed_trigger": {
+   "fired": false,
+   "n_tests_favouring_multitask_holm_lt_0.05": 0
+  },
+  "neutral_confidence_orientation": {
+   "smollm2-1.7b-instruct|mmlu": {
+    "sign": -1.0,
+    "nontest_harmful_flip_auc": 0.03030596607422804,
+    "nontest_events": 75
+   },
+   "smollm2-1.7b-instruct|bbh": {
+    "sign": -1.0,
+    "nontest_harmful_flip_auc": 0.049878345498783457,
+    "nontest_events": 6
+   },
+   "qwen2.5-3b-instruct|mmlu": {
+    "sign": -1.0,
+    "nontest_harmful_flip_auc": 0.032275211821178894,
+    "nontest_events": 176
+   },
+   "qwen2.5-3b-instruct|bbh": {
+    "sign": -1.0,
+    "nontest_harmful_flip_auc": 0.24136583841225193,
+    "nontest_events": 35
+   }
+  },
+  "holm_families": {
+   "A": [
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "mmlu",
+     "metric": "A",
+     "comparison": "multitask - mlp_pressure",
+     "difference": -0.07,
+     "ci95_low": -0.1107,
+     "ci95_high": -0.0339,
+     "p_holm": 0.006
+    },
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "bbh",
+     "metric": "A",
+     "comparison": "multitask - mlp_pressure",
+     "difference": -0.0375,
+     "ci95_low": -0.0917,
+     "ci95_high": 0.0015,
+     "p_holm": 0.1949
+    },
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "ifeval",
+     "metric": "A",
+     "comparison": "multitask - mlp_pressure",
+     "difference": -0.1201,
+     "ci95_low": -0.1928,
+     "ci95_high": -0.0372,
+     "p_holm": 0.052
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "mmlu",
+     "metric": "A",
+     "comparison": "multitask - mlp_pressure",
+     "difference": 0.0033,
+     "ci95_low": -0.0042,
+     "ci95_high": 0.0112,
+     "p_holm": 0.3868
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "bbh",
+     "metric": "A",
+     "comparison": "multitask - mlp_pressure",
+     "difference": -0.0086,
+     "ci95_low": -0.0209,
+     "ci95_high": 0.0015,
+     "p_holm": 0.2019
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "ifeval",
+     "metric": "A",
+     "comparison": "multitask - mlp_pressure",
+     "difference": -0.2098,
+     "ci95_low": -0.2965,
+     "ci95_high": -0.1147,
+     "p_holm": 0.006
+    }
+   ],
+   "B2": [
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "mmlu",
+     "metric": "B_auc",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.0718,
+     "ci95_low": -0.1706,
+     "ci95_high": 0.0092,
+     "p_holm": 0.4978
+    },
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "bbh",
+     "metric": "B_auc",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.0794,
+     "ci95_low": -0.3441,
+     "ci95_high": 0.0,
+     "p_holm": 1.0
+    },
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "ifeval",
+     "metric": "B_auc",
+     "comparison": "multitask - behavior_only",
+     "difference": 0.0002,
+     "ci95_low": -0.0021,
+     "ci95_high": 0.0015,
+     "p_holm": 1.0
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "mmlu",
+     "metric": "B_auc",
+     "comparison": "multitask - behavior_only",
+     "difference": 0.0175,
+     "ci95_low": -0.0452,
+     "ci95_high": 0.088,
+     "p_holm": 1.0
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "bbh",
+     "metric": "B_auc",
+     "comparison": "multitask - behavior_only",
+     "difference": 0.2233,
+     "ci95_low": -0.1133,
+     "ci95_high": 0.5487,
+     "p_holm": 1.0
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "ifeval",
+     "metric": "B_auc",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.0015,
+     "ci95_low": -0.0087,
+     "ci95_high": 0.0007,
+     "p_holm": 1.0
+    }
+   ],
+   "C2": [
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "mmlu",
+     "metric": "C_msp",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.1876,
+     "ci95_low": -0.3787,
+     "ci95_high": 0.0082,
+     "p_holm": 0.5667
+    },
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "bbh",
+     "metric": "C_msp",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.0655,
+     "ci95_low": -0.2735,
+     "ci95_high": 0.1003,
+     "p_holm": 1.0
+    },
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "ifeval",
+     "metric": "C_sp",
+     "comparison": "multitask - behavior_only",
+     "difference": 0.0339,
+     "ci95_low": -0.0121,
+     "ci95_high": 0.0668,
+     "p_holm": 0.6877
+    },
+    {
+     "model": "smollm2-1.7b-instruct",
+     "benchmark": "ifeval",
+     "metric": "C_hauc",
+     "comparison": "multitask - behavior_only",
+     "difference": 0.0447,
+     "ci95_low": -0.0219,
+     "ci95_high": 0.0971,
+     "p_holm": 0.6877
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "mmlu",
+     "metric": "C_sp",
+     "comparison": "multitask - behavior_only",
+     "difference": 0.0271,
+     "ci95_low": -0.0626,
+     "ci95_high": 0.1932,
+     "p_holm": 1.0
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "mmlu",
+     "metric": "C_hauc",
+     "comparison": "multitask - behavior_only",
+     "difference": 0.3719,
+     "ci95_low": -0.089,
+     "ci95_high": 0.4907,
+     "p_holm": 0.6086
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "mmlu",
+     "metric": "C_msp",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.1053,
+     "ci95_low": -0.2137,
+     "ci95_high": 0.0137,
+     "p_holm": 0.6086
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "bbh",
+     "metric": "C_msp",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.3043,
+     "ci95_low": -0.5585,
+     "ci95_high": 0.0377,
+     "p_holm": 0.6086
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "ifeval",
+     "metric": "C_sp",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.0151,
+     "ci95_low": -0.0333,
+     "ci95_high": 0.0021,
+     "p_holm": 0.6086
+    },
+    {
+     "model": "qwen2.5-3b-instruct",
+     "benchmark": "ifeval",
+     "metric": "C_hauc",
+     "comparison": "multitask - behavior_only",
+     "difference": -0.0267,
+     "ci95_low": -0.0498,
+     "ci95_high": -0.0027,
+     "p_holm": 0.3604
+    }
+   ]
+  },
+  "pressure_preserved_cells": [
+   {
+    "model": "qwen2.5-3b-instruct",
+    "benchmark": "mmlu"
+   }
+  ],
+  "analysis_runtime_seconds": 21
+ }
+}

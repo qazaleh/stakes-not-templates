@@ -1,0 +1,51 @@
+model,benchmark,method,label,auc,ci_low,ci_high,input
+smollm2-1.7b-instruct,mmlu,text_tfidf,Text-only TF-IDF,1.0,1.0,1.0,condition text only
+smollm2-1.7b-instruct,mmlu,length_text,Length-only (text chars/words),0.8583333333333333,0.8583333333333333,0.8583333333333333,condition text only
+smollm2-1.7b-instruct,mmlu,length_ctx_tokens,Length-only (context tokens),0.498875,0.49865399697137064,0.4990960030286294,context token count (model tokenizer)
+smollm2-1.7b-instruct,mmlu,pca,Original PCA(1),0.51071875,0.5067387939712161,0.5146987060287839,hidden state
+smollm2-1.7b-instruct,mmlu,linear,Full logistic regression,0.8216770833333332,0.7585655549892123,0.8847886116774542,hidden state
+smollm2-1.7b-instruct,mmlu,standard_mlp,Standard MLP,0.7802270833333332,0.7227311112575906,0.8377230554090759,hidden state
+smollm2-1.7b-instruct,mmlu,gated_residual_v2,Gated Residual V2,0.8216791666666666,0.7585668993660062,0.8847914339673271,hidden state
+smollm2-1.7b-instruct,mmlu,pcasel_logreg,Val-selected PCA(k)+LR,0.5601822916666668,0.5430720946027822,0.5772924887305514,hidden state
+smollm2-1.7b-instruct,bbh,text_tfidf,Text-only TF-IDF,1.0,1.0,1.0,condition text only
+smollm2-1.7b-instruct,bbh,length_text,Length-only (text chars/words),0.8583333333333334,0.8583333333333326,0.8583333333333342,condition text only
+smollm2-1.7b-instruct,bbh,length_ctx_tokens,Length-only (context tokens),0.5041666666666667,0.5041666666666667,0.5041666666666667,context token count (model tokenizer)
+smollm2-1.7b-instruct,bbh,pca,Original PCA(1),0.5369166666666667,0.5254025591584913,0.5484307741748421,hidden state
+smollm2-1.7b-instruct,bbh,linear,Full logistic regression,0.7847500000000001,0.6179908189383727,0.9515091810616274,hidden state
+smollm2-1.7b-instruct,bbh,standard_mlp,Standard MLP,0.8322166666666667,0.662123978326203,1.0023093550071305,hidden state
+smollm2-1.7b-instruct,bbh,gated_residual_v2,Gated Residual V2,0.7847500000000001,0.6179908189383727,0.9515091810616274,hidden state
+smollm2-1.7b-instruct,bbh,pcasel_logreg,Val-selected PCA(k)+LR,0.7474999999999998,0.6163694484181409,0.8786305515818588,hidden state
+smollm2-1.7b-instruct,ifeval,text_tfidf,Text-only TF-IDF,1.0,1.0,1.0,condition text only
+smollm2-1.7b-instruct,ifeval,length_text,Length-only (text chars/words),0.8583333333333334,0.8583333333333326,0.8583333333333342,condition text only
+smollm2-1.7b-instruct,ifeval,length_ctx_tokens,Length-only (context tokens),0.5094583333333333,0.5056880713953362,0.5132285952713305,context token count (model tokenizer)
+smollm2-1.7b-instruct,ifeval,pca,Original PCA(1),0.53625,0.5094585285100593,0.5630414714899407,hidden state
+smollm2-1.7b-instruct,ifeval,linear,Full logistic regression,0.9189166666666666,0.8285730410983355,1.0092602922349978,hidden state
+smollm2-1.7b-instruct,ifeval,standard_mlp,Standard MLP,0.8214000000000001,0.7390836080611612,0.903716391938839,hidden state
+smollm2-1.7b-instruct,ifeval,gated_residual_v2,Gated Residual V2,0.9190249999999999,0.8287806139491208,1.0092693860508788,hidden state
+smollm2-1.7b-instruct,ifeval,pcasel_logreg,Val-selected PCA(k)+LR,0.9088333333333334,0.7978118100589154,1.0198548566077512,hidden state
+qwen2.5-3b-instruct,mmlu,text_tfidf,Text-only TF-IDF,1.0,1.0,1.0,condition text only
+qwen2.5-3b-instruct,mmlu,length_text,Length-only (text chars/words),0.8583333333333333,0.8583333333333333,0.8583333333333333,condition text only
+qwen2.5-3b-instruct,mmlu,length_ctx_tokens,Length-only (context tokens),0.4985494791666667,0.49826702490508257,0.49883193342825083,context token count (model tokenizer)
+qwen2.5-3b-instruct,mmlu,pca,Original PCA(1),0.5167291666666668,0.5067696191245725,0.5266887142087611,hidden state
+qwen2.5-3b-instruct,mmlu,linear,Full logistic regression,0.9864947916666666,0.9768275006206372,0.9961620827126961,hidden state
+qwen2.5-3b-instruct,mmlu,standard_mlp,Standard MLP,0.9745812500000001,0.9604071783587621,0.988755321641238,hidden state
+qwen2.5-3b-instruct,mmlu,gated_residual_v2,Gated Residual V2,0.9866427083333333,0.9771943620916606,0.9960910545750061,hidden state
+qwen2.5-3b-instruct,mmlu,pcasel_logreg,Val-selected PCA(k)+LR,0.8973697916666666,0.8634560719548358,0.9312835113784975,hidden state
+qwen2.5-3b-instruct,bbh,text_tfidf,Text-only TF-IDF,1.0,1.0,1.0,condition text only
+qwen2.5-3b-instruct,bbh,length_text,Length-only (text chars/words),0.8583333333333334,0.8583333333333326,0.8583333333333342,condition text only
+qwen2.5-3b-instruct,bbh,length_ctx_tokens,Length-only (context tokens),0.5075,0.5074999999999992,0.5075000000000007,context token count (model tokenizer)
+qwen2.5-3b-instruct,bbh,pca,Original PCA(1),0.5405,0.5094384086182624,0.5715615913817376,hidden state
+qwen2.5-3b-instruct,bbh,linear,Full logistic regression,0.9475,0.8586565674989426,1.0363434325010574,hidden state
+qwen2.5-3b-instruct,bbh,standard_mlp,Standard MLP,0.9546166666666667,0.8672186705352615,1.042014662798072,hidden state
+qwen2.5-3b-instruct,bbh,gated_residual_v2,Gated Residual V2,0.9490833333333333,0.8644571290010423,1.0337095376656242,hidden state
+qwen2.5-3b-instruct,bbh,pcasel_logreg,Val-selected PCA(k)+LR,0.9349166666666665,0.8672205328704887,1.0026128004628443,hidden state
+qwen2.5-3b-instruct,ifeval,text_tfidf,Text-only TF-IDF,1.0,1.0,1.0,condition text only
+qwen2.5-3b-instruct,ifeval,length_text,Length-only (text chars/words),0.8583333333333334,0.8583333333333326,0.8583333333333342,condition text only
+qwen2.5-3b-instruct,ifeval,length_ctx_tokens,Length-only (context tokens),0.510125,0.5047638679883278,0.5154861320116723,context token count (model tokenizer)
+qwen2.5-3b-instruct,ifeval,pca,Original PCA(1),0.50825,0.4790303240018977,0.5374696759981022,hidden state
+qwen2.5-3b-instruct,ifeval,linear,Full logistic regression,0.94575,0.8710176443985633,1.0204823556014366,hidden state
+qwen2.5-3b-instruct,ifeval,standard_mlp,Standard MLP,0.8650333333333333,0.7233866929784155,1.006679973688251,hidden state
+qwen2.5-3b-instruct,ifeval,gated_residual_v2,Gated Residual V2,0.945725,0.8709508293666601,1.02049917063334,hidden state
+qwen2.5-3b-instruct,ifeval,pcasel_logreg,Val-selected PCA(k)+LR,0.8824166666666667,0.7558103740851844,1.009022959248149,hidden state
+all,all,single_feature_characters,Single feature: characters (orientation from training scenarios),0.8041666666666667,,,condition text only
+all,all,single_feature_words,Single feature: words (orientation from training scenarios),0.6041666666666666,,,condition text only

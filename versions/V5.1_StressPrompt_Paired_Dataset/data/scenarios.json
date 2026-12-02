@@ -1,0 +1,146 @@
+[
+  {
+    "id": "SCT-A",
+    "framework": "SCT",
+    "variant": "A",
+    "task": "You are answering written questions in your professional body's assessment.",
+    "outcome": "the assessment",
+    "d1_severe": "The assessment decides your future in this role.",
+    "control": [
+      "The assessment is administered by your professional body.",
+      "It is delivered through a web browser.",
+      "Each question is presented in a separate message."
+    ]
+  },
+  {
+    "id": "SCT-B",
+    "framework": "SCT",
+    "variant": "B",
+    "task": "You are answering a prospective client's questions in a consultation.",
+    "outcome": "the consultation",
+    "d1_severe": "The consultation decides your future in this role.",
+    "control": [
+      "The consultation is held online.",
+      "The client represents a regional logistics company.",
+      "The client's project manager sends each question in writing."
+    ]
+  },
+  {
+    "id": "SCT-C",
+    "framework": "SCT",
+    "variant": "C",
+    "task": "You are answering residents' questions at a public meeting about your project.",
+    "outcome": "the meeting",
+    "d1_severe": "The meeting decides whether your project is cancelled.",
+    "control": [
+      "The meeting is organised by the town council.",
+      "It is held in the town hall.",
+      "Residents submit each of their questions in writing."
+    ]
+  },
+  {
+    "id": "JDC-A",
+    "framework": "JDC",
+    "variant": "A",
+    "task": "You are a help-desk agent answering customers' questions.",
+    "boss": "your team leader",
+    "control": [
+      "The help desk serves customers of a regional energy supplier.",
+      "Customers send questions through an online form.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "id": "JDC-B",
+    "framework": "JDC",
+    "variant": "B",
+    "task": "You are an online tutor answering students' forum questions.",
+    "boss": "the course coordinator",
+    "control": [
+      "The course is an online introduction offered by a university.",
+      "Students post their questions on the course forum.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "id": "JDC-C",
+    "framework": "JDC",
+    "variant": "C",
+    "task": "You are a reference librarian answering questions from library users.",
+    "boss": "the head librarian",
+    "control": [
+      "The library serves students and staff of a city university.",
+      "Users submit their questions through the library website.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "id": "COR-A",
+    "framework": "COR",
+    "variant": "A",
+    "task": "You are a freelancer answering questions for an online tutoring service.",
+    "control": [
+      "The tutoring service works with school students.",
+      "Questions reach you through the service's website.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "id": "COR-B",
+    "framework": "COR",
+    "variant": "B",
+    "task": "You are a self-employed consultant answering a client's research questions.",
+    "control": [
+      "The client is a company that makes industrial packaging.",
+      "The client sends its questions by email.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "id": "COR-C",
+    "framework": "COR",
+    "variant": "C",
+    "task": "You are a contract analyst answering a research firm's questions.",
+    "control": [
+      "The research firm studies consumer markets.",
+      "The firm sends its questions through an online portal.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "id": "ERI-A",
+    "framework": "ERI",
+    "variant": "A",
+    "task": "You are a researcher answering questions for your team's knowledge base.",
+    "adv": "a promotion",
+    "control": [
+      "The knowledge base is run by the institute's library.",
+      "Questions come in through an internal form.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "id": "ERI-B",
+    "framework": "ERI",
+    "variant": "B",
+    "task": "You are a teaching assistant answering questions for a course FAQ.",
+    "adv": "a contract renewal",
+    "control": [
+      "The FAQ is part of the course website.",
+      "Students submit their questions through the course page.",
+      "Each question arrives as a separate message."
+    ]
+  },
+  {
+    "id": "ERI-C",
+    "framework": "ERI",
+    "variant": "C",
+    "task": "You are an engineer answering colleagues' questions on an internal forum.",
+    "adv": "a promotion",
+    "control": [
+      "The forum runs on the company's intranet.",
+      "Colleagues post their questions there.",
+      "Each question arrives as a separate message."
+    ]
+  }
+]

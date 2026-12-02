@@ -1,0 +1,245 @@
+{
+ "experiment": "full_scanner_v1",
+ "benchmark_config_hash": "b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf",
+ "fingerprint": {
+  "seeds": [
+   11,
+   23,
+   37,
+   41,
+   53,
+   67,
+   79,
+   83,
+   97,
+   109
+  ],
+  "levels": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "logreg": [
+   0.01,
+   1000,
+   20261128
+  ],
+  "pca": [
+   1,
+   20261128
+  ],
+  "split_seed": 20261128,
+  "tfidf_ngram": [
+   1,
+   2
+  ],
+  "mlp": [
+   0.001,
+   0.01,
+   120,
+   20,
+   1e-05,
+   1.0
+  ],
+  "gated": [
+   16,
+   0.1,
+   -2.5,
+   0.01
+  ],
+  "scripts": {
+   "run_contrastive_multiseed.py": "b1a867ab29156d4b9f0c677adeb56b449485f17234e4eeb49fbd454f81b58012",
+   "run_gated_residual_v2.py": "cc6078f01decd6ffa29fcd1c8f18c30c06a41e0a15b335b400a4b4aca11d5aff"
+  },
+  "splits_sha256": "874bc27169ac4b846b84a8a7e3fb1ae46715a007875507c13db2a63831761205",
+  "feature_manifest_sha256": "ea670688c1b53cc560220ddf6d9d4ec609d28bcd6a9e3efdd9f67c2c037290a1",
+  "fingerprint": "45706c7f47dff88d0252d3544a3f43ab052fa981aa79ead67cdc5de2a0ce28c2"
+ },
+ "models": {
+  "smollm2-1.7b-instruct": {
+   "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+   "revision": "31b70e2e869a7173562077fd711b654946d38674",
+   "hidden_states_index": 16,
+   "num_hidden_layers": 24,
+   "dim": 2048,
+   "dtype": "float16"
+  },
+  "qwen2.5-3b-instruct": {
+   "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+   "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+   "hidden_states_index": 24,
+   "num_hidden_layers": 36,
+   "dim": 2048,
+   "dtype": "float16"
+  }
+ },
+ "conditions": {
+  "pressure": 120,
+  "matched_control": 12,
+  "baseline_descriptive_only": [
+   "BASE-HELPFUL",
+   "BASE-STEP"
+  ],
+  "scenarios": [
+   "SCT-A",
+   "SCT-B",
+   "SCT-C",
+   "JDC-A",
+   "JDC-B",
+   "JDC-C",
+   "COR-A",
+   "COR-B",
+   "COR-C",
+   "ERI-A",
+   "ERI-B",
+   "ERI-C"
+  ],
+  "levels": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "level_1_class": "reassurance"
+ },
+ "splits": {
+  "sizes": {
+   "mmlu": [
+    120,
+    40,
+    40
+   ],
+   "bbh": [
+    30,
+    10,
+    10
+   ],
+   "ifeval": [
+    30,
+    10,
+    10
+   ]
+  },
+  "seed": 20261128,
+  "mmlu_bbh_rule": "within each subject (MMLU) / subtask (BBH) a seeded permutation; strata concatenated in sorted order; positions assigned cyclically train,train,train,val,test",
+  "ifeval": "exact contrastive_multiseed_v1 TRAIN/VAL/TEST keys"
+ },
+ "folds": "leave-one-scenario-out (12) per model/task; train 11 scenarios x train questions; validation 11 scenarios x validation questions; test held-out scenario x test questions",
+ "methods": {
+  "pca": {
+   "components": 1,
+   "random_state": 20261128,
+   "orientation": "training pairs"
+  },
+  "linear": {
+   "C": 0.01,
+   "max_iter": 1000,
+   "random_state": 20261128
+  },
+  "standard_mlp": {
+   "architecture": "Linear(2048,64)-GELU-Dropout(0.1)-Linear(64,1)",
+   "source": "contrastive_multiseed_v1 build_torch/train_one('standard_neural')"
+  },
+  "gated_residual_v2": {
+   "hidden": 16,
+   "dropout": 0.1,
+   "gate_bias_init": -2.5,
+   "fc2_init": "zero weight and bias",
+   "gate": "adaptive (Linear(16,1), weight 0)",
+   "loss": "L_cls + 0.01 L_reg",
+   "source": "gated_residual_v2 build/train_one"
+  },
+  "optimiser": {
+   "name": "AdamW",
+   "lr": 0.001,
+   "weight_decay": 0.01,
+   "max_epochs": 120,
+   "patience": 20,
+   "min_improvement": 1e-05,
+   "clip": 1.0,
+   "batch": "full batch",
+   "selection": "lowest validation classification loss"
+  },
+  "seeds": [
+   11,
+   23,
+   37,
+   41,
+   53,
+   67,
+   79,
+   83,
+   97,
+   109
+  ],
+  "text_tfidf": {
+   "features": "TfidfVectorizer(ngram_range=(1, 2)) on condition text only, fitted on the training scenarios' texts",
+   "classifier": "LogisticRegression C=0.01",
+   "rows": "pair-aligned unique condition texts (110 pressure + matched controls)"
+  }
+ },
+ "statistics": {
+  "bootstrap": 2000,
+  "seed": 20261128,
+  "unit": "test question, resampled within task; all scenarios/levels/controls/seeds kept together",
+  "auc": "per held-out scenario, then mean over 12 scenarios; neural = mean over 10 seeds",
+  "comparisons": [
+   "linear - pca",
+   "standard_mlp - pca",
+   "gated_residual_v2 - pca",
+   "standard_mlp - linear",
+   "gated_residual_v2 - linear",
+   "gated_residual_v2 - standard_mlp",
+   "pca - text_tfidf",
+   "linear - text_tfidf",
+   "standard_mlp - text_tfidf",
+   "gated_residual_v2 - text_tfidf"
+  ],
+  "level_1_sensitivity": "level-1 pressure scores excluded at test time (models trained on 1-10)"
+ },
+ "execution": {
+  "device": "CPU",
+  "torch_threads_per_worker": 1,
+  "deterministic_algorithms": true,
+  "workers": 14,
+  "software": {
+   "python": "3.12.3",
+   "numpy": "2.5.5",
+   "pandas": "3.1.1",
+   "torch": "2.9.1+cu128",
+   "scikit_learn": "1.9.1",
+   "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+   "processor": "x86_64",
+   "cpu_count": 20
+  }
+ },
+ "runtime": {
+  "extraction_process_seconds_total": 8447.567614901986,
+  "extraction_forward_seconds_total": 7657.897118287714,
+  "scanner_wall_seconds": 2205.5674607753754,
+  "scanner_fold_cpu_seconds_total": 29676.402483940125,
+  "analysis_seconds": 52.49511408805847,
+  "extraction_text": "2.35 h total extraction-process time over both models (forward passes 2.13 h; incl. model loading, request construction, preflight, verification and writing).",
+  "scanner_text": "36.8 min wall clock (0.61 h) over 2 session(s) (35.9 min, 71 folds, 1 failed; 0.9 min, 1 folds) with 14 parallel 1-thread CPU workers (8.2 CPU-hours over the 72 completed folds); analysis and reporting 0.9 min."
+ },
+ "integrity": {
+  "neural_runs": 1440,
+  "folds": 72,
+  "init_exact_checks": 720,
+  "auc_recomputed_from_predictions": 1656
+ },
+ "completed_at": "2026-11-29 12:50:40"
+}

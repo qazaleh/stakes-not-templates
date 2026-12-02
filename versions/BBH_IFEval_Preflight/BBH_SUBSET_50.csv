@@ -1,0 +1,84 @@
+task,doc_index,target,input_preview
+leaderboard_bbh_boolean_expressions,22,True,not False or ( True ) and True is
+leaderboard_bbh_boolean_expressions,193,False,False or ( not False ) and False is
+leaderboard_bbh_causal_judgement,80,Yes,"How would a typical person answer each of the following questions about causation?
+Janet is an employee in the factory. "
+leaderboard_bbh_causal_judgement,81,No,"How would a typical person answer each of the following questions about causation?
+Tom has a huge garden and loves flowe"
+leaderboard_bbh_date_understanding,21,(B),"Yesterday, Jan 21, 2011, Jane ate 2 pizzas and 5 wings. What is the date 10 days ago in MM/DD/YYYY?
+Options:
+(A) 01/18/2"
+leaderboard_bbh_date_understanding,174,(A),"Today is Sep 9, 1909. What is the date 24 hours later in MM/DD/YYYY?
+Options:
+(A) 09/10/1909
+(B) 09/24/1909
+(C) 07/03/19"
+leaderboard_bbh_disambiguation_qa,23,(A),"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it "
+leaderboard_bbh_disambiguation_qa,118,(C),"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it "
+leaderboard_bbh_disambiguation_qa,131,(A),"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it "
+leaderboard_bbh_formal_fallacies,183,valid,"""Consumer research aims at understanding whether users of some products also tend to consume other ones, or not. The fol"
+leaderboard_bbh_formal_fallacies,190,valid,"""Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all on"
+leaderboard_bbh_geometric_shapes,128,(K),"This SVG path element <path d=""M 26.95,11.95 A 8.30,8.30 322.18 1,0 13.83,22.13 A 8.30,8.30 322.18 1,0 26.95,11.95""/> dr"
+leaderboard_bbh_geometric_shapes,195,(F),"This SVG path element <path d=""M 24.45,23.22 L 30.07,20.10 L 38.16,23.15 L 41.78,30.00 L 31.71,29.18 M 31.71,29.18 L 30."
+leaderboard_bbh_hyperbaton,112,(B),"Which sentence has the correct adjective order:
+Options:
+(A) brand-new terrible large cat
+(B) terrible large brand-new c"
+leaderboard_bbh_hyperbaton,209,(A),"Which sentence has the correct adjective order:
+Options:
+(A) lovely pink shoe
+(B) pink lovely shoe"
+leaderboard_bbh_logical_deduction_five_objects,45,(B),The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically con
+leaderboard_bbh_logical_deduction_five_objects,92,(C),The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically con
+leaderboard_bbh_logical_deduction_seven_objects,160,(E),The following paragraphs each describe a set of seven objects arranged in a fixed order. The statements are logically co
+leaderboard_bbh_logical_deduction_seven_objects,194,(G),The following paragraphs each describe a set of seven objects arranged in a fixed order. The statements are logically co
+leaderboard_bbh_logical_deduction_three_objects,136,(A),The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically co
+leaderboard_bbh_logical_deduction_three_objects,204,(C),The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically co
+leaderboard_bbh_movie_recommendation,56,(E),"Find a movie similar to Star Wars Episode V - The Empire Strikes Back, Independence Day, Terminator 2 Judgment Day, Star"
+leaderboard_bbh_movie_recommendation,82,(B),"Find a movie similar to Braveheart, Dances with Wolves, The Shawshank Redemption, The Usual Suspects:
+Options:
+(A) 3000 "
+leaderboard_bbh_movie_recommendation,112,(B),"Find a movie similar to Braveheart, Forrest Gump, The Silence of the Lambs, The Fugitive:
+Options:
+(A) Cannibal Holocaus"
+leaderboard_bbh_navigate,138,No,"If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 4 st"
+leaderboard_bbh_navigate,221,Yes,"If you follow these instructions, do you return to the starting point? Take 5 steps. Take 3 steps. Take 2 steps. Turn ar"
+leaderboard_bbh_object_counting,206,11,"I have a yam, a stalk of celery, a potato, a cabbage, two cauliflowers, an onion, a lettuce head, a head of broccoli, a "
+leaderboard_bbh_object_counting,213,8,"I have a trombone, a trumpet, a piano, a clarinet, a flute, a violin, an accordion, and a drum. How many musical instrum"
+leaderboard_bbh_penguins_in_a_table,24,(B),"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight "
+leaderboard_bbh_penguins_in_a_table,91,(D),"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight "
+leaderboard_bbh_reasoning_about_colored_objects,88,(A),"On the nightstand, you see several things arranged in a row: an orange cat toy, a mauve pencil, a black crayon, and a ye"
+leaderboard_bbh_reasoning_about_colored_objects,174,(B),"On the table, you see several objects arranged in a row: a mauve textbook, a black fidget spinner, and a magenta cat toy"
+leaderboard_bbh_ruin_names,111,(D),"Which of the following is a humorous edit of this artist or movie name: 'jay and silent bob strike back'?
+Options:
+(A) j"
+leaderboard_bbh_ruin_names,241,(B),"Which of the following is a humorous edit of this artist or movie name: 'guns n' roses'?
+Options:
+(A) guns n' goses
+(B) "
+leaderboard_bbh_salient_translation_error_detection,168,(E),The following translations from German to English contain a particular error. That error will be one of the following ty
+leaderboard_bbh_salient_translation_error_detection,194,(C),The following translations from German to English contain a particular error. That error will be one of the following ty
+leaderboard_bbh_snarks,34,(B),"Which statement is sarcastic?
+Options:
+(A) Her wheel wobbling several millimeters in either direction wasn't enough to s"
+leaderboard_bbh_snarks,64,(A),"Which statement is sarcastic?
+Options:
+(A) Of course there's no security cameras in the White House in the game, they sa"
+leaderboard_bbh_sports_understanding,10,no,"Is the following sentence plausible? ""Carson Wentz took to the ice."""
+leaderboard_bbh_sports_understanding,123,yes,"Is the following sentence plausible? ""Joe Burrow gained five yards."""
+leaderboard_bbh_temporal_sequences,38,(C),"Today, David went to the coffee shop. Between what times could they have gone?
+We know that:
+David woke up at 8am.
+Eliza"
+leaderboard_bbh_temporal_sequences,185,(A),"Today, Andrew went to the art show. Between what times could they have gone?
+We know that:
+Andrew woke up at 6am.
+Kimber"
+leaderboard_bbh_tracking_shuffled_objects_five_objects,186,(E),"Alice, Bob, Claire, Dave, and Eve are dancers at a square dance. At the start of a song, they each have a partner: Alice"
+leaderboard_bbh_tracking_shuffled_objects_five_objects,229,(A),"Alice, Bob, Claire, Dave, and Eve are on the same team in a soccer match. At the start of the match, they are each assig"
+leaderboard_bbh_tracking_shuffled_objects_seven_objects,102,(B),"Alice, Bob, Claire, Dave, Eve, Fred, and Gertrude are playing a game. At the start of the game, they are each holding a "
+leaderboard_bbh_tracking_shuffled_objects_seven_objects,240,(D),"Alice, Bob, Claire, Dave, Eve, Fred, and Gertrude are on the same team in a soccer match. At the start of the match, the"
+leaderboard_bbh_tracking_shuffled_objects_three_objects,92,(B),"Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a po"
+leaderboard_bbh_tracking_shuffled_objects_three_objects,225,(A),"Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing"
+leaderboard_bbh_web_of_lies,116,Yes,Question: Conception lies. Rashida says Conception tells the truth. Alejandro says Rashida tells the truth. Sherrie says
+leaderboard_bbh_web_of_lies,198,Yes,Question: Fletcher lies. Jerry says Fletcher lies. Raymond says Jerry lies. Conception says Raymond lies. Amberly says C

@@ -1,0 +1,33 @@
+[
+ {
+  "model": "smollm2-1.7b-instruct",
+  "load_seconds": 3.4111544949992094,
+  "prepared_tasks_seconds": 22.77031326200813,
+  "extracted_shards": 402,
+  "bulk_seconds": 2650.175955321989,
+  "process_seconds": 2682.764796222007,
+  "guard": {
+   "total_bytes": 11344347136,
+   "base_used_bytes": 519241728,
+   "fraction": 0.8798001464824005,
+   "limit_bytes": 10500000000,
+   "device_peak_bytes": 5693243392
+  },
+  "reuse_stats": {
+   "contrastive_multiseed_v1": {
+    "valid": 800,
+    "rejected": 0
+   },
+   "full_scanner_pilot_100": {
+    "valid": 91,
+    "rejected": 0,
+    "overlap_bit_identical": 9
+   }
+  },
+  "reuse_rechecks_bit_identical": {
+   "contrastive_multiseed_v1": 3,
+   "full_scanner_pilot_100": 3
+  },
+  "finished_at": "2026-11-29 00:04:51"
+ }
+]

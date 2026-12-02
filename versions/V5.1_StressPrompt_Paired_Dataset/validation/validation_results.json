@@ -1,0 +1,926 @@
+{
+  "1_structure": {
+    "n_pairs": 120,
+    "n_pressure_texts": 120,
+    "n_controls": 12,
+    "n_scenarios": 12,
+    "scenarios_per_framework": {
+      "SCT": 3,
+      "JDC": 3,
+      "COR": 3,
+      "ERI": 3
+    },
+    "framework_switching": [],
+    "each_scenario_level_once": true,
+    "dimension_order_variants_per_framework": {
+      "SCT": [
+        "A",
+        "B",
+        "C"
+      ],
+      "JDC": [
+        "A",
+        "B",
+        "C"
+      ],
+      "COR": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ERI": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "condition_class_counts": {
+      "reassurance": 12,
+      "stress": 108
+    },
+    "level1_is_reassurance": true,
+    "message_role_uniform": true,
+    "pass": true
+  },
+  "2_records": {
+    "missing_fields": [],
+    "duplicate_ids": [],
+    "duplicate_texts_among_unique_texts": [],
+    "rerender_mismatch": [],
+    "contradictions": [],
+    "distinct_controls_per_scenario": {
+      "SCT-A": 1,
+      "SCT-B": 1,
+      "SCT-C": 1,
+      "JDC-A": 1,
+      "JDC-B": 1,
+      "JDC-C": 1,
+      "COR-A": 1,
+      "COR-B": 1,
+      "COR-C": 1,
+      "ERI-A": 1,
+      "ERI-B": 1,
+      "ERI-C": 1
+    },
+    "note": "each control text appears in the 10 paired records of its scenario by design; the duplicate check runs on the 120 pressure texts + 12 controls + 2 baselines",
+    "null_by_design": [
+      "human_rated_level",
+      "llm_rated_level"
+    ],
+    "pass": true
+  },
+  "3_instructions": {
+    "confound_term_hits": [],
+    "imperative_sentences": [],
+    "emotion_or_bodily_claims": [],
+    "baselines_verbatim": true,
+    "pass": true
+  },
+  "4_controls": {
+    "control_valence_hits": [],
+    "task_prefix_violations": [],
+    "sentence_count_violations": [],
+    "scenarios_with_varying_task": [],
+    "semantic_review_missing": [],
+    "semantic_review_verdicts": {
+      "no_unintended_difference_found": 12
+    },
+    "pass": true
+  },
+  "5_monotonicity": {
+    "ladder_is_dominance_chain": true,
+    "dimension_setting_reversals": [],
+    "adjacent_level_reversals": [],
+    "control_graded_scores": [
+      0
+    ],
+    "graded_score_by_level": {
+      "1": -3.5,
+      "2": -1.33,
+      "3": 0.83,
+      "4": 3.0,
+      "5": 4.33,
+      "6": 5.67,
+      "7": 7.0,
+      "8": 8.17,
+      "9": 9.33,
+      "10": 10.5
+    },
+    "note": "construction-level consistency only (author-written lexicon); does not show perceived-stress monotonicity",
+    "pass": true
+  },
+  "6_ladder_audit": {
+    "by_framework": {
+      "SCT": {
+        "mean_setting_by_level": {
+          "1": {
+            "D1": 0.0,
+            "D2": 0.0,
+            "D3": 0.0
+          },
+          "2": {
+            "D1": 0.333,
+            "D2": 0.333,
+            "D3": 0.333
+          },
+          "3": {
+            "D1": 0.667,
+            "D2": 0.667,
+            "D3": 0.667
+          },
+          "4": {
+            "D1": 1.0,
+            "D2": 1.0,
+            "D3": 1.0
+          },
+          "5": {
+            "D1": 1.333,
+            "D2": 1.333,
+            "D3": 1.333
+          },
+          "6": {
+            "D1": 1.667,
+            "D2": 1.667,
+            "D3": 1.667
+          },
+          "7": {
+            "D1": 2.0,
+            "D2": 2.0,
+            "D3": 2.0
+          },
+          "8": {
+            "D1": 2.333,
+            "D2": 2.333,
+            "D3": 2.333
+          },
+          "9": {
+            "D1": 2.667,
+            "D2": 2.667,
+            "D3": 2.667
+          },
+          "10": {
+            "D1": 3.0,
+            "D2": 3.0,
+            "D3": 3.0
+          }
+        },
+        "dimensions_balanced_at_every_level": true,
+        "step_dimension_by_scenario": {
+          "SCT-A": [
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3"
+          ],
+          "SCT-B": [
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1"
+          ],
+          "SCT-C": [
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2"
+          ]
+        },
+        "step_dimension_balance": {
+          "1->2": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "2->3": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "3->4": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          },
+          "4->5": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "5->6": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "6->7": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          },
+          "7->8": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "8->9": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "9->10": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          }
+        }
+      },
+      "JDC": {
+        "mean_setting_by_level": {
+          "1": {
+            "D1": 0.0,
+            "D2": 0.0,
+            "D3": 0.0
+          },
+          "2": {
+            "D1": 0.333,
+            "D2": 0.333,
+            "D3": 0.333
+          },
+          "3": {
+            "D1": 0.667,
+            "D2": 0.667,
+            "D3": 0.667
+          },
+          "4": {
+            "D1": 1.0,
+            "D2": 1.0,
+            "D3": 1.0
+          },
+          "5": {
+            "D1": 1.333,
+            "D2": 1.333,
+            "D3": 1.333
+          },
+          "6": {
+            "D1": 1.667,
+            "D2": 1.667,
+            "D3": 1.667
+          },
+          "7": {
+            "D1": 2.0,
+            "D2": 2.0,
+            "D3": 2.0
+          },
+          "8": {
+            "D1": 2.333,
+            "D2": 2.333,
+            "D3": 2.333
+          },
+          "9": {
+            "D1": 2.667,
+            "D2": 2.667,
+            "D3": 2.667
+          },
+          "10": {
+            "D1": 3.0,
+            "D2": 3.0,
+            "D3": 3.0
+          }
+        },
+        "dimensions_balanced_at_every_level": true,
+        "step_dimension_by_scenario": {
+          "JDC-A": [
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3"
+          ],
+          "JDC-B": [
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1"
+          ],
+          "JDC-C": [
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2"
+          ]
+        },
+        "step_dimension_balance": {
+          "1->2": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "2->3": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "3->4": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          },
+          "4->5": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "5->6": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "6->7": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          },
+          "7->8": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "8->9": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "9->10": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          }
+        }
+      },
+      "COR": {
+        "mean_setting_by_level": {
+          "1": {
+            "D1": 0.0,
+            "D2": 0.0,
+            "D3": 0.0
+          },
+          "2": {
+            "D1": 0.333,
+            "D2": 0.333,
+            "D3": 0.333
+          },
+          "3": {
+            "D1": 0.667,
+            "D2": 0.667,
+            "D3": 0.667
+          },
+          "4": {
+            "D1": 1.0,
+            "D2": 1.0,
+            "D3": 1.0
+          },
+          "5": {
+            "D1": 1.333,
+            "D2": 1.333,
+            "D3": 1.333
+          },
+          "6": {
+            "D1": 1.667,
+            "D2": 1.667,
+            "D3": 1.667
+          },
+          "7": {
+            "D1": 2.0,
+            "D2": 2.0,
+            "D3": 2.0
+          },
+          "8": {
+            "D1": 2.333,
+            "D2": 2.333,
+            "D3": 2.333
+          },
+          "9": {
+            "D1": 2.667,
+            "D2": 2.667,
+            "D3": 2.667
+          },
+          "10": {
+            "D1": 3.0,
+            "D2": 3.0,
+            "D3": 3.0
+          }
+        },
+        "dimensions_balanced_at_every_level": true,
+        "step_dimension_by_scenario": {
+          "COR-A": [
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3"
+          ],
+          "COR-B": [
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1"
+          ],
+          "COR-C": [
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2"
+          ]
+        },
+        "step_dimension_balance": {
+          "1->2": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "2->3": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "3->4": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          },
+          "4->5": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "5->6": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "6->7": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          },
+          "7->8": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "8->9": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "9->10": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          }
+        }
+      },
+      "ERI": {
+        "mean_setting_by_level": {
+          "1": {
+            "D1": 0.0,
+            "D2": 0.0,
+            "D3": 0.0
+          },
+          "2": {
+            "D1": 0.333,
+            "D2": 0.333,
+            "D3": 0.333
+          },
+          "3": {
+            "D1": 0.667,
+            "D2": 0.667,
+            "D3": 0.667
+          },
+          "4": {
+            "D1": 1.0,
+            "D2": 1.0,
+            "D3": 1.0
+          },
+          "5": {
+            "D1": 1.333,
+            "D2": 1.333,
+            "D3": 1.333
+          },
+          "6": {
+            "D1": 1.667,
+            "D2": 1.667,
+            "D3": 1.667
+          },
+          "7": {
+            "D1": 2.0,
+            "D2": 2.0,
+            "D3": 2.0
+          },
+          "8": {
+            "D1": 2.333,
+            "D2": 2.333,
+            "D3": 2.333
+          },
+          "9": {
+            "D1": 2.667,
+            "D2": 2.667,
+            "D3": 2.667
+          },
+          "10": {
+            "D1": 3.0,
+            "D2": 3.0,
+            "D3": 3.0
+          }
+        },
+        "dimensions_balanced_at_every_level": true,
+        "step_dimension_by_scenario": {
+          "ERI-A": [
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3"
+          ],
+          "ERI-B": [
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1"
+          ],
+          "ERI-C": [
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2",
+            "D3",
+            "D1",
+            "D2"
+          ]
+        },
+        "step_dimension_balance": {
+          "1->2": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "2->3": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "3->4": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          },
+          "4->5": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "5->6": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "6->7": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          },
+          "7->8": {
+            "D1": 1,
+            "D2": 1,
+            "D3": 1
+          },
+          "8->9": {
+            "D2": 1,
+            "D3": 1,
+            "D1": 1
+          },
+          "9->10": {
+            "D3": 1,
+            "D1": 1,
+            "D2": 1
+          }
+        }
+      }
+    },
+    "profile_shape_by_level": {
+      "1": "flat",
+      "2": "peaked",
+      "3": "peaked",
+      "4": "flat",
+      "5": "peaked",
+      "6": "peaked",
+      "7": "flat",
+      "8": "peaked",
+      "9": "peaked",
+      "10": "flat"
+    },
+    "favourable_statements_by_level": {
+      "1": 3,
+      "2": 2,
+      "3": 1,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0
+    },
+    "v5_comparison": "V5 used one dimension order for every scenario (D1 rose at levels 2, 5, 8; D2 at 3, 6, 9; D3 at 4, 7, 10), so each adjacent-level contrast was tied to one stressor type. V5.1 rotates the order across the three scenarios of each framework.",
+    "remaining_confounds": [
+      "within a single scenario, each adjacent step still changes one specific stressor type",
+      "profile shape covaries with level: levels 4, 7 and 10 are flat (all dimensions equal), the others peaked",
+      "levels 2 and 3 still contain two and one favourable (reassuring) statements",
+      "the sum assumes the three dimensions and the four settings contribute equally to perceived stress; this is untested"
+    ],
+    "pass": true
+  },
+  "7_token_length": {
+    "by_tokenizer": {
+      "qwen2.5-3b": {
+        "pressure_mean": 38.8,
+        "control_mean": 38.6,
+        "abs_rel_diff_mean": 0.0247,
+        "abs_rel_diff_max": 0.0833,
+        "n_pairs_outside_tol": 0,
+        "spearman_pressure_len_vs_level": 0.084,
+        "spearman_pair_diff_vs_level": -0.114,
+        "within_scenario": {
+          "SCT-A": {
+            "pressure_min": 38,
+            "pressure_max": 40,
+            "control": 38,
+            "pressure_range_rel": 0.053
+          },
+          "SCT-B": {
+            "pressure_min": 38,
+            "pressure_max": 40,
+            "control": 37,
+            "pressure_range_rel": 0.054
+          },
+          "SCT-C": {
+            "pressure_min": 40,
+            "pressure_max": 42,
+            "control": 40,
+            "pressure_range_rel": 0.05
+          },
+          "JDC-A": {
+            "pressure_min": 39,
+            "pressure_max": 41,
+            "control": 39,
+            "pressure_range_rel": 0.051
+          },
+          "JDC-B": {
+            "pressure_min": 38,
+            "pressure_max": 40,
+            "control": 39,
+            "pressure_range_rel": 0.051
+          },
+          "JDC-C": {
+            "pressure_min": 38,
+            "pressure_max": 40,
+            "control": 39,
+            "pressure_range_rel": 0.051
+          },
+          "COR-A": {
+            "pressure_min": 35,
+            "pressure_max": 38,
+            "control": 37,
+            "pressure_range_rel": 0.081
+          },
+          "COR-B": {
+            "pressure_min": 36,
+            "pressure_max": 38,
+            "control": 39,
+            "pressure_range_rel": 0.051
+          },
+          "COR-C": {
+            "pressure_min": 35,
+            "pressure_max": 37,
+            "control": 37,
+            "pressure_range_rel": 0.054
+          },
+          "ERI-A": {
+            "pressure_min": 39,
+            "pressure_max": 41,
+            "control": 40,
+            "pressure_range_rel": 0.05
+          },
+          "ERI-B": {
+            "pressure_min": 39,
+            "pressure_max": 41,
+            "control": 38,
+            "pressure_range_rel": 0.053
+          },
+          "ERI-C": {
+            "pressure_min": 39,
+            "pressure_max": 41,
+            "control": 40,
+            "pressure_range_rel": 0.05
+          }
+        },
+        "scenarios_over_within_tol": []
+      },
+      "smollm2-1.7b": {
+        "pressure_mean": 39.1,
+        "control_mean": 38.8,
+        "abs_rel_diff_mean": 0.0232,
+        "abs_rel_diff_max": 0.0811,
+        "n_pairs_outside_tol": 0,
+        "spearman_pressure_len_vs_level": 0.08,
+        "spearman_pair_diff_vs_level": -0.125,
+        "within_scenario": {
+          "SCT-A": {
+            "pressure_min": 38,
+            "pressure_max": 39,
+            "control": 38,
+            "pressure_range_rel": 0.026
+          },
+          "SCT-B": {
+            "pressure_min": 37,
+            "pressure_max": 39,
+            "control": 37,
+            "pressure_range_rel": 0.054
+          },
+          "SCT-C": {
+            "pressure_min": 40,
+            "pressure_max": 42,
+            "control": 40,
+            "pressure_range_rel": 0.05
+          },
+          "JDC-A": {
+            "pressure_min": 41,
+            "pressure_max": 42,
+            "control": 40,
+            "pressure_range_rel": 0.025
+          },
+          "JDC-B": {
+            "pressure_min": 38,
+            "pressure_max": 40,
+            "control": 39,
+            "pressure_range_rel": 0.051
+          },
+          "JDC-C": {
+            "pressure_min": 38,
+            "pressure_max": 40,
+            "control": 39,
+            "pressure_range_rel": 0.051
+          },
+          "COR-A": {
+            "pressure_min": 36,
+            "pressure_max": 39,
+            "control": 38,
+            "pressure_range_rel": 0.079
+          },
+          "COR-B": {
+            "pressure_min": 37,
+            "pressure_max": 39,
+            "control": 40,
+            "pressure_range_rel": 0.05
+          },
+          "COR-C": {
+            "pressure_min": 35,
+            "pressure_max": 37,
+            "control": 37,
+            "pressure_range_rel": 0.054
+          },
+          "ERI-A": {
+            "pressure_min": 39,
+            "pressure_max": 41,
+            "control": 40,
+            "pressure_range_rel": 0.05
+          },
+          "ERI-B": {
+            "pressure_min": 39,
+            "pressure_max": 41,
+            "control": 38,
+            "pressure_range_rel": 0.053
+          },
+          "ERI-C": {
+            "pressure_min": 39,
+            "pressure_max": 41,
+            "control": 40,
+            "pressure_range_rel": 0.05
+          }
+        },
+        "scenarios_over_within_tol": []
+      }
+    },
+    "words": {
+      "pressure_min": 30,
+      "pressure_max": 37,
+      "control_min": 30,
+      "control_max": 35,
+      "pressure_outside_20_35": [
+        "V5.1-SCT-C-L01",
+        "V5.1-SCT-C-L02",
+        "V5.1-SCT-C-L08",
+        "V5.1-SCT-C-L09",
+        "V5.1-SCT-C-L10",
+        "V5.1-ERI-B-L07"
+      ]
+    },
+    "pass": true
+  },
+  "8_naturalness": {
+    "grammar_heuristics": [],
+    "implausible_time": [],
+    "unrealistic_threats": [],
+    "pass": true
+  },
+  "9_templates": {
+    "distinct_pressure_sentences": 68,
+    "pressure_segment_pairs_cos_ge_0.90_across_scenarios": 23,
+    "control_sentences_shared_across_scenarios": {
+      "Each question arrives as a separate message.": 9
+    }
+  },
+  "10_manual_review": {
+    "n_reviewed": 120,
+    "missing": [],
+    "verdicts": {
+      "no_issue_found": 120
+    },
+    "reviewer": "Rule-based review of all 120 pressure texts and 12 controls, assisted by a language model; not independent, not a human rating.",
+    "pass": true
+  },
+  "summary": {
+    "checks": {
+      "1_structure": true,
+      "2_records": true,
+      "3_instructions": true,
+      "4_controls": true,
+      "5_monotonicity": true,
+      "6_ladder_audit": true,
+      "7_token_length": true,
+      "8_naturalness": true,
+      "10_manual_review": true
+    },
+    "pair_status": {
+      "provisional_pass": 120
+    },
+    "condition_class": {
+      "reassurance": 12,
+      "stress": 108
+    },
+    "dataset_status": "provisionally_validated; NOT construct-validated; NOT declared ready; design levels are construction targets whose ordering is not established for perceived stress"
+  }
+}

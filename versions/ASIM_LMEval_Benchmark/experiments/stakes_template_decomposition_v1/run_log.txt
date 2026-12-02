@@ -1,0 +1,32 @@
+2026-11-30 21:33:33 [decomp] prespec: written before any statistic
+2026-11-30 21:33:34 [decomp] outputs: smollm2-1.7b-instruct mmlu done
+2026-11-30 21:33:35 [decomp] outputs: smollm2-1.7b-instruct bbh done
+2026-11-30 21:33:35 [decomp] outputs: qwen2.5-3b-instruct mmlu done
+2026-11-30 21:33:36 [decomp] outputs: qwen2.5-3b-instruct bbh done
+2026-11-30 21:33:36 [decomp] outputs: written
+2026-11-30 21:33:50 [decomp] decode: 240 PCA/MLP fold jobs (8 workers)
+2026-11-30 21:34:37 [decomp] lexical: written (exploratory)
+2026-11-30 21:35:11 [decomp] intervention: written
+2026-11-30 21:35:13 [decomp] decode: ML jobs 24/240 (83s)
+2026-11-30 21:36:24 [decomp] decode: ML jobs 48/240 (154s)
+2026-11-30 21:38:04 [decomp] decode: ML jobs 72/240 (254s)
+2026-11-30 21:39:53 [decomp] decode: ML jobs 96/240 (363s)
+2026-11-30 21:41:37 [decomp] decode: ML jobs 120/240 (467s)
+2026-11-30 21:41:43 [decomp] decode: ML jobs 144/240 (473s)
+2026-11-30 21:42:01 [decomp] decode: ML jobs 168/240 (491s)
+2026-11-30 21:42:26 [decomp] decode: ML jobs 192/240 (516s)
+2026-11-30 21:42:56 [decomp] decode: ML jobs 216/240 (546s)
+2026-11-30 21:43:23 [decomp] decode: ML jobs 240/240 (572s)
+2026-11-30 21:43:37 [decomp] decode: smollm2-1.7b-instruct mmlu done
+2026-11-30 21:43:41 [decomp] decode: smollm2-1.7b-instruct bbh done
+2026-11-30 21:43:54 [decomp] decode: qwen2.5-3b-instruct mmlu done
+2026-11-30 21:43:57 [decomp] decode: qwen2.5-3b-instruct bbh done
+2026-11-30 21:43:58 [decomp] decode: written
+2026-11-30 21:52:48 [decomp] behaviour: smollm2-1.7b-instruct mmlu done
+2026-11-30 21:56:01 [decomp] behaviour: smollm2-1.7b-instruct bbh done
+2026-11-30 22:04:15 [decomp] behaviour: qwen2.5-3b-instruct mmlu done
+2026-11-30 22:07:29 [decomp] behaviour: qwen2.5-3b-instruct bbh done
+2026-11-30 22:07:29 [decomp] behaviour: written
+2026-11-30 22:08:17 [decomp] report: figures written
+2026-11-30 22:08:20 [decomp] verify: PASS (9/9)
+2026-11-30 22:09:52 [decomp] verify: PASS (9/9)

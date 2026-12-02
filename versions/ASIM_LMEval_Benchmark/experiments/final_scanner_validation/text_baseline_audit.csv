@@ -1,0 +1,13 @@
+heldout_scenario,n_fit_texts,heldout_texts_in_fit_corpus,vocabulary_subset_of_training_ngrams,vocabulary_size
+SCT-A,121,0,True,700
+SCT-B,121,0,True,707
+SCT-C,121,0,True,692
+JDC-A,121,0,True,700
+JDC-B,121,0,True,709
+JDC-C,121,0,True,703
+COR-A,121,0,True,708
+COR-B,121,0,True,707
+COR-C,121,0,True,712
+ERI-A,121,0,True,709
+ERI-B,121,0,True,705
+ERI-C,121,0,True,711

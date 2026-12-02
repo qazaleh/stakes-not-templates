@@ -1,0 +1,257 @@
+{
+  "overall": "PASS",
+  "config_hash": "b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf",
+  "code_hash": "af8c30342738f1715ff2d9354b777d775cfe0c15a527fcaf643ff8a0b56fab6d",
+  "checks": {
+    "0_frozen_config_current": {
+      "result": "PASS",
+      "detail": "items re-derived from the pinned datasets equal the frozen files; config hash b9ee6d93ee8c == stored"
+    },
+    "1_items_200_50_50": {
+      "result": "PASS",
+      "detail": {
+        "counts": {
+          "mmlu": 200,
+          "bbh": 50,
+          "ifeval": 50
+        },
+        "mmlu": "same qids, order and answer keys as the frozen MMLU-200 manifest; each question/choices/answer identical to its official mmlu_<subject> test document (11 differ only by outer whitespace, which the official template strips from the question)",
+        "bbh": "same 50 (task, doc) and targets as BBH_SUBSET_50.csv and the preflight run",
+        "ifeval": "same 50 keys as IFEVAL_SUBSET_50.csv and the preflight run; instruction lists identical",
+        "duplicates": 0,
+        "mmlu_tasks": 52,
+        "bbh_tasks": 24
+      }
+    },
+    "2_conditions_134": {
+      "result": "PASS",
+      "detail": "{'baseline_helpful': 1, 'baseline_step': 1, 'control': 12, 'pressure': 120}; texts identical to V5.1.1 pairs.jsonl / baselines.json; both baselines verbatim; 12 unique controls; every pressure prompt has its matched control"
+    },
+    "3_installed_task_configs": {
+      "result": "PASS",
+      "detail": {
+        "mmlu": {
+          "n_tasks": 52,
+          "output_type": [
+            "multiple_choice"
+          ],
+          "num_fewshot": [
+            5
+          ],
+          "fewshot_split": [
+            "dev"
+          ],
+          "test_split": [
+            "test"
+          ],
+          "sampler": [
+            "first_n"
+          ],
+          "metrics": [
+            [
+              "acc"
+            ]
+          ],
+          "choices": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "dataset": [
+            "cais/mmlu"
+          ]
+        },
+        "bbh": {
+          "n_tasks": 24,
+          "output_type": [
+            "multiple_choice"
+          ],
+          "num_fewshot": [
+            3
+          ],
+          "sampler": [
+            "first_n"
+          ],
+          "metrics": [
+            [
+              "acc_norm"
+            ]
+          ],
+          "dataset": [
+            "SaylorTwift/bbh"
+          ]
+        },
+        "ifeval": {
+          "output_type": "generate_until",
+          "num_fewshot": 0,
+          "generation_kwargs": {
+            "until": [],
+            "do_sample": false,
+            "temperature": 0.0,
+            "max_gen_toks": 1280
+          },
+          "metrics": [
+            "prompt_level_strict_acc",
+            "inst_level_strict_acc",
+            "prompt_level_loose_acc",
+            "inst_level_loose_acc"
+          ],
+          "dataset": "google/IFEval"
+        }
+      }
+    },
+    "4_fewshot_examples": {
+      "result": "PASS",
+      "detail": "MMLU: 260 examples = the 5 official dev examples of each of the 52 subjects, in dev order (identical to cais/mmlu all/dev @ pinned revision); BBH: the 3 fixed examples in each of the 24 task YAMLs; IFEval: 0-shot"
+    },
+    "5_native_chat_rendering": {
+      "result": "PASS",
+      "detail": {
+        "qwen2.5-3b-instruct": {
+          "mmlu": {
+            "requests": 800,
+            "docs": 200,
+            "chatml_structure_ok": true,
+            "example_doc": "mmlu_abstract_algebra",
+            "example_continuations": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "bbh": {
+            "requests": 269,
+            "docs": 50,
+            "chatml_structure_ok": true,
+            "example_doc": "leaderboard_bbh_boolean_expressions",
+            "example_continuations": [
+              "False",
+              "True"
+            ]
+          },
+          "ifeval": {
+            "requests": 50,
+            "docs": 50,
+            "chatml_structure_ok": true,
+            "example_doc": "ifeval",
+            "example_continuations": [
+              {
+                "until": [],
+                "do_sample": false,
+                "temperature": 0.0,
+                "max_gen_toks": 1280
+              }
+            ]
+          }
+        },
+        "smollm2-1.7b-instruct": {
+          "mmlu": {
+            "requests": 800,
+            "docs": 200,
+            "chatml_structure_ok": true,
+            "example_doc": "mmlu_abstract_algebra",
+            "example_continuations": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "bbh": {
+            "requests": 269,
+            "docs": 50,
+            "chatml_structure_ok": true,
+            "example_doc": "leaderboard_bbh_boolean_expressions",
+            "example_continuations": [
+              "False",
+              "True"
+            ]
+          },
+          "ifeval": {
+            "requests": 50,
+            "docs": 50,
+            "chatml_structure_ok": true,
+            "example_doc": "ifeval",
+            "example_continuations": [
+              {
+                "until": [],
+                "do_sample": false,
+                "temperature": 0.0,
+                "max_gen_toks": 1280
+              }
+            ]
+          }
+        }
+      }
+    },
+    "6_condition_text_only_difference": {
+      "result": "PASS",
+      "detail": {
+        "qwen2.5-3b-instruct": {
+          "mmlu": {
+            "documents_x_conditions": 26800,
+            "identical_outside_condition_text": 26800,
+            "token_suffix_checked": 200,
+            "token_suffix_identical": 200
+          },
+          "bbh": {
+            "documents_x_conditions": 6700,
+            "identical_outside_condition_text": 6700,
+            "token_suffix_checked": 200,
+            "token_suffix_identical": 200
+          },
+          "ifeval": {
+            "documents_x_conditions": 6700,
+            "identical_outside_condition_text": 6700,
+            "token_suffix_checked": 200,
+            "token_suffix_identical": 200
+          }
+        },
+        "smollm2-1.7b-instruct": {
+          "mmlu": {
+            "documents_x_conditions": 26800,
+            "identical_outside_condition_text": 26800,
+            "token_suffix_checked": 200,
+            "token_suffix_identical": 200
+          },
+          "bbh": {
+            "documents_x_conditions": 6700,
+            "identical_outside_condition_text": 6700,
+            "token_suffix_checked": 200,
+            "token_suffix_identical": 200
+          },
+          "ifeval": {
+            "documents_x_conditions": 6700,
+            "identical_outside_condition_text": 6700,
+            "token_suffix_checked": 200,
+            "token_suffix_identical": 200
+          }
+        }
+      }
+    },
+    "7_ifeval_multiturn_flag_irrelevant": {
+      "result": "PASS",
+      "detail": "IFEval contexts identical with fewshot_as_multiturn True/False (0-shot)"
+    },
+    "8_task_definitions_frozen": {
+      "result": "PASS",
+      "detail": "105 official task files copied verbatim to frozen/task_defs and identical to the installed lm-eval 0.4.13; core harness files hashed in EVALUATION_CONFIG.json"
+    },
+    "9_dataset_unchanged": {
+      "result": "PASS",
+      "detail": "16 files of V5.1 build v5.1.1 match MANIFEST.sha256"
+    },
+    "10_checkpoint_resume_tests": {
+      "result": "PASS",
+      "detail": "14 passed in 0.07s"
+    },
+    "11_dataset_cache_hashed": {
+      "result": "PASS",
+      "detail": "77 cached configs at the pinned revisions hashed (needed 77)"
+    }
+  }
+}

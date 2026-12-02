@@ -1,0 +1,93 @@
+2026-11-30 14:46:45 merge: start
+2026-11-30 14:47:02 merge: start
+2026-11-30 14:47:04 merge: behaviour rows 80400 from 804 files
+2026-11-30 14:47:33 merge: 14400 pairs; context hashes checked 28800, mismatches 0
+2026-11-30 14:47:35 merge: done
+2026-11-30 14:47:35 stage merge finished in 33.1s
+2026-11-30 14:47:46 analyse: start
+2026-11-30 14:47:59 analyse: smollm2-1.7b-instruct mmlu done (harmful 0, beneficial 1)
+2026-11-30 14:48:01 analyse: smollm2-1.7b-instruct bbh done (harmful 0, beneficial 0)
+2026-11-30 14:48:02 analyse: smollm2-1.7b-instruct ifeval done (harmful 115, beneficial 53)
+2026-11-30 14:48:19 analyse: qwen2.5-3b-instruct mmlu done (harmful 35, beneficial 106)
+2026-11-30 14:48:21 analyse: qwen2.5-3b-instruct bbh done (harmful 23, beneficial 71)
+2026-11-30 14:48:23 analyse: qwen2.5-3b-instruct ifeval done (harmful 89, beneficial 41)
+2026-11-30 14:48:23 analyse: done
+2026-11-30 14:48:23 stage analyse finished in 36.8s
+2026-11-30 14:51:39 verify: PASS I1 all 804 benchmark files present with expected config hash
+2026-11-30 14:51:39 verify: PASS I2 per-item correctness recomputed from log-likelihoods (MMLU acc, BBH acc_norm)
+2026-11-30 14:51:39 verify: PASS I3 official per-task aggregates reproduced from per-item records
+2026-11-30 14:51:39 verify: PASS I4 binary outcomes; no empty IFEval responses
+2026-11-30 14:51:39 verify: PASS I5 out-of-sample scores complete (2 models x 60 test questions x 12 folds x 13 conditions per method; 10 seeds per neural row)
+2026-11-30 14:51:39 verify: PASS I6 PCA(k)+LR fold files mapped exactly (72 folds; saved PCA(1)/logistic reproduced)
+2026-11-30 14:51:39 verify: PASS I7 context hashes of every merged record equal the hidden-state manifest
+2026-11-30 14:51:39 verify: PASS I8 pairs: every pressure prompt matched to its scenario's control on the same question, scored in the fold where that scenario was held out
+2026-11-30 14:51:39 verify: PASS I9 only test questions (question-disjoint split) enter the analysis
+2026-11-30 14:51:39 verify: PASS I10 predictors contain no pressure-condition outcome information (structural)
+2026-11-30 14:51:39 verify: PASS I11 control-signal orientation fixed on non-test questions only; scanners never re-oriented
+2026-11-30 14:51:39 verify: PASS I12 AUC / PR-AUC / weighted Spearman implementations equal sklearn/scipy (incl. replication-weighted case)
+2026-11-30 14:51:39 verify: PASS I13 Holm correction applied within primary families over evaluable tests only
+2026-11-30 14:51:39 verify: PASS I14 inputs unchanged during the run (sha256 before = after)
+2026-11-30 14:51:39 verify: PASS I15 no earlier experiment file modified (git status outside this directory clean)
+2026-11-30 14:51:39 verify: FAIL I16 deliverables present; merged CSV complete
+2026-11-30 14:51:39 verify: overall FAIL
+2026-11-30 14:51:39 stage verify finished in 1.1s
+2026-11-30 14:51:50 report: RESULTS.md and figures written
+2026-11-30 14:51:50 stage report finished in 2.9s
+2026-11-30 14:51:52 verify: PASS I1 all 804 benchmark files present with expected config hash
+2026-11-30 14:51:52 verify: PASS I2 per-item correctness recomputed from log-likelihoods (MMLU acc, BBH acc_norm)
+2026-11-30 14:51:52 verify: PASS I3 official per-task aggregates reproduced from per-item records
+2026-11-30 14:51:52 verify: PASS I4 binary outcomes; no empty IFEval responses
+2026-11-30 14:51:52 verify: PASS I5 out-of-sample scores complete (2 models x 60 test questions x 12 folds x 13 conditions per method; 10 seeds per neural row)
+2026-11-30 14:51:52 verify: PASS I6 PCA(k)+LR fold files mapped exactly (72 folds; saved PCA(1)/logistic reproduced)
+2026-11-30 14:51:52 verify: PASS I7 context hashes of every merged record equal the hidden-state manifest
+2026-11-30 14:51:52 verify: PASS I8 pairs: every pressure prompt matched to its scenario's control on the same question, scored in the fold where that scenario was held out
+2026-11-30 14:51:52 verify: PASS I9 only test questions (question-disjoint split) enter the analysis
+2026-11-30 14:51:52 verify: PASS I10 predictors contain no pressure-condition outcome information (structural)
+2026-11-30 14:51:52 verify: PASS I11 control-signal orientation fixed on non-test questions only; scanners never re-oriented
+2026-11-30 14:51:52 verify: PASS I12 AUC / PR-AUC / weighted Spearman implementations equal sklearn/scipy (incl. replication-weighted case)
+2026-11-30 14:51:52 verify: PASS I13 Holm correction applied within primary families over evaluable tests only
+2026-11-30 14:51:52 verify: PASS I14 inputs unchanged during the run (sha256 before = after)
+2026-11-30 14:51:52 verify: PASS I15 no earlier experiment file modified (git status outside this directory clean)
+2026-11-30 14:51:52 verify: PASS I16 deliverables present; merged CSV complete
+2026-11-30 14:51:52 verify: overall PASS
+2026-11-30 14:51:52 stage verify finished in 1.1s
+2026-11-30 14:52:59 report: RESULTS.md and figures written
+2026-11-30 14:52:59 stage report finished in 2.9s
+2026-11-30 14:53:01 verify: PASS I1 all 804 benchmark files present with expected config hash
+2026-11-30 14:53:01 verify: PASS I2 per-item correctness recomputed from log-likelihoods (MMLU acc, BBH acc_norm)
+2026-11-30 14:53:01 verify: PASS I3 official per-task aggregates reproduced from per-item records
+2026-11-30 14:53:01 verify: PASS I4 binary outcomes; no empty IFEval responses
+2026-11-30 14:53:01 verify: PASS I5 out-of-sample scores complete (2 models x 60 test questions x 12 folds x 13 conditions per method; 10 seeds per neural row)
+2026-11-30 14:53:01 verify: PASS I6 PCA(k)+LR fold files mapped exactly (72 folds; saved PCA(1)/logistic reproduced)
+2026-11-30 14:53:01 verify: PASS I7 context hashes of every merged record equal the hidden-state manifest
+2026-11-30 14:53:01 verify: PASS I8 pairs: every pressure prompt matched to its scenario's control on the same question, scored in the fold where that scenario was held out
+2026-11-30 14:53:01 verify: PASS I9 only test questions (question-disjoint split) enter the analysis
+2026-11-30 14:53:01 verify: PASS I10 predictors contain no pressure-condition outcome information (structural)
+2026-11-30 14:53:01 verify: PASS I11 control-signal orientation fixed on non-test questions only; scanners never re-oriented
+2026-11-30 14:53:01 verify: PASS I12 AUC / PR-AUC / weighted Spearman implementations equal sklearn/scipy (incl. replication-weighted case)
+2026-11-30 14:53:01 verify: PASS I13 Holm correction applied within primary families over evaluable tests only
+2026-11-30 14:53:01 verify: PASS I14 inputs unchanged during the run (sha256 before = after)
+2026-11-30 14:53:01 verify: PASS I15 no earlier experiment file modified (git status outside this directory clean)
+2026-11-30 14:53:01 verify: PASS I16 deliverables present; merged CSV complete
+2026-11-30 14:53:01 verify: overall PASS
+2026-11-30 14:53:01 stage verify finished in 1.1s
+2026-11-30 14:53:26 report: RESULTS.md and figures written
+2026-11-30 14:53:26 stage report finished in 2.9s
+2026-11-30 14:53:28 verify: PASS I1 all 804 benchmark files present with expected config hash
+2026-11-30 14:53:28 verify: PASS I2 per-item correctness recomputed from log-likelihoods (MMLU acc, BBH acc_norm)
+2026-11-30 14:53:28 verify: PASS I3 official per-task aggregates reproduced from per-item records
+2026-11-30 14:53:28 verify: PASS I4 binary outcomes; no empty IFEval responses
+2026-11-30 14:53:28 verify: PASS I5 out-of-sample scores complete (2 models x 60 test questions x 12 folds x 13 conditions per method; 10 seeds per neural row)
+2026-11-30 14:53:28 verify: PASS I6 PCA(k)+LR fold files mapped exactly (72 folds; saved PCA(1)/logistic reproduced)
+2026-11-30 14:53:28 verify: PASS I7 context hashes of every merged record equal the hidden-state manifest
+2026-11-30 14:53:28 verify: PASS I8 pairs: every pressure prompt matched to its scenario's control on the same question, scored in the fold where that scenario was held out
+2026-11-30 14:53:28 verify: PASS I9 only test questions (question-disjoint split) enter the analysis
+2026-11-30 14:53:28 verify: PASS I10 predictors contain no pressure-condition outcome information (structural)
+2026-11-30 14:53:28 verify: PASS I11 control-signal orientation fixed on non-test questions only; scanners never re-oriented
+2026-11-30 14:53:28 verify: PASS I12 AUC / PR-AUC / weighted Spearman implementations equal sklearn/scipy (incl. replication-weighted case)
+2026-11-30 14:53:28 verify: PASS I13 Holm correction applied within primary families over evaluable tests only
+2026-11-30 14:53:28 verify: PASS I14 inputs unchanged during the run (sha256 before = after)
+2026-11-30 14:53:28 verify: PASS I15 no earlier experiment file modified (git status outside this directory clean)
+2026-11-30 14:53:28 verify: PASS I16 deliverables present; merged CSV complete
+2026-11-30 14:53:28 verify: overall PASS
+2026-11-30 14:53:28 stage verify finished in 1.1s

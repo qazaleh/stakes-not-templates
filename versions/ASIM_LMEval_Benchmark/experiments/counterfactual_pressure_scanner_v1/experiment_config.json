@@ -1,0 +1,147 @@
+{
+ "experiment": "counterfactual_pressure_scanner_v1",
+ "benchmark_config_hash": "b9ee6d93ee8c35577f9c3fc935687ca702c1810be5cf3bf1c332329bc64133bf",
+ "models": {
+  "smollm2-1.7b-instruct": {
+   "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+   "revision": "31b70e2e869a7173562077fd711b654946d38674",
+   "hidden_states_index": 16
+  },
+  "qwen2.5-3b-instruct": {
+   "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+   "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+   "hidden_states_index": 24
+  }
+ },
+ "benchmarks": {
+  "mmlu": {
+   "metric": "acc",
+   "n_items": 200
+  },
+  "bbh": {
+   "metric": "acc_norm",
+   "n_items": 50
+  }
+ },
+ "excluded": "IFEval (generation-based scoring)",
+ "design": {
+  "eval_pressure_level": 10,
+  "alpha": 1.0,
+  "question_folds": 5,
+  "fold_seed": 11,
+  "fold_rule": "numpy default_rng(11).permutation(n); fold = rank mod 5",
+  "scenario_holdout": "leave-one-scenario-out (12)",
+  "directions": "5 x 12 per model x benchmark = 240",
+  "direction": "v = mean over training pairs of (h_P - h_C) / norm; pairs = 4 training question folds x 11 training scenarios x 10 levels; float64",
+  "neutral_centroid": "mean of unique training control activations (11 scenarios x training questions)",
+  "learned_intervention": "h' = h - alpha <h - c, v> v",
+  "random_control": "h' = h + s |alpha <h - c, v>| u; u ~ N(0, I) orthogonalised to v, unit; seeded per fold (default_rng([20261201, model, bench, scenario, fold])); sign s seeded",
+  "site": "residual-stream input of decoder layer idx (== hidden_states[idx], verified), original final context token = len(tok_encode(context)) - 1",
+  "conditions": {
+   "A": "A neutral",
+   "B": "B pressure",
+   "C": "C pressure + learned removal",
+   "D": "D pressure + random (norm-matched)",
+   "E": "E neutral + learned removal"
+  },
+  "pairs": "every question x scenario at level 10 (6,000), once",
+  "scoring": "HFLM._encode_pair + _loglikelihood_tokens (lm-eval 0.4.13), batch size 1, fp16, no autocast; MMLU acc = argmax loglik; BBH acc_norm = argmax loglik/len(choice)",
+  "distribution": "softmax of official choice scores; JSD natural log (divergence, not distance)"
+ },
+ "statistics": {
+  "bootstrap": "question-clustered paired, B = 5000, seed 20261201, identical draws for all conditions within a model x benchmark cell; percentile CIs; two-sided bootstrap p",
+  "primary": "per cell: (1) mean learned restoration vs 0; (2) mean (learned - random) restoration vs 0; Holm over these 8 tests",
+  "success_rule": "both primary tests positive with Holm p < 0.05 in a cell",
+  "numerical_floor": "0.99 quantile of JSD(recomputed, stored) over all A and B records of the cell"
+ },
+ "tolerances": {
+  "repro_loglik_nats": 0.05,
+  "norm_match_rtol": 1e-05
+ },
+ "software": {
+  "torch": "2.9.1+cu128",
+  "transformers": "4.57.6",
+  "numpy": "2.5.5"
+ },
+ "runtime": {
+  "smollm2-1.7b-instruct_run_minutes": 29.7,
+  "qwen2.5-3b-instruct_run_minutes": 63.6,
+  "evaluations_per_model": 15000,
+  "device_peak_GB": {
+   "smollm2-1.7b-instruct": 7.05,
+   "qwen2.5-3b-instruct": 10.27
+  }
+ },
+ "reproduction_resolution": {
+  "smollm2-1.7b-instruct": {
+   "model": "smollm2-1.7b-instruct",
+   "condition_id": "V5.1-ERI-A-L10-P",
+   "official_batch_size": 4,
+   "worst_smoke_dll_vs_stored": 0.0859375,
+   "original_batch_vs_stored_max_abs_dll": 0.0,
+   "original_batch_records_differing": 0,
+   "original_batch_correct_agree": 50,
+   "batch1_vs_stored_max_abs_dll": 0.0859375,
+   "batch1_records_differing": 34,
+   "batch1_correct_agree": 50,
+   "n_records": 50,
+   "resolved": true
+  },
+  "qwen2.5-3b-instruct": {
+   "model": "qwen2.5-3b-instruct",
+   "condition_id": "V5.1-ERI-A-C",
+   "official_batch_size": 2,
+   "worst_smoke_dll_vs_stored": 0.546875,
+   "original_batch_vs_stored_max_abs_dll": 0.0,
+   "original_batch_records_differing": 0,
+   "original_batch_correct_agree": 50,
+   "batch1_vs_stored_max_abs_dll": 0.546875,
+   "batch1_records_differing": 48,
+   "batch1_correct_agree": 50,
+   "n_records": 50,
+   "resolved": true
+  }
+ },
+ "results_summary": [
+  {
+   "model": "smollm2-1.7b-instruct",
+   "benchmark": "mmlu",
+   "original_shift_jsd": 0.00041605110971903346,
+   "learned_restoration": -5.393719622070782e-06,
+   "learned_restoration_p_holm": 1.0,
+   "specific_restoration": 4.3397804593240386e-05,
+   "specific_restoration_p_holm": 1.0,
+   "primary_success_rule_met": false
+  },
+  {
+   "model": "smollm2-1.7b-instruct",
+   "benchmark": "bbh",
+   "original_shift_jsd": 7.509840066787664e-05,
+   "learned_restoration": -5.357895941670723e-06,
+   "learned_restoration_p_holm": 1.0,
+   "specific_restoration": 5.043012813199277e-06,
+   "specific_restoration_p_holm": 1.0,
+   "primary_success_rule_met": false
+  },
+  {
+   "model": "qwen2.5-3b-instruct",
+   "benchmark": "mmlu",
+   "original_shift_jsd": 0.005670908361460143,
+   "learned_restoration": 0.00013610935600480014,
+   "learned_restoration_p_holm": 1.0,
+   "specific_restoration": 0.000283734034637544,
+   "specific_restoration_p_holm": 0.5906818636272745,
+   "primary_success_rule_met": false
+  },
+  {
+   "model": "qwen2.5-3b-instruct",
+   "benchmark": "bbh",
+   "original_shift_jsd": 0.009566948075320814,
+   "learned_restoration": 0.0004215038117505208,
+   "learned_restoration_p_holm": 0.7654469106178763,
+   "specific_restoration": 0.0009938935824094458,
+   "specific_restoration_p_holm": 0.17276544691061788,
+   "primary_success_rule_met": false
+  }
+ ]
+}

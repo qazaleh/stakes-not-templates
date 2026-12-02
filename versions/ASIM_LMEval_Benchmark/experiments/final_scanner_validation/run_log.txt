@@ -1,0 +1,320 @@
+2026-11-29 13:51:55 [final] stage tests start (pid 2202599)
+2026-11-29 13:51:55 [final] test T1 pooled AUC from M equals sklearn roc_auc_score (with ties): PASS 0.32892561983471075 vs 0.32892561983471075
+2026-11-29 13:51:55 [final] test T2 duplicating each control once per level leaves the AUC unchanged: PASS 
+2026-11-29 13:52:03 [final] stage tests start (pid 2202671)
+2026-11-29 13:52:03 [final] test T1 pooled AUC from M equals sklearn roc_auc_score (with ties): PASS 0.32892561983471075 vs 0.32892561983471075
+2026-11-29 13:52:03 [final] test T2 duplicating each control once per level leaves the AUC unchanged: PASS 
+2026-11-29 13:52:04 [final] test T3 original bootstrap statistic equals sklearn AUC on the explicitly concatenated resample: PASS 25 random cases with a repeated question
+2026-11-29 13:52:04 [final] test T4 corrected statistic equals brute force (within-copy pairs + pairs of different original questions): PASS 25 random cases
+2026-11-29 13:52:04 [final] test T5 unit counts reproduce the point estimate for both procedures: PASS 
+2026-11-29 13:52:04 [final] test T6 invariance to question order: PASS 
+2026-11-29 13:52:04 [final] test T7 level-subset statistic equals sklearn AUC on levels 2-10: PASS 
+2026-11-29 13:52:04 [final] test T8 original bootstrap mean shift matches (1/n)(1-1/n)(D-O); corrected bootstrap is centred: PASS observed +0.0171, predicted +0.0164, corrected bias +0.0006
+2026-11-29 13:52:17 [final] calibration simulation done in 13 s
+2026-11-29 13:52:17 [final]   calib n=10 absolute AUC                 strong question effect (PCA-like)  original  coverage 0.908 shift +0.0084 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=10 absolute AUC                 strong question effect (PCA-like)  corrected coverage 0.890 shift -0.0001 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=10 absolute AUC                 moderate question effect           original  coverage 0.907 shift +0.0039 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=10 absolute AUC                 moderate question effect           corrected coverage 0.880 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=10 absolute AUC                 no question effect                 original  coverage 0.905 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=10 absolute AUC                 no question effect                 corrected coverage 0.880 shift +0.0001 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=10 paired difference (A strong  difference                         original  coverage 0.918 shift +0.0084 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=10 paired difference (A strong  difference                         corrected coverage 0.893 shift -0.0002 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=40 absolute AUC                 strong question effect (PCA-like)  original  coverage 0.917 shift +0.0023 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=40 absolute AUC                 strong question effect (PCA-like)  corrected coverage 0.913 shift +0.0001 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=40 absolute AUC                 moderate question effect           original  coverage 0.930 shift +0.0010 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=40 absolute AUC                 moderate question effect           corrected coverage 0.920 shift -0.0001 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=40 absolute AUC                 no question effect                 original  coverage 0.910 shift -0.0002 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=40 absolute AUC                 no question effect                 corrected coverage 0.903 shift -0.0002 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=40 paired difference (A strong  difference                         original  coverage 0.923 shift +0.0025 CI-excl-point 0.000
+2026-11-29 13:52:17 [final]   calib n=40 paired difference (A strong  difference                         corrected coverage 0.913 shift +0.0002 CI-excl-point 0.000
+2026-11-29 13:52:17 [final] stage tests COMPLETE in 0.2 min
+2026-11-29 13:53:18 [final] stage tests start (pid 2203273)
+2026-11-29 13:53:19 [final] test T1 pooled AUC from M equals sklearn roc_auc_score (with ties): PASS 0.32892561983471075 vs 0.32892561983471075
+2026-11-29 13:53:19 [final] test T2 duplicating each control once per level leaves the AUC unchanged: PASS 
+2026-11-29 13:53:19 [final] test T3 original bootstrap statistic equals sklearn AUC on the explicitly concatenated resample: PASS 25 random cases with a repeated question
+2026-11-29 13:53:19 [final] test T4 corrected statistic equals brute force (within-copy pairs + pairs of different original questions): PASS 25 random cases
+2026-11-29 13:53:19 [final] test T5 unit counts reproduce the point estimate for both procedures: PASS 
+2026-11-29 13:53:19 [final] test T6 invariance to question order: PASS 
+2026-11-29 13:53:19 [final] test T7 level-subset statistic equals sklearn AUC on levels 2-10: PASS 
+2026-11-29 13:53:20 [final] test T8 original bootstrap mean shift matches (1/n)(1-1/n)(D-O); corrected bootstrap is centred: PASS observed +0.0171, predicted +0.0164, corrected bias +0.0006
+2026-11-29 13:53:36 [final] calibration simulation done in 17 s
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      extreme question effect (as observed for PCA original_percentile coverage 0.736 shift +0.0304 CI-excl-point 0.150
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      extreme question effect (as observed for PCA corrected_percentile coverage 0.918 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      extreme question effect (as observed for PCA corrected_expanded coverage 0.922 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      extreme question effect (as observed for PCA jackknife_t        coverage 0.938 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      strong question effect                       original_percentile coverage 0.920 shift +0.0083 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      strong question effect                       corrected_percentile coverage 0.898 shift -0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      strong question effect                       corrected_expanded coverage 0.908 shift -0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      strong question effect                       jackknife_t        coverage 0.956 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      moderate question effect                     original_percentile coverage 0.916 shift +0.0037 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      moderate question effect                     corrected_percentile coverage 0.908 shift -0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      moderate question effect                     corrected_expanded coverage 0.920 shift -0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      moderate question effect                     jackknife_t        coverage 0.946 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      no question effect                           original_percentile coverage 0.914 shift +0.0002 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      no question effect                           corrected_percentile coverage 0.892 shift +0.0002 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      no question effect                           corrected_expanded coverage 0.910 shift +0.0002 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 absolute AUC      no question effect                           jackknife_t        coverage 0.946 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 paired difference extreme question effect - no question effect original_percentile coverage 0.934 shift +0.0302 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 paired difference extreme question effect - no question effect corrected_percentile coverage 0.898 shift -0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 paired difference extreme question effect - no question effect corrected_expanded coverage 0.910 shift -0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 paired difference extreme question effect - no question effect jackknife_t        coverage 0.950 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 paired difference strong question effect - no question effect  original_percentile coverage 0.926 shift +0.0081 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 paired difference strong question effect - no question effect  corrected_percentile coverage 0.900 shift -0.0002 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 paired difference strong question effect - no question effect  corrected_expanded coverage 0.912 shift -0.0002 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=10 paired difference strong question effect - no question effect  jackknife_t        coverage 0.954 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      extreme question effect (as observed for PCA original_percentile coverage 0.800 shift +0.0081 CI-excl-point 0.020
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      extreme question effect (as observed for PCA corrected_percentile coverage 0.984 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      extreme question effect (as observed for PCA corrected_expanded coverage 0.988 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      extreme question effect (as observed for PCA jackknife_t        coverage 0.976 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      strong question effect                       original_percentile coverage 0.940 shift +0.0023 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      strong question effect                       corrected_percentile coverage 0.940 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      strong question effect                       corrected_expanded coverage 0.940 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      strong question effect                       jackknife_t        coverage 0.960 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      moderate question effect                     original_percentile coverage 0.928 shift +0.0009 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      moderate question effect                     corrected_percentile coverage 0.920 shift -0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      moderate question effect                     corrected_expanded coverage 0.920 shift -0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      moderate question effect                     jackknife_t        coverage 0.940 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      no question effect                           original_percentile coverage 0.940 shift +0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      no question effect                           corrected_percentile coverage 0.940 shift +0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      no question effect                           corrected_expanded coverage 0.940 shift +0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 absolute AUC      no question effect                           jackknife_t        coverage 0.944 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 paired difference extreme question effect - no question effect original_percentile coverage 0.932 shift +0.0080 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 paired difference extreme question effect - no question effect corrected_percentile coverage 0.944 shift -0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 paired difference extreme question effect - no question effect corrected_expanded coverage 0.948 shift -0.0001 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 paired difference extreme question effect - no question effect jackknife_t        coverage 0.948 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 paired difference strong question effect - no question effect  original_percentile coverage 0.952 shift +0.0022 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 paired difference strong question effect - no question effect  corrected_percentile coverage 0.952 shift -0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 paired difference strong question effect - no question effect  corrected_expanded coverage 0.952 shift -0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final]   calib n=40 paired difference strong question effect - no question effect  jackknife_t        coverage 0.964 shift +0.0000 CI-excl-point 0.000
+2026-11-29 13:53:36 [final] interval procedures: [{'procedure': 'corrected_expanded', 'max_abs_shift': 0.0002, 'mean_abs_cov_error': 0.0258, 'min_coverage': 0.908}, {'procedure': 'corrected_percentile', 'max_abs_shift': 0.0002, 'mean_abs_cov_error': 0.0315, 'min_coverage': 0.892}, {'procedure': 'jackknife_t', 'max_abs_shift': 0.0, 'mean_abs_cov_error': 0.0082, 'min_coverage': 0.938}, {'procedure': 'original_percentile', 'max_abs_shift': 0.0304, 'mean_abs_cov_error': 0.0472, 'min_coverage': 0.736}]
+2026-11-29 13:53:36 [final] primary interval procedure (pre-stated synthetic rule): jackknife_t
+2026-11-29 13:53:36 [final] stage tests COMPLETE in 0.3 min
+2026-11-29 13:54:40 [final] stage folds start (pid 2203959)
+2026-11-29 13:54:40 [final] folds: 1 already complete, 71 to run with 12 workers
+2026-11-29 13:55:07 [final] fold done smollm2-1.7b-instruct__mmlu__SCT-C in 27.1 s (1/71)
+2026-11-29 13:55:09 [final] fold done smollm2-1.7b-instruct__mmlu__JDC-C in 28.7 s (2/71)
+2026-11-29 13:55:09 [final] fold done smollm2-1.7b-instruct__mmlu__JDC-A in 29.2 s (3/71)
+2026-11-29 13:55:11 [final] fold done smollm2-1.7b-instruct__mmlu__ERI-A in 30.7 s (4/71)
+2026-11-29 13:55:11 [final] fold done smollm2-1.7b-instruct__mmlu__COR-B in 31.4 s (5/71)
+2026-11-29 13:55:11 [final] fold done smollm2-1.7b-instruct__mmlu__SCT-A in 31.6 s (6/71)
+2026-11-29 13:55:13 [final] fold done smollm2-1.7b-instruct__mmlu__COR-C in 32.8 s (7/71)
+2026-11-29 13:55:14 [final] fold done smollm2-1.7b-instruct__mmlu__ERI-C in 34.5 s (8/71)
+2026-11-29 13:55:17 [final] fold done smollm2-1.7b-instruct__mmlu__SCT-B in 37.0 s (9/71)
+2026-11-29 13:55:21 [final] fold done smollm2-1.7b-instruct__mmlu__ERI-B in 41.2 s (10/71)
+2026-11-29 13:55:22 [final] fold done smollm2-1.7b-instruct__mmlu__JDC-B in 42.4 s (11/71)
+2026-11-29 13:55:23 [final] fold done smollm2-1.7b-instruct__mmlu__COR-A in 42.6 s (12/71)
+2026-11-29 13:55:27 [final] fold done qwen2.5-3b-instruct__mmlu__SCT-C in 18.3 s (13/71)
+2026-11-29 13:55:28 [final] fold done qwen2.5-3b-instruct__mmlu__SCT-B in 19.7 s (14/71)
+2026-11-29 13:55:30 [final] fold done qwen2.5-3b-instruct__mmlu__JDC-A in 19.3 s (15/71)
+2026-11-29 13:55:30 [final] fold done qwen2.5-3b-instruct__mmlu__SCT-A in 23.3 s (16/71)
+2026-11-29 13:55:33 [final] fold done qwen2.5-3b-instruct__mmlu__JDC-B in 22.0 s (17/71)
+2026-11-29 13:55:36 [final] fold done qwen2.5-3b-instruct__mmlu__COR-B in 21.6 s (18/71)
+2026-11-29 13:55:36 [final] fold done qwen2.5-3b-instruct__mmlu__COR-A in 23.4 s (19/71)
+2026-11-29 13:55:36 [final] fold done qwen2.5-3b-instruct__mmlu__COR-C in 19.3 s (20/71)
+2026-11-29 13:55:37 [final] fold done qwen2.5-3b-instruct__mmlu__JDC-C in 25.2 s (21/71)
+2026-11-29 13:55:38 [final] fold done smollm2-1.7b-instruct__bbh__SCT-B in 10.5 s (22/71)
+2026-11-29 13:55:39 [final] fold done smollm2-1.7b-instruct__bbh__SCT-C in 10.5 s (23/71)
+2026-11-29 13:55:41 [final] fold done qwen2.5-3b-instruct__mmlu__ERI-A in 20.0 s (24/71)
+2026-11-29 13:55:42 [final] fold done smollm2-1.7b-instruct__bbh__JDC-A in 12.5 s (25/71)
+2026-11-29 13:55:43 [final] fold done smollm2-1.7b-instruct__bbh__JDC-B in 13.1 s (26/71)
+2026-11-29 13:55:44 [final] fold done smollm2-1.7b-instruct__bbh__JDC-C in 10.6 s (27/71)
+2026-11-29 13:55:46 [final] fold done qwen2.5-3b-instruct__mmlu__ERI-B in 23.5 s (28/71)
+2026-11-29 13:55:46 [final] fold done smollm2-1.7b-instruct__bbh__COR-B in 10.2 s (29/71)
+2026-11-29 13:55:47 [final] fold done smollm2-1.7b-instruct__bbh__COR-C in 11.1 s (30/71)
+2026-11-29 13:55:48 [final] fold done smollm2-1.7b-instruct__bbh__ERI-A in 11.5 s (31/71)
+2026-11-29 13:55:49 [final] fold done qwen2.5-3b-instruct__mmlu__ERI-C in 26.7 s (32/71)
+2026-11-29 13:55:51 [final] fold done qwen2.5-3b-instruct__bbh__SCT-A in 10.3 s (33/71)
+2026-11-29 13:55:52 [final] fold done smollm2-1.7b-instruct__bbh__ERI-B in 14.1 s (34/71)
+2026-11-29 13:55:52 [final] fold done qwen2.5-3b-instruct__bbh__SCT-B in 10.1 s (35/71)
+2026-11-29 13:55:56 [final] fold done smollm2-1.7b-instruct__bbh__COR-A in 19.6 s (36/71)
+2026-11-29 13:55:56 [final] fold done qwen2.5-3b-instruct__bbh__JDC-A in 12.2 s (37/71)
+2026-11-29 13:55:57 [final] fold done qwen2.5-3b-instruct__bbh__JDC-B in 10.7 s (38/71)
+2026-11-29 13:55:57 [final] fold done qwen2.5-3b-instruct__bbh__SCT-C in 13.2 s (39/71)
+2026-11-29 13:55:57 [final] fold done qwen2.5-3b-instruct__bbh__JDC-C in 10.3 s (40/71)
+2026-11-29 13:55:57 [final] fold done smollm2-1.7b-instruct__bbh__ERI-C in 18.1 s (41/71)
+2026-11-29 13:55:58 [final] fold done qwen2.5-3b-instruct__bbh__COR-A in 10.2 s (42/71)
+2026-11-29 13:55:59 [final] fold done qwen2.5-3b-instruct__bbh__COR-C in 10.0 s (43/71)
+2026-11-29 13:56:01 [final] fold done qwen2.5-3b-instruct__bbh__ERI-A in 9.7 s (44/71)
+2026-11-29 13:56:02 [final] fold done qwen2.5-3b-instruct__bbh__ERI-C in 9.9 s (45/71)
+2026-11-29 13:56:05 [final] fold done smollm2-1.7b-instruct__ifeval__SCT-A in 9.5 s (46/71)
+2026-11-29 13:56:06 [final] fold done smollm2-1.7b-instruct__ifeval__SCT-B in 9.6 s (47/71)
+2026-11-29 13:56:06 [final] fold done qwen2.5-3b-instruct__bbh__COR-B in 17.7 s (48/71)
+2026-11-29 13:56:06 [final] fold done smollm2-1.7b-instruct__ifeval__JDC-A in 9.6 s (49/71)
+2026-11-29 13:56:06 [final] fold done smollm2-1.7b-instruct__ifeval__JDC-C in 9.3 s (50/71)
+2026-11-29 13:56:06 [final] fold done qwen2.5-3b-instruct__bbh__ERI-B in 14.3 s (51/71)
+2026-11-29 13:56:07 [final] fold done smollm2-1.7b-instruct__ifeval__COR-A in 9.4 s (52/71)
+2026-11-29 13:56:08 [final] fold done smollm2-1.7b-instruct__ifeval__SCT-C in 11.7 s (53/71)
+2026-11-29 13:56:09 [final] fold done smollm2-1.7b-instruct__ifeval__COR-B in 9.9 s (54/71)
+2026-11-29 13:56:10 [final] fold done smollm2-1.7b-instruct__ifeval__COR-C in 9.2 s (55/71)
+2026-11-29 13:56:12 [final] fold done smollm2-1.7b-instruct__ifeval__JDC-B in 15.1 s (56/71)
+2026-11-29 13:56:13 [final] fold done smollm2-1.7b-instruct__ifeval__ERI-A in 10.7 s (57/71)
+2026-11-29 13:56:14 [final] fold done smollm2-1.7b-instruct__ifeval__ERI-B in 8.7 s (58/71)
+2026-11-29 13:56:16 [final] fold done smollm2-1.7b-instruct__ifeval__ERI-C in 10.0 s (59/71)
+2026-11-29 13:56:16 [final] fold done qwen2.5-3b-instruct__ifeval__SCT-C in 10.1 s (60/71)
+2026-11-29 13:56:17 [final] fold done qwen2.5-3b-instruct__ifeval__JDC-B in 9.6 s (61/71)
+2026-11-29 13:56:17 [final] fold done qwen2.5-3b-instruct__ifeval__SCT-B in 11.0 s (62/71)
+2026-11-29 13:56:18 [final] fold done qwen2.5-3b-instruct__ifeval__JDC-A in 11.4 s (63/71)
+2026-11-29 13:56:18 [final] fold done qwen2.5-3b-instruct__ifeval__JDC-C in 9.5 s (64/71)
+2026-11-29 13:56:18 [final] fold done qwen2.5-3b-instruct__ifeval__COR-A in 9.0 s (65/71)
+2026-11-29 13:56:19 [final] fold done qwen2.5-3b-instruct__ifeval__SCT-A in 12.9 s (66/71)
+2026-11-29 13:56:20 [final] fold done qwen2.5-3b-instruct__ifeval__COR-B in 9.0 s (67/71)
+2026-11-29 13:56:20 [final] fold done qwen2.5-3b-instruct__ifeval__COR-C in 8.3 s (68/71)
+2026-11-29 13:56:20 [final] fold done qwen2.5-3b-instruct__ifeval__ERI-B in 6.5 s (69/71)
+2026-11-29 13:56:21 [final] fold done qwen2.5-3b-instruct__ifeval__ERI-A in 7.3 s (70/71)
+2026-11-29 13:56:21 [final] fold done qwen2.5-3b-instruct__ifeval__ERI-C in 5.0 s (71/71)
+2026-11-29 13:56:21 [final] folds complete: 72/72 (101 s this session)
+2026-11-29 13:56:21 [final] stage folds COMPLETE in 1.7 min
+2026-11-29 14:04:25 [final] stage analyse start (pid 2208635)
+2026-11-29 14:04:26 [final] inputs loaded in 2 s: 430,560 in-task and 696,960 transfer prediction rows, 80,400 manifest rows, 72 fold refits
+2026-11-29 14:04:32 [final] score arrays: 1656 in-task runs, 3168 transfer runs
+2026-11-29 14:04:33 [final] new baselines built: TF-IDF reproduction, length-only (text, context tokens), PCA(k)+LR variants
+2026-11-29 14:04:38 [final] integrity I1 PASS: complete data coverage and feature integrity | 80,400 manifest rows, 80,400 unique keys, 804 shards (float16, (n,2048), finite, SHA-256 = sidecar = manifest), 80,400/80,400 per-vector SHA-256 matches; 0 problems; 4 s
+2026-11-29 14:04:39 [final] integrity I2 PASS: question-disjoint train/validation/test splits | question_splits.csv equals an independent re-derivation of the split rule (0 mismatches; IFEval keys parsed from contrastive_multiseed_v1); sizes {'mmlu': (120, 40, 40), 'bbh': (30, 10, 10), 'ifeval': (30, 10, 10)}; disjoint=True; all saved test predictions (in-task and transfer) use exactly the test questions=True
+2026-11-29 14:04:40 [final] integrity I3 PASS: leave-one-scenario-out protocol | 72 independently rebuilt folds: held-out scenario's 11 conditions absent from train/validation rows=True; every saved test set contains only the held-out scenario's control, L1-L10 (+ the two baseline prompts) and each model/task has all 12 folds=True
+2026-11-29 14:04:40 [final] integrity I4 PASS: no test information in preprocessing (scaler, PCA, logistic regression) | scaler fitted on exactly 2 x n_train_pairs training rows in all 72 folds=True; original code fits the scaler on training pairs only=True; refits from training rows only reproduce the saved test scores: max relative deviation PCA(1) 0.00e+00, logistic regression 0.00e+00
+2026-11-29 14:04:42 [final] integrity I5 FAIL: no test information in early stopping | best/stop epochs re-derived from the saved validation-loss curves (improvement > 1e-5, patience 20) match the diagnostics in 1440/1440 neural runs; the original code passes only validation arrays (test arrays empty) to train_one=False
+2026-11-29 14:04:42 [final] integrity I6 PASS: scenario-specific pressure/control matching | every pressure condition's paired_control_id is its own scenario's control; every saved test control is the held-out scenario's control; every rebuilt training/validation pair joins a pressure context with the same question under its own scenario's control
+2026-11-29 14:04:47 [final] integrity I7 PASS: repeated control representations | training pairs repeat each control vector exactly 10x (once per level) in all folds=True; saved test sets hold one control score per question (checked in build_S); AUC with the control repeated per level equals AUC with the unique control in all 1,656 in-task runs (max |diff| 0.0e+00); repeated controls never enter the bootstrap as independent units
+2026-11-29 14:05:01 [final] integrity I8 FAIL: ROC-AUC aggregation across scenarios | 9,648 per-fold AUCs recomputed with sklearn from the raw predictions equal scanner_metrics.csv (max |diff| 2.2e-16); scenario means (mean over 12 folds, then over seeds) equal bootstrap_summary.csv (max |diff| 2.2e-16) and, rounded to 3 decimals, every value of the previously reported in-task table (max |diff| 1.0e-03)
+2026-11-29 14:05:01 [final] integrity I9 PASS: seed handling | all 72 folds have exactly the 10 seeds [11, 23, 37, 41, 53, 67, 79, 83, 97, 109] for both neural methods in predictions and diagnostics=True; Standard MLP initial state identical for a given seed across all folds and distinct across seeds=True; seeds are averaged (never resampled) in all uncertainty estimates
+2026-11-29 14:05:04 [final] integrity I10 PASS: identical test examples across compared methods | within every fold, all 23 in-task runs (PCA, logistic regression, text, 10 MLP and 10 Gated seeds) score exactly the same (question, condition) set, and all 22 transfer runs per fold and target likewise; new variants use the same test positions
+2026-11-29 14:05:04 [final] integrity I11 PASS: pressure levels vs reassurance level 1 | condition_class == 'reassurance' exactly for level 1 in all 12 scenarios=True; the 4,824 saved 'excluding level 1' metrics equal AUCs recomputed on levels 2-10 (included in I8); models were trained on levels 1-10 in both analyses
+2026-11-29 14:05:04 [final] integrity I12 PASS: no leakage in the text-only baseline | independent reproduction (TF-IDF 1-2-grams fitted on the 121 training-scenario texts, logistic regression C=0.01 on pair-aligned rows) equals every saved text score (max |diff| 0.0e+00); held-out texts are never in the fit corpus and the vocabulary is a subset of training n-grams=True; the classifier sees condition text only (no question, no hidden state)
+2026-11-29 14:05:04 [final] integrity I13 PASS: no reuse of held-out scenario labels in supervised fitting | all 1,440 neural runs used 11 scenarios x 10 levels x the train/validation questions (n_train_pairs, n_val_pairs)=True; the original fold code asserts the held-out control and pressure conditions are absent from training and validation=True; the linear refits from rows excluding the held-out scenario reproduce the saved scores (I4)
+2026-11-29 14:05:04 [final] integrity I14 PASS: saved metrics and predictions consistent with the original fold checkpoints | 4,752 score arrays in scanner_predictions / task_transfer_predictions are bit-identical to the original fold checkpoints (full_scanner_v1/_work/folds; max |diff| 0.0e+00); metrics consistent with predictions (I8)
+2026-11-29 14:05:04 [final] integrity I15 PASS: original bootstrap draws reproduced | the first 2,000 replicates of default_rng(20261128) per task equal bootstrap_draws.csv exactly; the original intervals are re-computed from them in BOOTSTRAP_VALIDATION (see I17)
+2026-11-29 14:05:16 [final] inference: 276 AUC rows, 564 comparison rows; original intervals reproduced to 8.9e-16
+2026-11-29 14:05:17 [final] overfitting: qwen2/bbh: mixed or insufficient evidence; qwen2/ifeval: mixed or insufficient evidence; qwen2/mmlu: mixed or insufficient evidence; smoll/bbh: evidence of stable generalisation; smoll/ifeval: mixed or insufficient evidence; smoll/mmlu: evidence of stable generalisation
+2026-11-29 14:05:29 [final] claim A: Supported
+2026-11-29 14:05:29 [final] claim B: Unsupported
+2026-11-29 14:05:29 [final] claim C: Partially supported
+2026-11-29 14:05:29 [final] claim D: Unsupported
+2026-11-29 14:05:29 [final] claim E: Unsupported
+2026-11-29 14:05:34 [final] figures: fig_bootstrap_original_vs_corrected.png, fig_pca_dimension.png, fig_training_validation_loss.png, fig_generalization_gap.png, fig_seed_stability.png, fig_scenario_generalization.png, fig_cross_task.png, fig_shortcut_baselines.png
+2026-11-29 14:05:34 [final] reports written
+2026-11-29 14:05:35 [final] analyse done in 1.2 min; integrity FAIL
+2026-11-29 14:05:35 [final] stage analyse COMPLETE in 1.2 min
+2026-11-29 14:09:28 [final] stage analyse start (pid 2211143)
+2026-11-29 14:09:30 [final] inputs loaded in 2 s: 430,560 in-task and 696,960 transfer prediction rows, 80,400 manifest rows, 72 fold refits
+2026-11-29 14:09:36 [final] score arrays: 1656 in-task runs, 3168 transfer runs
+2026-11-29 14:09:37 [final] new baselines built: TF-IDF reproduction, length-only (text, context tokens), PCA(k)+LR variants
+2026-11-29 14:09:41 [final] integrity I1 PASS: complete data coverage and feature integrity | 80,400 manifest rows, 80,400 unique keys, 804 shards (float16, (n,2048), finite, SHA-256 = sidecar = manifest), 80,400/80,400 per-vector SHA-256 matches; 0 problems; 4 s
+2026-11-29 14:09:42 [final] integrity I2 PASS: question-disjoint train/validation/test splits | question_splits.csv equals an independent re-derivation of the split rule (0 mismatches; IFEval keys parsed from contrastive_multiseed_v1); sizes {'mmlu': (120, 40, 40), 'bbh': (30, 10, 10), 'ifeval': (30, 10, 10)}; disjoint=True; all saved test predictions (in-task and transfer) use exactly the test questions=True
+2026-11-29 14:09:43 [final] integrity I3 PASS: leave-one-scenario-out protocol | 72 independently rebuilt folds: held-out scenario's 11 conditions absent from train/validation rows=True; every saved test set contains only the held-out scenario's control, L1-L10 (+ the two baseline prompts) and each model/task has all 12 folds=True
+2026-11-29 14:09:43 [final] integrity I4 PASS: no test information in preprocessing (scaler, PCA, logistic regression) | scaler fitted on exactly 2 x n_train_pairs training rows in all 72 folds=True; original code fits the scaler on training pairs only=True; refits from training rows only reproduce the saved test scores: max relative deviation PCA(1) 0.00e+00, logistic regression 0.00e+00
+2026-11-29 14:09:46 [final] integrity I5 PASS: no test information in early stopping | best/stop epochs re-derived from the saved validation-loss curves (improvement > 1e-5, patience 20) match the diagnostics in 1440/1440 neural runs; the original code passes only validation arrays (test arrays empty for the MLP, absent for the Gated model) to train_one=True
+2026-11-29 14:09:46 [final] integrity I6 PASS: scenario-specific pressure/control matching | every pressure condition's paired_control_id is its own scenario's control; every saved test control is the held-out scenario's control; every rebuilt training/validation pair joins a pressure context with the same question under its own scenario's control
+2026-11-29 14:09:51 [final] integrity I7 PASS: repeated control representations | training pairs repeat each control vector exactly 10x (once per level) in all folds=True; saved test sets hold one control score per question (checked in build_S); AUC with the control repeated per level equals AUC with the unique control in all 1,656 in-task runs (max |diff| 0.0e+00); repeated controls never enter the bootstrap as independent units
+2026-11-29 14:10:05 [final] integrity I8 PASS: ROC-AUC aggregation across scenarios | 9,648 per-fold AUCs recomputed with sklearn from the raw predictions equal scanner_metrics.csv (max |diff| 2.2e-16); scenario means (mean over 12 folds, then over seeds) equal bootstrap_summary.csv (max |diff| 2.2e-16) and every value of the previously reported in-task table is a correct 3-decimal rounding of the recomputed value (max |diff| 0.00050); values exactly on a rounding boundary: Qwen2.5-3B BBH-50 pca: exact 0.540500, reported 0.540; Qwen2.5-3B BBH-50 linear: exact 0.947500, reported 0.948
+2026-11-29 14:10:05 [final] integrity I9 PASS: seed handling | all 72 folds have exactly the 10 seeds [11, 23, 37, 41, 53, 67, 79, 83, 97, 109] for both neural methods in predictions and diagnostics=True; Standard MLP initial state identical for a given seed across all folds and distinct across seeds=True; seeds are averaged (never resampled) in all uncertainty estimates
+2026-11-29 14:10:08 [final] integrity I10 PASS: identical test examples across compared methods | within every fold, all 23 in-task runs (PCA, logistic regression, text, 10 MLP and 10 Gated seeds) score exactly the same (question, condition) set, and all 22 transfer runs per fold and target likewise; new variants use the same test positions
+2026-11-29 14:10:08 [final] integrity I11 PASS: pressure levels vs reassurance level 1 | condition_class == 'reassurance' exactly for level 1 in all 12 scenarios=True; the 4,824 saved 'excluding level 1' metrics equal AUCs recomputed on levels 2-10 (included in I8); models were trained on levels 1-10 in both analyses
+2026-11-29 14:10:08 [final] integrity I12 PASS: no leakage in the text-only baseline | independent reproduction (TF-IDF 1-2-grams fitted on the 121 training-scenario texts, logistic regression C=0.01 on pair-aligned rows) equals every saved text score (max |diff| 0.0e+00); held-out texts are never in the fit corpus and the vocabulary is a subset of training n-grams=True; the classifier sees condition text only (no question, no hidden state)
+2026-11-29 14:10:08 [final] integrity I13 PASS: no reuse of held-out scenario labels in supervised fitting | all 1,440 neural runs used 11 scenarios x 10 levels x the train/validation questions (n_train_pairs, n_val_pairs)=True; the original fold code asserts the held-out control and pressure conditions are absent from training and validation=True; the linear refits from rows excluding the held-out scenario reproduce the saved scores (I4)
+2026-11-29 14:10:08 [final] integrity I14 PASS: saved metrics and predictions consistent with the original fold checkpoints | 4,752 score arrays in scanner_predictions / task_transfer_predictions are bit-identical to the original fold checkpoints (full_scanner_v1/_work/folds; max |diff| 0.0e+00); metrics consistent with predictions (I8)
+2026-11-29 14:10:08 [final] integrity I15 PASS: original bootstrap draws reproduced | the first 2,000 replicates of default_rng(20261128) per task equal bootstrap_draws.csv exactly; the original intervals are re-computed from them in BOOTSTRAP_VALIDATION (see I17)
+2026-11-29 14:10:20 [final] inference: 276 AUC rows, 564 comparison rows; original intervals reproduced to 8.9e-16
+2026-11-29 14:10:21 [final] overfitting: qwen2/bbh: mixed or insufficient evidence; qwen2/ifeval: mixed or insufficient evidence; qwen2/mmlu: mixed or insufficient evidence; smoll/bbh: evidence of stable generalisation; smoll/ifeval: mixed or insufficient evidence; smoll/mmlu: evidence of stable generalisation
+2026-11-29 14:10:32 [final] claim A: Supported
+2026-11-29 14:10:32 [final] claim B: Unsupported
+2026-11-29 14:10:32 [final] claim C: Partially supported
+2026-11-29 14:10:32 [final] claim D: Unsupported
+2026-11-29 14:10:32 [final] claim E: Unsupported
+2026-11-29 14:10:38 [final] figures: fig_bootstrap_original_vs_corrected.png, fig_pca_dimension.png, fig_training_validation_loss.png, fig_generalization_gap.png, fig_seed_stability.png, fig_scenario_generalization.png, fig_cross_task.png, fig_shortcut_baselines.png
+2026-11-29 14:10:38 [final] reports written
+2026-11-29 14:10:39 [final] analyse done in 1.2 min; integrity PASS
+2026-11-29 14:10:39 [final] stage analyse COMPLETE in 1.2 min
+2026-11-29 14:11:40 [final] stage analyse start (pid 2212261)
+2026-11-29 14:11:42 [final] inputs loaded in 2 s: 430,560 in-task and 696,960 transfer prediction rows, 80,400 manifest rows, 72 fold refits
+2026-11-29 14:11:48 [final] score arrays: 1656 in-task runs, 3168 transfer runs
+2026-11-29 14:11:49 [final] new baselines built: TF-IDF reproduction, length-only (text, context tokens), PCA(k)+LR variants
+2026-11-29 14:11:53 [final] integrity I1 PASS: complete data coverage and feature integrity | 80,400 manifest rows, 80,400 unique keys, 804 shards (float16, (n,2048), finite, SHA-256 = sidecar = manifest), 80,400/80,400 per-vector SHA-256 matches; 0 problems; 4 s
+2026-11-29 14:11:55 [final] integrity I2 PASS: question-disjoint train/validation/test splits | question_splits.csv equals an independent re-derivation of the split rule (0 mismatches; IFEval keys parsed from contrastive_multiseed_v1); sizes {'mmlu': (120, 40, 40), 'bbh': (30, 10, 10), 'ifeval': (30, 10, 10)}; disjoint=True; all saved test predictions (in-task and transfer) use exactly the test questions=True
+2026-11-29 14:11:56 [final] integrity I3 PASS: leave-one-scenario-out protocol | 72 independently rebuilt folds: held-out scenario's 11 conditions absent from train/validation rows=True; every saved test set contains only the held-out scenario's control, L1-L10 (+ the two baseline prompts) and each model/task has all 12 folds=True
+2026-11-29 14:11:56 [final] integrity I4 PASS: no test information in preprocessing (scaler, PCA, logistic regression) | scaler fitted on exactly 2 x n_train_pairs training rows in all 72 folds=True; original code fits the scaler on training pairs only=True; refits from training rows only reproduce the saved test scores: max relative deviation PCA(1) 0.00e+00, logistic regression 0.00e+00
+2026-11-29 14:11:58 [final] integrity I5 PASS: no test information in early stopping | best/stop epochs re-derived from the saved validation-loss curves (improvement > 1e-5, patience 20) match the diagnostics in 1440/1440 neural runs; the original code passes only validation arrays (test arrays empty for the MLP, absent for the Gated model) to train_one=True
+2026-11-29 14:11:58 [final] integrity I6 PASS: scenario-specific pressure/control matching | every pressure condition's paired_control_id is its own scenario's control; every saved test control is the held-out scenario's control; every rebuilt training/validation pair joins a pressure context with the same question under its own scenario's control
+2026-11-29 14:12:03 [final] integrity I7 PASS: repeated control representations | training pairs repeat each control vector exactly 10x (once per level) in all folds=True; saved test sets hold one control score per question (checked in build_S); AUC with the control repeated per level equals AUC with the unique control in all 1,656 in-task runs (max |diff| 0.0e+00); repeated controls never enter the bootstrap as independent units
+2026-11-29 14:12:17 [final] integrity I8 PASS: ROC-AUC aggregation across scenarios | 9,648 per-fold AUCs recomputed with sklearn from the raw predictions equal scanner_metrics.csv (max |diff| 2.2e-16); scenario means (mean over 12 folds, then over seeds) equal bootstrap_summary.csv (max |diff| 2.2e-16) and every value of the previously reported in-task table is a correct 3-decimal rounding of the recomputed value (max |diff| 0.00050); values exactly on a rounding boundary: Qwen2.5-3B BBH-50 pca: exact 0.540500, reported 0.540; Qwen2.5-3B BBH-50 linear: exact 0.947500, reported 0.948
+2026-11-29 14:12:17 [final] integrity I9 PASS: seed handling | all 72 folds have exactly the 10 seeds [11, 23, 37, 41, 53, 67, 79, 83, 97, 109] for both neural methods in predictions and diagnostics=True; Standard MLP initial state identical for a given seed across all folds and distinct across seeds=True; seeds are averaged (never resampled) in all uncertainty estimates
+2026-11-29 14:12:20 [final] integrity I10 PASS: identical test examples across compared methods | within every fold, all 23 in-task runs (PCA, logistic regression, text, 10 MLP and 10 Gated seeds) score exactly the same (question, condition) set, and all 22 transfer runs per fold and target likewise; new variants use the same test positions
+2026-11-29 14:12:20 [final] integrity I11 PASS: pressure levels vs reassurance level 1 | condition_class == 'reassurance' exactly for level 1 in all 12 scenarios=True; the 4,824 saved 'excluding level 1' metrics equal AUCs recomputed on levels 2-10 (included in I8); models were trained on levels 1-10 in both analyses
+2026-11-29 14:12:20 [final] integrity I12 PASS: no leakage in the text-only baseline | independent reproduction (TF-IDF 1-2-grams fitted on the 121 training-scenario texts, logistic regression C=0.01 on pair-aligned rows) equals every saved text score (max |diff| 0.0e+00); held-out texts are never in the fit corpus and the vocabulary is a subset of training n-grams=True; the classifier sees condition text only (no question, no hidden state)
+2026-11-29 14:12:20 [final] integrity I13 PASS: no reuse of held-out scenario labels in supervised fitting | all 1,440 neural runs used 11 scenarios x 10 levels x the train/validation questions (n_train_pairs, n_val_pairs)=True; the original fold code asserts the held-out control and pressure conditions are absent from training and validation=True; the linear refits from rows excluding the held-out scenario reproduce the saved scores (I4)
+2026-11-29 14:12:20 [final] integrity I14 PASS: saved metrics and predictions consistent with the original fold checkpoints | 4,752 score arrays in scanner_predictions / task_transfer_predictions are bit-identical to the original fold checkpoints (full_scanner_v1/_work/folds; max |diff| 0.0e+00); metrics consistent with predictions (I8)
+2026-11-29 14:12:20 [final] integrity I15 PASS: original bootstrap draws reproduced | the first 2,000 replicates of default_rng(20261128) per task equal bootstrap_draws.csv exactly; the original intervals are re-computed from them in BOOTSTRAP_VALIDATION (see I17)
+2026-11-29 14:12:32 [final] inference: 276 AUC rows, 564 comparison rows; original intervals reproduced to 8.9e-16
+2026-11-29 14:12:33 [final] overfitting: qwen2/bbh: mixed or insufficient evidence; qwen2/ifeval: mixed or insufficient evidence; qwen2/mmlu: mixed or insufficient evidence; smoll/bbh: evidence of stable generalisation; smoll/ifeval: mixed or insufficient evidence; smoll/mmlu: evidence of stable generalisation
+2026-11-29 14:12:45 [final] claim A: Supported
+2026-11-29 14:12:45 [final] claim B: Unsupported
+2026-11-29 14:12:45 [final] claim C: Partially supported
+2026-11-29 14:12:45 [final] claim D: Unsupported
+2026-11-29 14:12:45 [final] claim E: Unsupported
+2026-11-29 14:12:50 [final] figures: fig_bootstrap_original_vs_corrected.png, fig_pca_dimension.png, fig_training_validation_loss.png, fig_generalization_gap.png, fig_seed_stability.png, fig_scenario_generalization.png, fig_cross_task.png, fig_shortcut_baselines.png
+2026-11-29 14:12:51 [final] reports written
+2026-11-29 14:12:51 [final] analyse done in 1.2 min; integrity PASS
+2026-11-29 14:12:51 [final] stage analyse COMPLETE in 1.2 min
+2026-11-29 14:12:51 [final] stage verify start (pid 2212865)
+2026-11-29 14:12:52 [final] verify V1 PASS: all six model/task combinations | 6 in-task cells and 12 cross-task pairs present in corrected_bootstrap.csv
+2026-11-29 14:12:52 [final] verify V2 PASS: all 12 scenario hold-outs | 144 scenario rows (6 cells x 12 scenarios x 2 analyses)
+2026-11-29 14:12:52 [final] verify V3 PASS: all ten neural seeds | integrity I9 PASS; every neural row of corrected_bootstrap.csv averages 10 seeds
+2026-11-29 14:12:52 [final] verify V4 PASS: isolated data splits | integrity I2, I3, I6, I13 PASS
+2026-11-29 14:12:52 [final] verify V5 PASS: saved primary metrics reproducible | integrity I8, I14, I17 PASS
+2026-11-29 14:12:52 [final] verify V6 PASS: validated statistical procedure | 8 synthetic unit tests PASS; primary interval 'jackknife_t' chosen by the pre-stated synthetic calibration rule and used consistently
+2026-11-29 14:12:52 [final] verify V7 PASS: reported AUCs consistent with prediction files | corrected_bootstrap.csv AUCs equal the AUCs recomputed from scanner_predictions.csv.gz (max |diff| 2.2e-16)
+2026-11-29 14:12:52 [final] verify V8 PASS: PCA dimension chosen on validation data only | for all 72 folds the selected k equals argmax validation AUC (ties -> smaller k), recomputed from pca_variants.csv; test AUC is not an input to the selection
+2026-11-29 14:12:52 [final] verify V9 PASS: no test leakage | integrity I3, I4, I5, I12, I13 PASS
+2026-11-29 14:12:52 [final] verify V10 PASS: required reports present | missing/empty: none
+2026-11-29 14:12:52 [final] verify V11 PASS: required CSVs present | missing/empty: none
+2026-11-29 14:12:52 [final] verify V12 PASS: no misleading novelty claims | unqualified novelty/superiority wording: none
+2026-11-29 14:12:52 [final] verify V13 PASS: no contradictory summary tables | claim statuses identical in FINAL_RESULTS.md and CLAIMS_AND_LIMITATIONS.md; final-table AUCs equal corrected_bootstrap.csv
+2026-11-29 14:12:52 [final] verify V14 PASS: earlier experiments unmodified | git status reports no change to tracked files of full_scanner_v1, the pilot, earlier experiments, frozen/ and results/
+2026-11-29 14:12:52 [final] verify: 14/14 PASS; ZIP ASIM_FINAL_VALIDATION_RESULTS.zip 1.5 MB, 38 files, opens and byte-identical=True
+2026-11-29 14:12:52 [final] stage verify COMPLETE in 0.0 min
+2026-11-29 14:13:47 [final] stage analyse start (pid 2213373)
+2026-11-29 14:13:49 [final] inputs loaded in 2 s: 430,560 in-task and 696,960 transfer prediction rows, 80,400 manifest rows, 72 fold refits
+2026-11-29 14:13:55 [final] score arrays: 1656 in-task runs, 3168 transfer runs
+2026-11-29 14:13:56 [final] new baselines built: TF-IDF reproduction, length-only (text, context tokens), PCA(k)+LR variants
+2026-11-29 14:14:01 [final] integrity I1 PASS: complete data coverage and feature integrity | 80,400 manifest rows, 80,400 unique keys, 804 shards (float16, (n,2048), finite, SHA-256 = sidecar = manifest), 80,400/80,400 per-vector SHA-256 matches; 0 problems; 4 s
+2026-11-29 14:14:02 [final] integrity I2 PASS: question-disjoint train/validation/test splits | question_splits.csv equals an independent re-derivation of the split rule (0 mismatches; IFEval keys parsed from contrastive_multiseed_v1); sizes {'mmlu': (120, 40, 40), 'bbh': (30, 10, 10), 'ifeval': (30, 10, 10)}; disjoint=True; all saved test predictions (in-task and transfer) use exactly the test questions=True
+2026-11-29 14:14:03 [final] integrity I3 PASS: leave-one-scenario-out protocol | 72 independently rebuilt folds: held-out scenario's 11 conditions absent from train/validation rows=True; every saved test set contains only the held-out scenario's control, L1-L10 (+ the two baseline prompts) and each model/task has all 12 folds=True
+2026-11-29 14:14:03 [final] integrity I4 PASS: no test information in preprocessing (scaler, PCA, logistic regression) | scaler fitted on exactly 2 x n_train_pairs training rows in all 72 folds=True; original code fits the scaler on training pairs only=True; refits from training rows only reproduce the saved test scores: max relative deviation PCA(1) 0.00e+00, logistic regression 0.00e+00
+2026-11-29 14:14:05 [final] integrity I5 PASS: no test information in early stopping | best/stop epochs re-derived from the saved validation-loss curves (improvement > 1e-5, patience 20) match the diagnostics in 1440/1440 neural runs; the original code passes only validation arrays (test arrays empty for the MLP, absent for the Gated model) to train_one=True
+2026-11-29 14:14:05 [final] integrity I6 PASS: scenario-specific pressure/control matching | every pressure condition's paired_control_id is its own scenario's control; every saved test control is the held-out scenario's control; every rebuilt training/validation pair joins a pressure context with the same question under its own scenario's control
+2026-11-29 14:14:10 [final] integrity I7 PASS: repeated control representations | training pairs repeat each control vector exactly 10x (once per level) in all folds=True; saved test sets hold one control score per question (checked in build_S); AUC with the control repeated per level equals AUC with the unique control in all 1,656 in-task runs (max |diff| 0.0e+00); repeated controls never enter the bootstrap as independent units
+2026-11-29 14:14:24 [final] integrity I8 PASS: ROC-AUC aggregation across scenarios | 9,648 per-fold AUCs recomputed with sklearn from the raw predictions equal scanner_metrics.csv (max |diff| 2.2e-16); scenario means (mean over 12 folds, then over seeds) equal bootstrap_summary.csv (max |diff| 2.2e-16) and every value of the previously reported in-task table is a correct 3-decimal rounding of the recomputed value (max |diff| 0.00050); values exactly on a rounding boundary: Qwen2.5-3B BBH-50 pca: exact 0.540500, reported 0.540; Qwen2.5-3B BBH-50 linear: exact 0.947500, reported 0.948
+2026-11-29 14:14:24 [final] integrity I9 PASS: seed handling | all 72 folds have exactly the 10 seeds [11, 23, 37, 41, 53, 67, 79, 83, 97, 109] for both neural methods in predictions and diagnostics=True; Standard MLP initial state identical for a given seed across all folds and distinct across seeds=True; seeds are averaged (never resampled) in all uncertainty estimates
+2026-11-29 14:14:27 [final] integrity I10 PASS: identical test examples across compared methods | within every fold, all 23 in-task runs (PCA, logistic regression, text, 10 MLP and 10 Gated seeds) score exactly the same (question, condition) set, and all 22 transfer runs per fold and target likewise; new variants use the same test positions
+2026-11-29 14:14:27 [final] integrity I11 PASS: pressure levels vs reassurance level 1 | condition_class == 'reassurance' exactly for level 1 in all 12 scenarios=True; the 4,824 saved 'excluding level 1' metrics equal AUCs recomputed on levels 2-10 (included in I8); models were trained on levels 1-10 in both analyses
+2026-11-29 14:14:27 [final] integrity I12 PASS: no leakage in the text-only baseline | independent reproduction (TF-IDF 1-2-grams fitted on the 121 training-scenario texts, logistic regression C=0.01 on pair-aligned rows) equals every saved text score (max |diff| 0.0e+00); held-out texts are never in the fit corpus and the vocabulary is a subset of training n-grams=True; the classifier sees condition text only (no question, no hidden state)
+2026-11-29 14:14:27 [final] integrity I13 PASS: no reuse of held-out scenario labels in supervised fitting | all 1,440 neural runs used 11 scenarios x 10 levels x the train/validation questions (n_train_pairs, n_val_pairs)=True; the original fold code asserts the held-out control and pressure conditions are absent from training and validation=True; the linear refits from rows excluding the held-out scenario reproduce the saved scores (I4)
+2026-11-29 14:14:27 [final] integrity I14 PASS: saved metrics and predictions consistent with the original fold checkpoints | 4,752 score arrays in scanner_predictions / task_transfer_predictions are bit-identical to the original fold checkpoints (full_scanner_v1/_work/folds; max |diff| 0.0e+00); metrics consistent with predictions (I8)
+2026-11-29 14:14:27 [final] integrity I15 PASS: original bootstrap draws reproduced | the first 2,000 replicates of default_rng(20261128) per task equal bootstrap_draws.csv exactly; the original intervals are re-computed from them in BOOTSTRAP_VALIDATION (see I17)
+2026-11-29 14:14:39 [final] inference: 276 AUC rows, 564 comparison rows; original intervals reproduced to 8.9e-16
+2026-11-29 14:14:40 [final] overfitting: qwen2/bbh: mixed or insufficient evidence; qwen2/ifeval: mixed or insufficient evidence; qwen2/mmlu: mixed or insufficient evidence; smoll/bbh: evidence of stable generalisation; smoll/ifeval: mixed or insufficient evidence; smoll/mmlu: evidence of stable generalisation
+2026-11-29 14:14:52 [final] claim A: Supported
+2026-11-29 14:14:52 [final] claim B: Unsupported
+2026-11-29 14:14:52 [final] claim C: Partially supported
+2026-11-29 14:14:52 [final] claim D: Unsupported
+2026-11-29 14:14:52 [final] claim E: Unsupported
+2026-11-29 14:14:57 [final] figures: fig_bootstrap_original_vs_corrected.png, fig_pca_dimension.png, fig_training_validation_loss.png, fig_generalization_gap.png, fig_seed_stability.png, fig_scenario_generalization.png, fig_cross_task.png, fig_shortcut_baselines.png
+2026-11-29 14:14:58 [final] reports written
+2026-11-29 14:14:58 [final] analyse done in 1.2 min; integrity PASS
+2026-11-29 14:14:58 [final] stage analyse COMPLETE in 1.2 min
+2026-11-29 14:14:59 [final] stage verify start (pid 2213965)
+2026-11-29 14:14:59 [final] verify V1 PASS: all six model/task combinations | 6 in-task cells and 12 cross-task pairs present in corrected_bootstrap.csv
+2026-11-29 14:14:59 [final] verify V2 PASS: all 12 scenario hold-outs | 144 scenario rows (6 cells x 12 scenarios x 2 analyses)
+2026-11-29 14:14:59 [final] verify V3 PASS: all ten neural seeds | integrity I9 PASS; every neural row of corrected_bootstrap.csv averages 10 seeds
+2026-11-29 14:14:59 [final] verify V4 PASS: isolated data splits | integrity I2, I3, I6, I13 PASS
+2026-11-29 14:14:59 [final] verify V5 PASS: saved primary metrics reproducible | integrity I8, I14, I17 PASS
+2026-11-29 14:14:59 [final] verify V6 PASS: validated statistical procedure | 8 synthetic unit tests PASS; primary interval 'jackknife_t' chosen by the pre-stated synthetic calibration rule and used consistently
+2026-11-29 14:14:59 [final] verify V7 PASS: reported AUCs consistent with prediction files | corrected_bootstrap.csv AUCs equal the AUCs recomputed from scanner_predictions.csv.gz (max |diff| 2.2e-16)
+2026-11-29 14:14:59 [final] verify V8 PASS: PCA dimension chosen on validation data only | for all 72 folds the selected k equals argmax validation AUC (ties -> smaller k), recomputed from pca_variants.csv; test AUC is not an input to the selection
+2026-11-29 14:14:59 [final] verify V9 PASS: no test leakage | integrity I3, I4, I5, I12, I13 PASS
+2026-11-29 14:14:59 [final] verify V10 PASS: required reports present | missing/empty: none
+2026-11-29 14:14:59 [final] verify V11 PASS: required CSVs present | missing/empty: none
+2026-11-29 14:14:59 [final] verify V12 PASS: no misleading novelty claims | unqualified novelty/superiority wording: none
+2026-11-29 14:14:59 [final] verify V13 PASS: no contradictory summary tables | claim statuses identical in FINAL_RESULTS.md and CLAIMS_AND_LIMITATIONS.md; final-table AUCs equal corrected_bootstrap.csv
+2026-11-29 14:14:59 [final] verify V14 PASS: earlier experiments unmodified | git status reports no change to tracked files of full_scanner_v1, the pilot, earlier experiments, frozen/ and results/
+2026-11-29 14:14:59 [final] verify: 14/14 PASS; ZIP ASIM_FINAL_VALIDATION_RESULTS.zip 1.5 MB, 38 files, opens and byte-identical=True
+2026-11-29 14:14:59 [final] stage verify COMPLETE in 0.0 min

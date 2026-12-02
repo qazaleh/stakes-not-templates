@@ -1,0 +1,231 @@
+{
+ "overall": "PASS",
+ "n_checks": 16,
+ "n_pass": 16,
+ "checks": [
+  {
+   "id": "I1",
+   "check": "complete data coverage and feature integrity",
+   "status": "PASS",
+   "detail": "80,400 manifest rows, 80,400 unique keys, 804 shards (float16, (n,2048), finite, SHA-256 = sidecar = manifest), 80,400/80,400 per-vector SHA-256 matches; 0 problems; 4 s"
+  },
+  {
+   "id": "I2",
+   "check": "question-disjoint train/validation/test splits",
+   "status": "PASS",
+   "detail": "question_splits.csv equals an independent re-derivation of the split rule (0 mismatches; IFEval keys parsed from contrastive_multiseed_v1); sizes {'mmlu': (120, 40, 40), 'bbh': (30, 10, 10), 'ifeval': (30, 10, 10)}; disjoint=True; all saved test predictions (in-task and transfer) use exactly the test questions=True"
+  },
+  {
+   "id": "I3",
+   "check": "leave-one-scenario-out protocol",
+   "status": "PASS",
+   "detail": "72 independently rebuilt folds: held-out scenario's 11 conditions absent from train/validation rows=True; every saved test set contains only the held-out scenario's control, L1-L10 (+ the two baseline prompts) and each model/task has all 12 folds=True"
+  },
+  {
+   "id": "I4",
+   "check": "no test information in preprocessing (scaler, PCA, logistic regression)",
+   "status": "PASS",
+   "detail": "scaler fitted on exactly 2 x n_train_pairs training rows in all 72 folds=True; original code fits the scaler on training pairs only=True; refits from training rows only reproduce the saved test scores: max relative deviation PCA(1) 0.00e+00, logistic regression 0.00e+00"
+  },
+  {
+   "id": "I5",
+   "check": "no test information in early stopping",
+   "status": "PASS",
+   "detail": "best/stop epochs re-derived from the saved validation-loss curves (improvement > 1e-5, patience 20) match the diagnostics in 1440/1440 neural runs; the original code passes only validation arrays (test arrays empty for the MLP, absent for the Gated model) to train_one=True"
+  },
+  {
+   "id": "I6",
+   "check": "scenario-specific pressure/control matching",
+   "status": "PASS",
+   "detail": "every pressure condition's paired_control_id is its own scenario's control; every saved test control is the held-out scenario's control; every rebuilt training/validation pair joins a pressure context with the same question under its own scenario's control"
+  },
+  {
+   "id": "I7",
+   "check": "repeated control representations",
+   "status": "PASS",
+   "detail": "training pairs repeat each control vector exactly 10x (once per level) in all folds=True; saved test sets hold one control score per question (checked in build_S); AUC with the control repeated per level equals AUC with the unique control in all 1,656 in-task runs (max |diff| 0.0e+00); repeated controls never enter the bootstrap as independent units"
+  },
+  {
+   "id": "I8",
+   "check": "ROC-AUC aggregation across scenarios",
+   "status": "PASS",
+   "detail": "9,648 per-fold AUCs recomputed with sklearn from the raw predictions equal scanner_metrics.csv (max |diff| 2.2e-16); scenario means (mean over 12 folds, then over seeds) equal bootstrap_summary.csv (max |diff| 2.2e-16) and every value of the previously reported in-task table is a correct 3-decimal rounding of the recomputed value (max |diff| 0.00050); values exactly on a rounding boundary: Qwen2.5-3B BBH-50 pca: exact 0.540500, reported 0.540; Qwen2.5-3B BBH-50 linear: exact 0.947500, reported 0.948"
+  },
+  {
+   "id": "I9",
+   "check": "seed handling",
+   "status": "PASS",
+   "detail": "all 72 folds have exactly the 10 seeds [11, 23, 37, 41, 53, 67, 79, 83, 97, 109] for both neural methods in predictions and diagnostics=True; Standard MLP initial state identical for a given seed across all folds and distinct across seeds=True; seeds are averaged (never resampled) in all uncertainty estimates"
+  },
+  {
+   "id": "I10",
+   "check": "identical test examples across compared methods",
+   "status": "PASS",
+   "detail": "within every fold, all 23 in-task runs (PCA, logistic regression, text, 10 MLP and 10 Gated seeds) score exactly the same (question, condition) set, and all 22 transfer runs per fold and target likewise; new variants use the same test positions"
+  },
+  {
+   "id": "I11",
+   "check": "pressure levels vs reassurance level 1",
+   "status": "PASS",
+   "detail": "condition_class == 'reassurance' exactly for level 1 in all 12 scenarios=True; the 4,824 saved 'excluding level 1' metrics equal AUCs recomputed on levels 2-10 (included in I8); models were trained on levels 1-10 in both analyses"
+  },
+  {
+   "id": "I12",
+   "check": "no leakage in the text-only baseline",
+   "status": "PASS",
+   "detail": "independent reproduction (TF-IDF 1-2-grams fitted on the 121 training-scenario texts, logistic regression C=0.01 on pair-aligned rows) equals every saved text score (max |diff| 0.0e+00); held-out texts are never in the fit corpus and the vocabulary is a subset of training n-grams=True; the classifier sees condition text only (no question, no hidden state)"
+  },
+  {
+   "id": "I13",
+   "check": "no reuse of held-out scenario labels in supervised fitting",
+   "status": "PASS",
+   "detail": "all 1,440 neural runs used 11 scenarios x 10 levels x the train/validation questions (n_train_pairs, n_val_pairs)=True; the original fold code asserts the held-out control and pressure conditions are absent from training and validation=True; the linear refits from rows excluding the held-out scenario reproduce the saved scores (I4)"
+  },
+  {
+   "id": "I14",
+   "check": "saved metrics and predictions consistent with the original fold checkpoints",
+   "status": "PASS",
+   "detail": "4,752 score arrays in scanner_predictions / task_transfer_predictions are bit-identical to the original fold checkpoints (full_scanner_v1/_work/folds; max |diff| 0.0e+00); metrics consistent with predictions (I8)"
+  },
+  {
+   "id": "I15",
+   "check": "original bootstrap draws reproduced",
+   "status": "PASS",
+   "detail": "the first 2,000 replicates of default_rng(20261128) per task equal bootstrap_draws.csv exactly; the original intervals are re-computed from them in BOOTSTRAP_VALIDATION (see I17)"
+  },
+  {
+   "id": "I17",
+   "check": "original bootstrap intervals reproduced from the saved draws and predictions",
+   "status": "PASS",
+   "detail": "all previously reported point estimates and 95% intervals (bootstrap_summary.csv, statistical_comparisons.csv) recomputed to max |diff| 8.9e-16"
+  }
+ ],
+ "final_verification": [
+  {
+   "id": "V1",
+   "check": "all six model/task combinations",
+   "status": "PASS",
+   "detail": "6 in-task cells and 12 cross-task pairs present in corrected_bootstrap.csv"
+  },
+  {
+   "id": "V2",
+   "check": "all 12 scenario hold-outs",
+   "status": "PASS",
+   "detail": "144 scenario rows (6 cells x 12 scenarios x 2 analyses)"
+  },
+  {
+   "id": "V3",
+   "check": "all ten neural seeds",
+   "status": "PASS",
+   "detail": "integrity I9 PASS; every neural row of corrected_bootstrap.csv averages 10 seeds"
+  },
+  {
+   "id": "V4",
+   "check": "isolated data splits",
+   "status": "PASS",
+   "detail": "integrity I2, I3, I6, I13 PASS"
+  },
+  {
+   "id": "V5",
+   "check": "saved primary metrics reproducible",
+   "status": "PASS",
+   "detail": "integrity I8, I14, I17 PASS"
+  },
+  {
+   "id": "V6",
+   "check": "validated statistical procedure",
+   "status": "PASS",
+   "detail": "8 synthetic unit tests PASS; primary interval 'jackknife_t' chosen by the pre-stated synthetic calibration rule and used consistently"
+  },
+  {
+   "id": "V7",
+   "check": "reported AUCs consistent with prediction files",
+   "status": "PASS",
+   "detail": "corrected_bootstrap.csv AUCs equal the AUCs recomputed from scanner_predictions.csv.gz (max |diff| 2.2e-16)"
+  },
+  {
+   "id": "V8",
+   "check": "PCA dimension chosen on validation data only",
+   "status": "PASS",
+   "detail": "for all 72 folds the selected k equals argmax validation AUC (ties -> smaller k), recomputed from pca_variants.csv; test AUC is not an input to the selection"
+  },
+  {
+   "id": "V9",
+   "check": "no test leakage",
+   "status": "PASS",
+   "detail": "integrity I3, I4, I5, I12, I13 PASS"
+  },
+  {
+   "id": "V10",
+   "check": "required reports present",
+   "status": "PASS",
+   "detail": "missing/empty: none"
+  },
+  {
+   "id": "V11",
+   "check": "required CSVs present",
+   "status": "PASS",
+   "detail": "missing/empty: none"
+  },
+  {
+   "id": "V12",
+   "check": "no misleading novelty claims",
+   "status": "PASS",
+   "detail": "unqualified novelty/superiority wording: none"
+  },
+  {
+   "id": "V13",
+   "check": "no contradictory summary tables",
+   "status": "PASS",
+   "detail": "claim statuses identical in FINAL_RESULTS.md and CLAIMS_AND_LIMITATIONS.md; final-table AUCs equal corrected_bootstrap.csv"
+  },
+  {
+   "id": "V14",
+   "check": "earlier experiments unmodified",
+   "status": "PASS",
+   "detail": "git status reports no change to tracked files of full_scanner_v1, the pilot, earlier experiments, frozen/ and results/"
+  }
+ ],
+ "unit_tests": [
+  {
+   "test": "T1 pooled AUC from M equals sklearn roc_auc_score (with ties)",
+   "status": "PASS",
+   "detail": "0.32892561983471075 vs 0.32892561983471075"
+  },
+  {
+   "test": "T2 duplicating each control once per level leaves the AUC unchanged",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "test": "T3 original bootstrap statistic equals sklearn AUC on the explicitly concatenated resample",
+   "status": "PASS",
+   "detail": "25 random cases with a repeated question"
+  },
+  {
+   "test": "T4 corrected statistic equals brute force (within-copy pairs + pairs of different original questions)",
+   "status": "PASS",
+   "detail": "25 random cases"
+  },
+  {
+   "test": "T5 unit counts reproduce the point estimate for both procedures",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "test": "T6 invariance to question order",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "test": "T7 level-subset statistic equals sklearn AUC on levels 2-10",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "test": "T8 original bootstrap mean shift matches (1/n)(1-1/n)(D-O); corrected bootstrap is centred",
+   "status": "PASS",
+   "detail": "observed +0.0171, predicted +0.0164, corrected bias +0.0006"
+  }
+ ]
+}

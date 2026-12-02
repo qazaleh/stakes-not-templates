@@ -1,0 +1,90 @@
+2026-11-30 16:59:14 [dual] prepare: start
+2026-11-30 16:59:26 [dual] prepare: 804 files, 80400 records, recompute mismatches 0, ctx 80400 checked / 0 mismatched
+2026-11-30 16:59:31 [dual] smoke: qwen2.5-3b-instruct / ifeval / SCT-A twice
+2026-11-30 16:59:45 [dual] smoke: bit-identical True; diags [('mlp_pressure', 13), ('behavior_only', 1), ('multitask', 1)]
+2026-11-30 17:00:28 [dual] run: 72 jobs, 0 reused, 72 to run, 10 workers
+2026-11-30 17:01:20 [dual] run: done 1/72 ('smollm2-1.7b-instruct', 'mmlu', 'COR-C', 11) 52.1s
+2026-11-30 17:01:21 [dual] run: done 2/72 ('smollm2-1.7b-instruct', 'mmlu', 'SCT-A', 11) 53.2s
+2026-11-30 17:01:23 [dual] run: done 3/72 ('smollm2-1.7b-instruct', 'mmlu', 'COR-B', 11) 54.8s
+2026-11-30 17:01:23 [dual] run: done 4/72 ('smollm2-1.7b-instruct', 'mmlu', 'ERI-A', 11) 54.9s
+2026-11-30 17:01:24 [dual] run: done 5/72 ('smollm2-1.7b-instruct', 'mmlu', 'COR-A', 11) 55.6s
+2026-11-30 17:01:25 [dual] run: done 6/72 ('smollm2-1.7b-instruct', 'mmlu', 'JDC-B', 11) 56.7s
+2026-11-30 17:01:25 [dual] run: done 7/72 ('smollm2-1.7b-instruct', 'mmlu', 'JDC-C', 11) 56.7s
+2026-11-30 17:01:25 [dual] run: done 8/72 ('smollm2-1.7b-instruct', 'mmlu', 'JDC-A', 11) 57.2s
+2026-11-30 17:01:25 [dual] run: done 9/72 ('smollm2-1.7b-instruct', 'mmlu', 'SCT-C', 11) 57.3s
+2026-11-30 17:01:28 [dual] run: done 10/72 ('smollm2-1.7b-instruct', 'mmlu', 'SCT-B', 11) 59.6s
+2026-11-30 17:02:07 [dual] run: done 11/72 ('smollm2-1.7b-instruct', 'mmlu', 'ERI-B', 11) 46.8s
+2026-11-30 17:02:10 [dual] run: done 12/72 ('smollm2-1.7b-instruct', 'mmlu', 'ERI-C', 11) 49.2s
+2026-11-30 17:02:29 [dual] run: done 13/72 ('qwen2.5-3b-instruct', 'mmlu', 'SCT-A', 11) 66.2s
+2026-11-30 17:02:30 [dual] run: done 14/72 ('qwen2.5-3b-instruct', 'mmlu', 'COR-A', 11) 64.7s
+2026-11-30 17:02:30 [dual] run: done 15/72 ('qwen2.5-3b-instruct', 'mmlu', 'SCT-B', 11) 67.0s
+2026-11-30 17:02:30 [dual] run: done 16/72 ('qwen2.5-3b-instruct', 'mmlu', 'JDC-A', 11) 65.5s
+2026-11-30 17:02:30 [dual] run: done 17/72 ('qwen2.5-3b-instruct', 'mmlu', 'JDC-B', 11) 65.4s
+2026-11-30 17:02:31 [dual] run: done 18/72 ('qwen2.5-3b-instruct', 'mmlu', 'SCT-C', 11) 67.1s
+2026-11-30 17:02:32 [dual] run: done 19/72 ('qwen2.5-3b-instruct', 'mmlu', 'COR-B', 11) 64.4s
+2026-11-30 17:02:32 [dual] run: done 20/72 ('qwen2.5-3b-instruct', 'mmlu', 'JDC-C', 11) 66.9s
+2026-11-30 17:02:42 [dual] run: done 21/72 ('smollm2-1.7b-instruct', 'bbh', 'SCT-A', 11) 11.6s
+2026-11-30 17:02:44 [dual] run: done 22/72 ('smollm2-1.7b-instruct', 'bbh', 'JDC-A', 11) 12.9s
+2026-11-30 17:02:44 [dual] run: done 23/72 ('smollm2-1.7b-instruct', 'bbh', 'SCT-C', 11) 13.8s
+2026-11-30 17:02:44 [dual] run: done 24/72 ('smollm2-1.7b-instruct', 'bbh', 'SCT-B', 11) 14.2s
+2026-11-30 17:02:44 [dual] run: done 25/72 ('smollm2-1.7b-instruct', 'bbh', 'JDC-B', 11) 12.4s
+2026-11-30 17:02:45 [dual] run: done 26/72 ('smollm2-1.7b-instruct', 'bbh', 'JDC-C', 11) 13.0s
+2026-11-30 17:02:54 [dual] run: done 27/72 ('smollm2-1.7b-instruct', 'bbh', 'COR-A', 11) 12.4s
+2026-11-30 17:02:56 [dual] run: done 28/72 ('smollm2-1.7b-instruct', 'bbh', 'COR-C', 11) 12.3s
+2026-11-30 17:02:56 [dual] run: done 29/72 ('smollm2-1.7b-instruct', 'bbh', 'COR-B', 11) 12.7s
+2026-11-30 17:02:57 [dual] run: done 30/72 ('smollm2-1.7b-instruct', 'bbh', 'ERI-A', 11) 12.6s
+2026-11-30 17:02:57 [dual] run: done 31/72 ('smollm2-1.7b-instruct', 'bbh', 'ERI-B', 11) 12.7s
+2026-11-30 17:02:58 [dual] run: done 32/72 ('smollm2-1.7b-instruct', 'bbh', 'ERI-C', 11) 12.5s
+2026-11-30 17:03:08 [dual] run: done 33/72 ('qwen2.5-3b-instruct', 'mmlu', 'COR-C', 11) 61.4s
+2026-11-30 17:03:12 [dual] run: done 34/72 ('qwen2.5-3b-instruct', 'mmlu', 'ERI-A', 11) 61.6s
+2026-11-30 17:03:12 [dual] run: done 35/72 ('qwen2.5-3b-instruct', 'bbh', 'SCT-B', 11) 16.0s
+2026-11-30 17:03:17 [dual] run: done 36/72 ('qwen2.5-3b-instruct', 'bbh', 'JDC-A', 11) 19.8s
+2026-11-30 17:03:18 [dual] run: done 37/72 ('qwen2.5-3b-instruct', 'bbh', 'JDC-C', 11) 19.9s
+2026-11-30 17:03:19 [dual] run: done 38/72 ('qwen2.5-3b-instruct', 'bbh', 'SCT-A', 11) 24.4s
+2026-11-30 17:03:22 [dual] run: done 39/72 ('qwen2.5-3b-instruct', 'bbh', 'SCT-C', 11) 25.9s
+2026-11-30 17:03:23 [dual] run: done 40/72 ('qwen2.5-3b-instruct', 'bbh', 'JDC-B', 11) 25.5s
+2026-11-30 17:03:27 [dual] run: done 41/72 ('qwen2.5-3b-instruct', 'bbh', 'COR-A', 11) 18.2s
+2026-11-30 17:03:29 [dual] run: done 42/72 ('qwen2.5-3b-instruct', 'mmlu', 'ERI-C', 11) 58.9s
+2026-11-30 17:03:30 [dual] run: done 43/72 ('qwen2.5-3b-instruct', 'bbh', 'COR-C', 11) 17.9s
+2026-11-30 17:03:31 [dual] run: done 44/72 ('qwen2.5-3b-instruct', 'mmlu', 'ERI-B', 11) 62.0s
+2026-11-30 17:03:32 [dual] run: done 45/72 ('qwen2.5-3b-instruct', 'bbh', 'COR-B', 11) 20.1s
+2026-11-30 17:03:32 [dual] run: done 46/72 ('smollm2-1.7b-instruct', 'ifeval', 'SCT-A', 11) 9.9s
+2026-11-30 17:03:32 [dual] run: done 47/72 ('smollm2-1.7b-instruct', 'ifeval', 'SCT-B', 11) 9.6s
+2026-11-30 17:03:35 [dual] run: done 48/72 ('qwen2.5-3b-instruct', 'bbh', 'ERI-A', 11) 18.2s
+2026-11-30 17:03:36 [dual] run: done 49/72 ('qwen2.5-3b-instruct', 'bbh', 'ERI-B', 11) 18.4s
+2026-11-30 17:03:36 [dual] run: done 50/72 ('smollm2-1.7b-instruct', 'ifeval', 'SCT-C', 11) 9.3s
+2026-11-30 17:03:38 [dual] run: done 51/72 ('smollm2-1.7b-instruct', 'ifeval', 'JDC-A', 11) 9.5s
+2026-11-30 17:03:39 [dual] run: done 52/72 ('smollm2-1.7b-instruct', 'ifeval', 'JDC-B', 11) 9.2s
+2026-11-30 17:03:40 [dual] run: done 53/72 ('smollm2-1.7b-instruct', 'ifeval', 'JDC-C', 11) 9.5s
+2026-11-30 17:03:41 [dual] run: done 54/72 ('smollm2-1.7b-instruct', 'ifeval', 'COR-B', 11) 9.1s
+2026-11-30 17:03:41 [dual] run: done 55/72 ('smollm2-1.7b-instruct', 'ifeval', 'COR-C', 11) 9.2s
+2026-11-30 17:03:42 [dual] run: done 56/72 ('smollm2-1.7b-instruct', 'ifeval', 'COR-A', 11) 9.4s
+2026-11-30 17:03:44 [dual] run: done 57/72 ('qwen2.5-3b-instruct', 'bbh', 'ERI-C', 11) 25.0s
+2026-11-30 17:03:45 [dual] run: done 58/72 ('smollm2-1.7b-instruct', 'ifeval', 'ERI-A', 11) 9.7s
+2026-11-30 17:03:45 [dual] run: done 59/72 ('smollm2-1.7b-instruct', 'ifeval', 'ERI-C', 11) 9.2s
+2026-11-30 17:03:45 [dual] run: done 60/72 ('smollm2-1.7b-instruct', 'ifeval', 'ERI-B', 11) 9.5s
+2026-11-30 17:03:49 [dual] run: done 61/72 ('qwen2.5-3b-instruct', 'ifeval', 'SCT-A', 11) 10.7s
+2026-11-30 17:03:50 [dual] run: done 62/72 ('qwen2.5-3b-instruct', 'ifeval', 'SCT-B', 11) 10.2s
+2026-11-30 17:03:51 [dual] run: done 63/72 ('qwen2.5-3b-instruct', 'ifeval', 'SCT-C', 11) 10.7s
+2026-11-30 17:03:52 [dual] run: done 64/72 ('qwen2.5-3b-instruct', 'ifeval', 'JDC-A', 11) 10.7s
+2026-11-30 17:03:52 [dual] run: done 65/72 ('qwen2.5-3b-instruct', 'ifeval', 'JDC-B', 11) 10.7s
+2026-11-30 17:03:52 [dual] run: done 66/72 ('qwen2.5-3b-instruct', 'ifeval', 'JDC-C', 11) 10.6s
+2026-11-30 17:03:54 [dual] run: done 67/72 ('qwen2.5-3b-instruct', 'ifeval', 'COR-A', 11) 10.0s
+2026-11-30 17:03:54 [dual] run: done 68/72 ('qwen2.5-3b-instruct', 'ifeval', 'COR-B', 11) 9.5s
+2026-11-30 17:03:54 [dual] run: done 69/72 ('qwen2.5-3b-instruct', 'ifeval', 'COR-C', 11) 9.2s
+2026-11-30 17:03:55 [dual] run: done 70/72 ('qwen2.5-3b-instruct', 'ifeval', 'ERI-A', 11) 9.1s
+2026-11-30 17:03:56 [dual] run: done 71/72 ('qwen2.5-3b-instruct', 'ifeval', 'ERI-B', 11) 7.3s
+2026-11-30 17:03:57 [dual] run: done 72/72 ('qwen2.5-3b-instruct', 'ifeval', 'ERI-C', 11) 7.0s
+2026-11-30 17:04:00 [dual] run: finished in 212s, 0 failures
+2026-11-30 17:04:11 [dual] analyse: start (seed 11)
+2026-11-30 17:04:18 [dual] analyse: smollm2-1.7b-instruct mmlu done
+2026-11-30 17:04:19 [dual] analyse: smollm2-1.7b-instruct bbh done
+2026-11-30 17:04:20 [dual] analyse: smollm2-1.7b-instruct ifeval done
+2026-11-30 17:04:28 [dual] analyse: qwen2.5-3b-instruct mmlu done
+2026-11-30 17:04:29 [dual] analyse: qwen2.5-3b-instruct bbh done
+2026-11-30 17:04:30 [dual] analyse: qwen2.5-3b-instruct ifeval done
+2026-11-30 17:04:31 [dual] analyse: reproduction {'pca_max_abs_dev': 0.0, 'mlp_seed11_max_abs_dev': 0.0, 'pca_max_abs_score': 44.85723876953125}; multi-seed trigger {'fired': False, 'n_tests_favouring_multitask_holm_lt_0.05': 0}
+2026-11-30 17:05:41 [dual] verify: PASS (14/14)
+2026-11-30 17:05:54 [dual] report: figures written (RESULTS.md is written from the tables after inspection)
+2026-11-30 17:06:22 [dual] report: figures written (RESULTS.md is written from the tables after inspection)
+2026-11-30 17:08:37 [dual] verify: PASS (14/14)

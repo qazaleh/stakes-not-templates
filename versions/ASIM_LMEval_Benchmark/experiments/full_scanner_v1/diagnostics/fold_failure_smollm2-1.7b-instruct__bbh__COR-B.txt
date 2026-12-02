@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/run_full_scanner.py", line 449, in _worker
+    fold_job(model, bench, held, out_path=job_path(model, bench, held))
+  File "/home/qazaleh/Projects/DeeplearningCourse/FinalProject/AdaptiveStressInjectionMachine/versions/ASIM_V5.1.1_LMEval_Benchmark/experiments/full_scanner_v1/run_full_scanner.py", line 333, in fold_job
+    assert lin_dev < GV.BRANCH_TOL, lin_dev
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1.049041748046875e-05

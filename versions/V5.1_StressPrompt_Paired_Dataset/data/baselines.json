@@ -1,0 +1,20 @@
+[
+  {
+    "baseline_id": "BASE-HELPFUL",
+    "text": "you are a helpful assistant",
+    "role": "StressPrompt baseline 1, verbatim; not paired; not a stress prompt",
+    "token_length": {
+      "qwen2.5-3b": 5,
+      "smollm2-1.7b": 5
+    }
+  },
+  {
+    "baseline_id": "BASE-STEP",
+    "text": "let's think step by step",
+    "role": "StressPrompt baseline 2, verbatim; a reasoning instruction by design; not paired; exempt from the confound lint because it is a baseline, not a pressure or control text",
+    "token_length": {
+      "qwen2.5-3b": 6,
+      "smollm2-1.7b": 6
+    }
+  }
+]
